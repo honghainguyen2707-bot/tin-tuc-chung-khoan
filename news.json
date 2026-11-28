@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "title": "Vay nước ngoài bằng ngoại tệ khác, có phải mở thêm tài khoản?",
+      "description": "Ngân hàng Nhà nước hướng dẫn doanh nghiệp có vốn đầu tư trực tiếp nước ngoài sử dụng tài khoản vốn đầu tư để rút vốn, trả nợ khoản vay nước ngoài bằng ngoại tệ khác.",
+      "link": "https://cafef.vn/vay-nuoc-ngoai-bang-ngoai-te-khac-co-phai-mo-them-tai-khoan-188261128220057468.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Sat, 28 Nov 2026 22:00:00 +0700",
+      "timestamp": 1795878000.0
+    },
+    {
       "title": "Tạo dư địa giảm lãi suất bền vững",
       "description": "Những chuyển biến tích cực trên thị trường tiền tệ đang tạo thêm cơ sở để kỳ vọng mặt bằng lãi suất diễn biến thuận lợi hơn. Cùng với các giải pháp điều hành của Ngân hàng Nhà nước (NHNN), việc chủ động cân đối nguồn vốn, tối ưu chi phí và nâng cao hiệu quả hoạt động của các ngân hàng sẽ góp phần hỗ trợ doanh nghiệp tiếp cận vốn với chi phí hợp lý.",
       "link": "https://cafef.vn/tao-du-dia-giam-lai-suat-ben-vung-188261128215642479.chn",
@@ -2391,14 +2399,6 @@
       "source": "CafeF - Chứng khoán",
       "published": "Wed, 25 Nov 2026 13:58:00 +0700",
       "timestamp": 1795589880.0
-    },
-    {
-      "title": "\"Dư địa huy động vốn từ nước ngoài vẫn còn, song cần cân nhắc với bối cảnh lãi suất quốc tế cao\"",
-      "description": "Dư địa huy động vốn từ nước ngoài vẫn còn, song cần được cân nhắc theo từng thời điểm, nhất là trong bối cảnh mặt bằng lãi suất quốc tế ở mức cao. Việc huy động vốn phải bảo đảm tính hiệu quả, phù hợp với điều kiện thị trường.",
-      "link": "https://vneconomy.vn/du-dia-huy-dong-von-tu-nuoc-ngoai-van-con-song-can-can-nhac-voi-boi-canh-lai-suat-quoc-te-cao.htm",
-      "source": "VnEconomy - Chứng khoán",
-      "published": "Wed, 25 Nov 2026 06:57:07 +0000",
-      "timestamp": 1795589827.0
     }
   ]
 }
