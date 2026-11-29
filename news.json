@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "title": "Một tỉnh miền Trung hút hơn 255.000 tỷ đồng vốn nội địa, Vingroup góp gần một nửa",
+      "description": "Từ đầu năm đến ngày 25/11/2026, Hà Tĩnh đã chấp thuận chủ trương đầu tư 75 dự án với tổng vốn đăng ký trong nước hơn 255.737 tỷ đồng và vốn FDI hơn 505,9 triệu USD. Đáng chú ý, hai dự án thuộc hệ sinh thái Vingroup có tổng vốn đầu tư gần 120.000 tỷ đồng.",
+      "link": "https://cafef.vn/mot-tinh-mien-trung-hut-hon-255000-ty-dong-von-noi-dia-vingroup-gop-gan-mot-nua-188261129094042539.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Sun, 29 Nov 2026 10:09:00 +0700",
+      "timestamp": 1795921740.0
+    },
+    {
+      "title": "Phó Tổng Giám đốc Nam Việt đăng ký mua 1 triệu cổ phiếu ANV",
+      "description": "Ông Doãn Chí Thiên- Phó Tổng Giám đốc thường trực của Nam Việt vừa đăng ký mua vào 1 triệu cổ phiếu ANV nhằm mục đích cá nhân.",
+      "link": "https://cafef.vn/pho-tong-giam-doc-nam-viet-dang-ky-mua-1-trieu-co-phieu-anv-188261129094313399.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Sun, 29 Nov 2026 09:59:00 +0700",
+      "timestamp": 1795921140.0
+    },
+    {
+      "title": "Agribank vừa giảm mạnh lãi suất tiết kiệm, có kỳ hạn giảm tới 3,1 điểm %",
+      "description": "Agribank vừa điều chỉnh giảm mạnh lãi suất tiền gửi trực tuyến ở hàng loạt kỳ hạn. Đáng chú ý, lãi suất tiết kiệm online kỳ hạn 6-11 tháng giảm từ 6,6%/năm xuống chỉ còn 3,5%/năm.",
+      "link": "https://cafef.vn/agribank-vua-giam-manh-lai-suat-tiet-kiem-co-ky-han-giam-toi-31-diem-188261129095940422.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Sun, 29 Nov 2026 09:58:00 +0700",
+      "timestamp": 1795921080.0
+    },
+    {
+      "title": "Vietcombank, VietinBank, BIDV, Agribank đồng loạt cảnh báo: iPhone chưa làm điều này có thể bị lấy sạch tiền trong tài khoản",
+      "description": "Vietcombank, VietinBank, BIDV, Agribank cùng nhiều ngân hàng khác đã cảnh báo về hai bộ công cụ tấn công DarkSword và Coruna. Chúng có thể xâm nhập iPhone chạy iOS cũ chỉ qua một lần mở trang web, rồi lấy mật khẩu, tin nhắn và ảnh.",
+      "link": "https://cafef.vn/vietcombank-vietinbank-bidv-agribank-dong-loat-canh-bao-iphone-chua-lam-dieu-nay-co-the-bi-lay-sach-tien-trong-tai-khoan-188261129092154079.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Sun, 29 Nov 2026 09:55:00 +0700",
+      "timestamp": 1795920900.0
+    },
+    {
+      "title": "VN-Index hồi phục nhẹ nhưng cần thời gian xác nhận tính bền vững",
+      "description": "VnEconomy giới thiệu nhận định và khuyến nghị đầu tư của một số công ty chứng khoán về diễn biến thị trường tuần từ 30/11-4/12/2026.",
+      "link": "https://vneconomy.vn/vn-index-hoi-phuc-nhe-nhung-can-thoi-gian-xac-nhan-tinh-ben-vung.htm",
+      "source": "VnEconomy - Chứng khoán",
+      "published": "Sun, 29 Nov 2026 02:31:15 +0000",
+      "timestamp": 1795919475.0
+    },
+    {
+      "title": "HPX muốn mua tối đa 37.5% Hải Phát Homes",
+      "description": "HĐQT HPX thông qua chủ trương nhận chuyển nhượng tối đa 37.5% cổ phần Hải Phát Homes từ cổ đông hiện hữu. Doanh nghiệp này được thành lập đầu năm 2022, hiện có vốn điều lệ 2,145 tỷ đồng và đang vay vốn của HPX.",
+      "link": "http://vietstock.vn/2026/11/hpx-muon-mua-toi-da-375-hai-phat-homes-764-1518905.htm",
+      "source": "Vietstock - Doanh nghiệp",
+      "published": "Sun, 29 Nov 2026 09:22:00 +0700",
+      "timestamp": 1795918920.0
+    },
+    {
       "title": "Giá vàng hôm nay 29/11: Trụ vững trên ngưỡng 3.600 USD/ounce",
       "description": "Sáng 29/11, giá vàng thế giới được niêm yết trên Kitco ở mức 3.653 USD/ounce, không đổi so với đầu giờ sáng qua.",
       "link": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
@@ -2351,54 +2399,6 @@
       "source": "Vietstock - Cổ phiếu",
       "published": "Wed, 25 Nov 2026 16:57:00 +0700",
       "timestamp": 1795600620.0
-    },
-    {
-      "title": "2 nữ Quyền CEO ngân hàng trẻ nhất Việt Nam: Đều sinh năm 1983, từng cùng làm việc ở một ngân hàng",
-      "description": "Chỉ trong ba tuần, hai nữ lãnh đạo cùng sinh năm 1983 lần lượt được giao quyền điều hành 2 ngân hàng.",
-      "link": "https://cafef.vn/2-nu-quyen-ceo-ngan-hang-tre-nhat-viet-nam-deu-sinh-nam-1983-tung-cung-lam-viec-o-mot-ngan-hang-188261125144129742.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Wed, 25 Nov 2026 16:41:00 +0700",
-      "timestamp": 1795599660.0
-    },
-    {
-      "title": "Tỷ giá ổn định, cơ hội để doanh nghiệp \"mạnh tay\" vay nợ nước ngoài?",
-      "description": "Tiến sĩ Cấn Văn Lực khuyến nghị các doanh nghiệp trong bối cảnh nguồn vốn trong nước tương đối hạn hẹp có thể cân nhắc vay nước ngoài ngắn hạn. Hiện nay, tỷ giá tương đối ổn định, việc vay vốn nước ngoài khá thuận lợi.",
-      "link": "https://vneconomy.vn/ty-gia-on-dinh-co-hoi-de-doanh-nghiep-manh-tay-vay-no-nuoc-ngoai.htm",
-      "source": "VnEconomy - Chứng khoán",
-      "published": "Wed, 25 Nov 2026 09:28:49 +0000",
-      "timestamp": 1795598929.0
-    },
-    {
-      "title": "Blog chứng khoán: T+ quá “vất”",
-      "description": "Một đợt chốt lời T+ xuất hiện trong phiên chiều nay nhanh chóng “gọt sạch” lợi nhuận. Khi nhà đầu tư tranh thủ thoát ngay khi hàng về tức là niềm tin còn rất mong manh.",
-      "link": "https://vneconomy.vn/blog-chung-khoan-t-qua-vat.htm",
-      "source": "VnEconomy - Chứng khoán",
-      "published": "Wed, 25 Nov 2026 09:28:37 +0000",
-      "timestamp": 1795598917.0
-    },
-    {
-      "title": "Nhà đầu tư ngoại bán ròng đột biến",
-      "description": "Khối ngoại bán ròng khoảng 4.700 tỷ đồng cổ phiếu Vingroup, nâng giá trị rút ròng cả phiên lên gần 5.700 tỷ đồng, mức cao nhất một tháng rưỡi.",
-      "link": "https://vnexpress.net/nha-dau-tu-ngoai-ban-rong-dot-bien-5148823.html",
-      "source": "VnExpress - Kinh doanh",
-      "published": "Wed, 25 Nov 2026 16:20:40 +0700",
-      "timestamp": 1795598440.0
-    },
-    {
-      "title": "Nhiều ngân hàng thay đổi nhân sự ở các vị trí lãnh đạo chủ chốt",
-      "description": "Từ đầu quý III đến nay, nhiều ngân hàng đã thay đổi nhân sự lãnh đạo chủ chốt như Chủ tịch HĐQT, Tổng giám đốc và quyền Tổng giám đốc.",
-      "link": "https://cafef.vn/nhieu-ngan-hang-thay-doi-nhan-su-o-cac-vi-tri-lanh-dao-chu-chot-188261125151904926.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Wed, 25 Nov 2026 16:18:00 +0700",
-      "timestamp": 1795598280.0
-    },
-    {
-      "title": "Khối ngoại giao dịch thoả thuận đột biến một cổ phiếu 4.800 tỷ đồng phiên 25/11",
-      "description": "Giao dịch của khối ngoại là điểm trừ của thị trường phiên 25/11 khi áp lực bán ròng gia tăng mạnh.",
-      "link": "https://cafef.vn/khoi-ngoai-giao-dich-thoa-thuan-dot-bien-mot-co-phieu-4800-ty-dong-phien-25-11-188261125151859485.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Wed, 25 Nov 2026 15:45:00 +0700",
-      "timestamp": 1795596300.0
     }
   ]
 }
