@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "title": "Nợ xấu ngân hàng hiện ra sao?",
+      "description": "TPO - Nợ xấu tại 28 ngân hàng đã vượt hơn 340.400 tỷ đồng vào cuối quý III vừa qua. Đáng lo ngại, nợ nhóm 2 tăng, tỷ lệ bao phủ nợ xấu suy giảm, trong khi chi phí vốn và áp lực trả nợ tiếp tục bào mòn \"sức khỏe\" tài chính của khách hàng.",
+      "link": "https://cafef.vn/no-xau-ngan-hang-hien-ra-sao-188261129201426536.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Sun, 29 Nov 2026 20:14:00 +0700",
+      "timestamp": 1795958040.0
+    },
+    {
+      "title": "Thị trường chứng quyền tuần 30/11-04/12/2026: Thị trường phân hóa",
+      "description": "Kết thúc phiên giao dịch ngày 27/11/2026, toàn thị trường có 199 mã tăng, 154 mã giảm và 129 mã tham chiếu. Khối ngoại quay lại bán ròng với tổng mức bán ròng đạt 476.58 triệu đồng.",
+      "link": "http://vietstock.vn/2026/11/thi-truong-chung-quyen-tuan-3011-04122026-thi-truong-phan-hoa-1636-1518841.htm",
+      "source": "Vietstock - Chứng khoán",
+      "published": "Sun, 29 Nov 2026 20:00:00 +0700",
+      "timestamp": 1795957200.0
+    },
+    {
+      "title": "BIG kiện toàn Ban Tổng Giám đốc với bộ ba sáng lập",
+      "description": "Lợi nhuận quý III/2026 tăng hơn 10 lần so với cùng kỳ, BIG kiện toàn Ban Tổng Giám đốc gồm ba nhà sáng lập và đồng sáng lập, hướng tới nâng cao hiệu quả quản trị và hoàn thành kế hoạch kinh doanh năm 2026.",
+      "link": "https://cafef.vn/big-kien-toan-ban-tong-giam-doc-voi-bo-ba-sang-lap-188261128084424017.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Sun, 29 Nov 2026 19:30:00 +0700",
+      "timestamp": 1795955400.0
+    },
+    {
       "title": "Vietstock Weekly 30/11-04/12/2026: Điểm tựa lung lay",
       "description": "VN-Index tiếp tục giảm điểm và bám vào Lower Band của Bollinger Bands. Chỉ số đang test lại đáy cũ tháng 7/2026 trong bối cảnh các chỉ báo MACD, Stochastic Oscillator vẫn duy trì dưới đường signal. Nếu vùng hỗ trợ này bị phá vỡ hoàn toàn thì rủi ro sẽ càng gia tăng.",
       "link": "http://vietstock.vn/2026/11/vietstock-weekly-3011-04122026-diem-tua-lung-lay-1636-1518860.htm",
@@ -2375,30 +2399,6 @@
       "source": "VnExpress - Kinh doanh",
       "published": "Wed, 25 Nov 2026 19:28:46 +0700",
       "timestamp": 1795609726.0
-    },
-    {
-      "title": "Người dùng Việt ngày càng 'ngại chờ lâu' khi sử dụng dịch vụ",
-      "description": "Gần 39% người dùng Việt phản ánh phải chờ đợi lâu khi gọi xe, giao dịch ngân hàng hay dùng phần mềm, theo khảo sát trải nghiệm khách hàng.",
-      "link": "https://vnexpress.net/nguoi-dung-viet-ngay-cang-ngai-cho-lau-khi-su-dung-dich-vu-5148838.html",
-      "source": "VnExpress - Kinh doanh",
-      "published": "Wed, 25 Nov 2026 19:28:46 +0700",
-      "timestamp": 1795609726.0
-    },
-    {
-      "title": "Theo dấu dòng tiền cá mập 25/11: 2 dòng tiền trái ngược ở chứng chỉ quỹ",
-      "description": "Phiên giao dịch ngày 25/11 ghi nhận sự đối lập giữa hai nhóm dòng tiền lớn khi khối ngoại đẩy mạnh bán ròng lên mức 1,053 tỷ đồng, trong khi khối tự doanh công ty chứng khoán mua ròng mạnh 719 tỷ đồng. Tâm điểm giao dịch của cả hai khối đều tập trung tại chứng chỉ quỹ FUEVFVND, nhưng vị thế lại trái ngược.",
-      "link": "http://vietstock.vn/2026/11/theo-dau-dong-tien-ca-map-2511-2-dong-tien-trai-nguoc-o-chung-chi-quy-830-1517816.htm",
-      "source": "Vietstock - Cổ phiếu",
-      "published": "Wed, 25 Nov 2026 19:19:52 +0700",
-      "timestamp": 1795609192.0
-    },
-    {
-      "title": "Lãnh đạo Vinasun đăng ký mua 4 triệu cổ phiếu VNS",
-      "description": "Ông Lê Hải Đoàn- Thành viên HĐQT của Vinasun vừa đăng ký mua vào 4 triệu cổ phiếu VNS nhằm mục đích đầu tư.",
-      "link": "https://cafef.vn/lanh-dao-vinasun-dang-ky-mua-4-trieu-co-phieu-vns-188261125191341621.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Wed, 25 Nov 2026 19:13:00 +0700",
-      "timestamp": 1795608780.0
     }
   ]
 }
