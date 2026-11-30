@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "title": "Lịch sử 10 năm qua cho thấy tháng 12 thị trường tăng trung bình 1,65%",
+      "description": "Nhìn lại lịch sử giao dịch 10 năm qua, tháng 12 luôn là chu kỳ vận động tương đối thuận lợi với xác suất tăng điểm lên tới 60% và hiệu suất bình quân đạt +1,65%. Đáng chú ý, thị trường đã ghi nhận đà tăng 3 năm liên tiếp trong chuỗi phục hồi 5/6 năm gần đây.",
+      "link": "https://vneconomy.vn/lich-su-10-nam-qua-cho-thay-thang-12-thi-truong-tang-trung-binh-165.htm",
+      "source": "VnEconomy - Chứng khoán",
+      "published": "Mon, 30 Nov 2026 02:47:36 +0000",
+      "timestamp": 1796006856.0
+    },
+    {
+      "title": "Thanh khoản khớp lệnh bình quân dưới 11.000 tỷ/phiên, khối ngoại lại bán ròng hơn 5.600 tỷ tuần qua",
+      "description": "Thanh khoản khớp lệnh trên HOSE duy trì dưới 11.000 tỷ đồng/phiên trong ba tuần liên tiếp, cho thấy dòng tiền vẫn thận trọng ngay cả khi mặt bằng giá cổ phiếu tiếp tục điều chỉnh.",
+      "link": "https://vneconomy.vn/thanh-khoan-khop-lenh-binh-quan-duoi-11000-typhien-khoi-ngoai-lai-ban-rong-hon-5600-ty-tuan-qua.htm",
+      "source": "VnEconomy - Chứng khoán",
+      "published": "Mon, 30 Nov 2026 02:47:19 +0000",
+      "timestamp": 1796006839.0
+    },
+    {
+      "title": "Bitcoin \"rung lắc\" đồng pha với thị trường tài chính truyền thống",
+      "description": "Khi căng thẳng toàn cầu khiến các thị trường tài chính chao đảo, Bitcoin cũng đang trải qua một giai đoạn đặc biệt khó khăn...",
+      "link": "https://vneconomy.vn/bitcoin-rung-lac-dong-pha-voi-thi-truong-tai-chinh-truyen-thong.htm",
+      "source": "VnEconomy - Chứng khoán",
+      "published": "Mon, 30 Nov 2026 02:45:55 +0000",
+      "timestamp": 1796006755.0
+    },
+    {
+      "title": "Giá vàng thế giới khởi sắc đầu tuần, liệu đã đi lên từ vùng đáy?",
+      "description": "Tính đến 7h45 sáng nay (30/11), giá vàng giao ngay tăng 21,005 USD, giao dịch ở 3.673,330 USD/oz; trong khi giá vàng tương lai tháng 12 tăng 21,51 USD lên 3.673,62 USD/oz.",
+      "link": "https://cafef.vn/gia-vang-the-gioi-khoi-sac-dau-tuan-lieu-da-di-len-tu-vung-day-188261130081447037.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Mon, 30 Nov 2026 09:14:00 +0700",
+      "timestamp": 1796004840.0
+    },
+    {
+      "title": "Ai là “vua tiền mặt\" trên sàn chứng khoán quý 3/2026?",
+      "description": "GAS, BSR và VGI là ba doanh nghiệp dẫn đầu danh sách 20 công ty niêm yết phi tài chính có vị thế tiền mặt ròng lớn nhất sàn chứng khoán, với giá trị đều vượt 40,000 tỷ đồng. Đáng chú ý, riêng 5 doanh nghiệp đứng đầu đang nắm giữ gần 200,000 tỷ đồng tiền mặt ròng, chiếm gần một nửa tổng giá trị của cả danh sách.",
+      "link": "http://vietstock.vn/2026/11/ai-la-vua-tien-mat-tren-san-chung-khoan-quy-32026-737-1518890.htm",
+      "source": "Vietstock - Doanh nghiệp",
+      "published": "Mon, 30 Nov 2026 09:02:00 +0700",
+      "timestamp": 1796004120.0
+    },
+    {
+      "title": "Giá vàng 9999 SJC hôm nay 30/11/2026 bao nhiêu 1 chỉ?",
+      "description": "Giá vàng hôm nay 30/11/2026, cập nhật mới nhất giá vàng 9999 tại SJC cùng nhiều thương hiệu khác trên thị trường.",
+      "link": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-30-11-2026-bao-nhieu-1-chi-188261130084255526.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Mon, 30 Nov 2026 08:59:00 +0700",
+      "timestamp": 1796003940.0
+    },
+    {
       "title": "Giới phân tích giữ quan điểm thận trọng dù giá vàng giữ đà phục hồi mạnh",
       "description": "Giá vàng thế giới duy trì đà tăng mạnh trong phiên sáng nay (30/11) tại thị trường châu Á, nối tiếp sự hồi phục trong tuần trước và tiến gần hơn tới mốc 3.700 USD/oz...",
       "link": "https://vneconomy.vn/gioi-phan-tich-giu-quan-diem-than-trong-du-gia-vang-giu-da-phuc-hoi-manh.htm",
@@ -65,17 +113,17 @@
       "timestamp": 1795998600.0
     },
     {
-      "title": "Quỹ ETF FUEVCDIV chính thức lên sàn HOSE: Giải mã chiến lược đầu tư cổ tức mô phỏng chỉ số VNDIVIDEND",
-      "description": "7.1 triệu chứng chỉ quỹ ETF FUEVCDIV do VCAM quản lý đã chính thức giao dịch trên HOSE từ ngày 27/11/2026, mang đến công cụ đầu tư chuẩn hóa vào nhóm doanh nghiệp trả cổ tức tiền mặt hiệu quả.",
-      "link": "http://vietstock.vn/2026/11/quy-etf-fuevcdiv-chinh-thuc-len-san-hose-giai-ma-chien-luoc-dau-tu-co-tuc-mo-phong-chi-so-vndividend-3358-1518651.htm",
+      "title": "30/11: Đọc gì trước giờ giao dịch chứng khoán?",
+      "description": "Cùng điểm lại những tin tức tài chính - kinh tế trong nước và quốc tế đáng chú ý trong những ngày cuối tuần trước giờ giao dịch hôm nay.",
+      "link": "http://vietstock.vn/2026/11/3011-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1518945.htm",
       "source": "Vietstock - Chứng khoán",
       "published": "Mon, 30 Nov 2026 06:02:00 +0700",
       "timestamp": 1795993320.0
     },
     {
-      "title": "30/11: Đọc gì trước giờ giao dịch chứng khoán?",
-      "description": "Cùng điểm lại những tin tức tài chính - kinh tế trong nước và quốc tế đáng chú ý trong những ngày cuối tuần trước giờ giao dịch hôm nay.",
-      "link": "http://vietstock.vn/2026/11/3011-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1518945.htm",
+      "title": "Quỹ ETF FUEVCDIV chính thức lên sàn HOSE: Giải mã chiến lược đầu tư cổ tức mô phỏng chỉ số VNDIVIDEND",
+      "description": "7.1 triệu chứng chỉ quỹ ETF FUEVCDIV do VCAM quản lý đã chính thức giao dịch trên HOSE từ ngày 27/11/2026, mang đến công cụ đầu tư chuẩn hóa vào nhóm doanh nghiệp trả cổ tức tiền mặt hiệu quả.",
+      "link": "http://vietstock.vn/2026/11/quy-etf-fuevcdiv-chinh-thuc-len-san-hose-giai-ma-chien-luoc-dau-tu-co-tuc-mo-phong-chi-so-vndividend-3358-1518651.htm",
       "source": "Vietstock - Chứng khoán",
       "published": "Mon, 30 Nov 2026 06:02:00 +0700",
       "timestamp": 1795993320.0
@@ -2351,54 +2399,6 @@
       "source": "VnEconomy - Chứng khoán",
       "published": "Thu, 26 Nov 2026 00:56:50 +0000",
       "timestamp": 1795654610.0
-    },
-    {
-      "title": "Giá vàng đảo chiều mạnh sau nhịp lao dốc về gần 3.400 USD/oz, SPDR Gold Trust bán ròng",
-      "description": "Số liệu lạm phát nóng và làn sóng bán tháo cổ phiếu công nghệ gây áp lực giảm lên giá vàng, nhưng lợi suất trái phiếu kho bạc Mỹ giảm và lực mua ở vùng giá thấp đã giúp giá kim loại quý này tránh khỏi một phiên giảm sâu...",
-      "link": "https://vneconomy.vn/gia-vang-dao-chieu-manh-sau-nhip-lao-doc-ve-gan-3400-usdoz-spdr-gold-trust-ban-rong.htm",
-      "source": "VnEconomy - Chứng khoán",
-      "published": "Thu, 26 Nov 2026 00:27:29 +0000",
-      "timestamp": 1795652849.0
-    },
-    {
-      "title": "Giá vàng nhẫn trơn, vàng miếng sáng 26/11 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
-      "description": "Giá vàng trong nước mở đầu phiên sáng 26/11 đi ngang sau khi đồng loạt giảm trong phiên hôm qua. Giá bán vàng miếng SJC duy trì ở mức 134,1 triệu đồng/lượng, trong khi vàng nhẫn được niêm yết ở mức 131,5-133,9 triệu đồng/lượng.",
-      "link": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-sang-26-11-tai-sjc-pnj-doji-bao-tin-minh-chau-va-bao-tin-manh-hai-188261126071729871.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Thu, 26 Nov 2026 07:16:00 +0700",
-      "timestamp": 1795652160.0
-    },
-    {
-      "title": "Ngày 26/11, gửi 100 triệu đồng kỳ hạn 12 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
-      "description": "Lãi suất tiết kiệm kỳ hạn 12 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank có sự chênh lệch đáng kể giữa hình thức gửi tại quầy và trực tuyến. Với khoản tiền gửi 100 triệu đồng, số tiền lãi khách hàng nhận được sau một năm có thể chênh lệch tới hơn 2 triệu đồng tùy ngân hàng và hình thức gửi.",
-      "link": "https://cafef.vn/ngay-26-11-gui-100-trieu-dong-ky-han-12-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-18826112522380546.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Thu, 26 Nov 2026 06:36:00 +0700",
-      "timestamp": 1795649760.0
-    },
-    {
-      "title": "Ngân hàng vẫn chào lãi suất tiết kiệm tới 9,6% một năm",
-      "description": "Lãi suất niêm yết hạ nhiệt, song mức ưu đãi tại nhiều nhà băng vẫn trên 9% một năm, áp dụng kèm điều kiện hạn chế rút trước hạn.",
-      "link": "https://vnexpress.net/ngan-hang-van-chao-lai-suat-tiet-kiem-toi-9-6-mot-nam-5148499.html",
-      "source": "VnExpress - Kinh doanh",
-      "published": "Thu, 26 Nov 2026 06:00:00 +0700",
-      "timestamp": 1795647600.0
-    },
-    {
-      "title": "26/11: Đọc gì trước giờ giao dịch chứng khoán?",
-      "description": "Cùng điểm lại những tin tức tài chính - kinh tế trong nước và quốc tế đáng chú ý trong những ngày cuối tuần trước giờ giao dịch hôm nay.",
-      "link": "http://vietstock.vn/2026/11/2611-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1517833.htm",
-      "source": "Vietstock - Cổ phiếu",
-      "published": "Thu, 26 Nov 2026 06:00:00 +0700",
-      "timestamp": 1795647600.0
-    },
-    {
-      "title": "Trớ trêu chuyển nhầm 300 triệu vào tài khoản người đang vay nợ, ngân hàng tự động trừ luôn 261 triệu đồng, không đồng ý trả lại",
-      "description": "Chuyển nhầm hơn 301 triệu đồng vào tài khoản của một người không quen biết, người đàn ông ở Vĩnh Long phải khởi kiện đòi lại tài sản do phần lớn số tiền đã bị ngân hàng cấn trừ vào khoản nợ của người nhận nhầm.",
-      "link": "https://cafef.vn/tro-treu-chuyen-nham-300-trieu-vao-tai-khoan-nguoi-dang-vay-no-ngan-hang-tu-dong-tru-luon-261-trieu-dong-khong-dong-y-tra-lai-188261125162851362.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Thu, 26 Nov 2026 03:04:00 +0700",
-      "timestamp": 1795637040.0
     }
   ]
 }
