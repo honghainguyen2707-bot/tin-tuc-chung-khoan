@@ -1,17 +1,81 @@
 {
   "items": [
     {
-      "title": "30/11: Đọc gì trước giờ giao dịch chứng khoán?",
-      "description": "Cùng điểm lại những tin tức tài chính - kinh tế trong nước và quốc tế đáng chú ý trong những ngày cuối tuần trước giờ giao dịch hôm nay.",
-      "link": "http://vietstock.vn/2026/11/3011-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1518945.htm",
+      "title": "Giới phân tích giữ quan điểm thận trọng dù giá vàng giữ đà phục hồi mạnh",
+      "description": "Giá vàng thế giới duy trì đà tăng mạnh trong phiên sáng nay (30/11) tại thị trường châu Á, nối tiếp sự hồi phục trong tuần trước và tiến gần hơn tới mốc 3.700 USD/oz...",
+      "link": "https://vneconomy.vn/gioi-phan-tich-giu-quan-diem-than-trong-du-gia-vang-giu-da-phuc-hoi-manh.htm",
+      "source": "VnEconomy - Chứng khoán",
+      "published": "Mon, 30 Nov 2026 01:38:55 +0000",
+      "timestamp": 1796002735.0
+    },
+    {
+      "title": "Lịch chốt quyền trả cổ tức trong tuần từ ngày 30/11-4/12, tỷ lệ cao nhất 32%",
+      "description": "Trong tuần từ ngày 30/11/2026 đến ngày 4/12/2026, trên các sàn chứng khoán, có khoảng 11 doanh nghiệp chốt quyền trả cổ tức với tỷ lệ cao nhất là 32%.",
+      "link": "https://cafef.vn/lich-chot-quyen-tra-co-tuc-trong-tuan-tu-ngay-30-11-4-12-ty-le-cao-nhat-32-188261130073625752.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Mon, 30 Nov 2026 08:36:00 +0700",
+      "timestamp": 1796002560.0
+    },
+    {
+      "title": "Từ diễn đàn công nghệ đến hệ sinh thái AI: DNSE định hình trải nghiệm đầu tư thế hệ mới",
+      "description": "Với tư duy tiên phong và năng lực đổi mới sáng tạo, DNSE đang kiến tạo hệ sinh thái đầu tư thế hệ mới, củng cố vị thế công ty chứng khoán công nghệ và mở rộng không gian tăng trưởng trong kỷ nguyên AI.",
+      "link": "https://cafef.vn/tu-dien-dan-cong-nghe-den-he-sinh-thai-ai-dnse-dinh-hinh-trai-nghiem-dau-tu-the-he-moi-188261129220553524.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Mon, 30 Nov 2026 08:00:00 +0700",
+      "timestamp": 1796000400.0
+    },
+    {
+      "title": "Chứng khoán KB Việt Nam (KBSV) thông báo phát hành 20 mã chứng quyền có bảo đảm mới",
+      "description": "Ngày 23 tháng 11 năm 2026, Chứng khoán KB Việt Nam (KBSV) được Ủy ban Chứng khoán Nhà nước cấp Giấy chứng nhận đăng ký chào bán chứng quyền có bảo đảm.",
+      "link": "http://vietstock.vn/2026/11/chung-khoan-kb-viet-nam-kbsv-thong-bao-phat-hanh-20-ma-chung-quyen-co-bao-dam-moi-4308-1518866.htm",
       "source": "Vietstock - Chứng khoán",
-      "published": "Mon, 30 Nov 2026 06:02:00 +0700",
-      "timestamp": 1795993320.0
+      "published": "Mon, 30 Nov 2026 08:00:00 +0700",
+      "timestamp": 1796000400.0
+    },
+    {
+      "title": "Top cổ phiếu đáng chú ý đầu phiên 30/11",
+      "description": "Danh sách các mã cổ phiếu tăng và giảm mạnh nhất những phiên gần đây theo số liệu thống kê của Vietstock.",
+      "link": "http://vietstock.vn/2026/11/top-co-phieu-dang-chu-y-dau-phien-3011-830-1518694.htm",
+      "source": "Vietstock - Chứng khoán",
+      "published": "Mon, 30 Nov 2026 08:00:00 +0700",
+      "timestamp": 1796000400.0
+    },
+    {
+      "title": "Chứng khoán KB Việt Nam phát hành 20 mã chứng quyền có bảo đảm mới",
+      "description": "Ngày 23/11/2026, Chứng khoán KB Việt Nam (KBSV) được Ủy ban Chứng khoán Nhà nước cấp Giấy chứng nhận đăng ký chào bán chứng quyền có bảo đảm.",
+      "link": "https://vneconomy.vn/chung-khoan-kb-viet-nam-phat-hanh-20-ma-chung-quyen-co-bao-dam-moi.htm",
+      "source": "VnEconomy - Chứng khoán",
+      "published": "Mon, 30 Nov 2026 01:00:00 +0000",
+      "timestamp": 1796000400.0
+    },
+    {
+      "title": "Một số chính sách kinh tế mới có hiệu lực trong tháng 12/2026",
+      "description": "Từ tháng 12/2026, nhiều quy định mới về ngoại hối, tài sản mã hóa, ưu đãi doanh nghiệp khởi nghiệp sáng tạo và quản lý tài chính doanh nghiệp kinh doanh xổ số sẽ chính thức có hiệu lực.",
+      "link": "https://cafef.vn/mot-so-chinh-sach-kinh-te-moi-co-hieu-luc-trong-thang-12-2026-188261130073529259.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Mon, 30 Nov 2026 07:41:00 +0700",
+      "timestamp": 1795999260.0
+    },
+    {
+      "title": "VIB 6 năm liên tiếp trong Top 50 công ty kinh doanh hiệu quả nhất Việt Nam",
+      "description": "Ngân hàng Quốc Tế (VIB) lần thứ sáu liên tiếp được vinh danh trong Top 50 công ty kinh doanh hiệu quả nhất Việt Nam. Theo số liệu của bảng xếp hạng, giai đoạn 2023–2025, ngân hàng đạt tỷ suất lợi nhuận trên vốn chủ sở hữu (ROE) bình quân 19,6% và tỷ suất lợi nhuận cổ phiếu 76,1%, ghi nhận hiệu quả sử dụng vốn và khả năng tạo giá trị cho cổ đông.",
+      "link": "https://cafef.vn/vib-6-nam-lien-tiep-trong-top-50-cong-ty-kinh-doanh-hieu-qua-nhat-viet-nam-188261129223252227.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Mon, 30 Nov 2026 07:30:00 +0700",
+      "timestamp": 1795998600.0
     },
     {
       "title": "Quỹ ETF FUEVCDIV chính thức lên sàn HOSE: Giải mã chiến lược đầu tư cổ tức mô phỏng chỉ số VNDIVIDEND",
       "description": "7.1 triệu chứng chỉ quỹ ETF FUEVCDIV do VCAM quản lý đã chính thức giao dịch trên HOSE từ ngày 27/11/2026, mang đến công cụ đầu tư chuẩn hóa vào nhóm doanh nghiệp trả cổ tức tiền mặt hiệu quả.",
       "link": "http://vietstock.vn/2026/11/quy-etf-fuevcdiv-chinh-thuc-len-san-hose-giai-ma-chien-luoc-dau-tu-co-tuc-mo-phong-chi-so-vndividend-3358-1518651.htm",
+      "source": "Vietstock - Chứng khoán",
+      "published": "Mon, 30 Nov 2026 06:02:00 +0700",
+      "timestamp": 1795993320.0
+    },
+    {
+      "title": "30/11: Đọc gì trước giờ giao dịch chứng khoán?",
+      "description": "Cùng điểm lại những tin tức tài chính - kinh tế trong nước và quốc tế đáng chú ý trong những ngày cuối tuần trước giờ giao dịch hôm nay.",
+      "link": "http://vietstock.vn/2026/11/3011-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1518945.htm",
       "source": "Vietstock - Chứng khoán",
       "published": "Mon, 30 Nov 2026 06:02:00 +0700",
       "timestamp": 1795993320.0
@@ -1236,7 +1300,7 @@
       "title": "CII đổi phương án sử dụng hơn 5,200 tỷ đồng vừa huy động từ trái phiếu",
       "description": "Sau khi huy động gần 5,218 tỷ đồng từ 3,160 nhà đầu tư, CII thay đổi kế hoạch phân bổ vốn, giảm đầu tư cho cao tốc TPHCM - Trung Lương - Mỹ Thuận xuống 4,000 tỷ đồng. Phần còn lại được chuyển sang hợp tác và góp vốn tại các đơn vị liên quan.",
       "link": "http://vietstock.vn/2026/11/cii-doi-phuong-an-su-dung-hon-5200-ty-dong-vua-huy-dong-tu-trai-phieu-785-1518382.htm",
-      "source": "Vietstock - Chứng khoán",
+      "source": "Vietstock - Doanh nghiệp",
       "published": "Fri, 27 Nov 2026 11:45:27 +0700",
       "timestamp": 1795754727.0
     },
@@ -1260,7 +1324,7 @@
       "title": "Sau 5 phiên giảm sàn liên tiếp, HSL giải trình ra sao?",
       "description": "CTCP Công nghệ Sinh học Helios (HOSE: HSL) ghi nhận cổ phiếu “lau sàn” 5 phiên liên tiếp từ 19-26/11 và hiện chưa có dấu hiệu hạ nhiệt. HSL đã có văn bản giải trình gửi đến Sở Giao dịch Chứng khoán Hồ Chí Minh (HOSE).",
       "link": "http://vietstock.vn/2026/11/sau-5-phien-giam-san-lien-tiep-hsl-giai-trinh-ra-sao-830-1518397.htm",
-      "source": "Vietstock - Chứng khoán",
+      "source": "Vietstock - Cổ phiếu",
       "published": "Fri, 27 Nov 2026 11:35:30 +0700",
       "timestamp": 1795754130.0
     },
@@ -2335,70 +2399,6 @@
       "source": "CafeF - Ngân hàng",
       "published": "Thu, 26 Nov 2026 03:04:00 +0700",
       "timestamp": 1795637040.0
-    },
-    {
-      "title": "Từ hôm nay (26/11), ngân hàng tư nhân lớn nhất hệ thống điều chỉnh lãi suất tiết kiệm",
-      "description": "Từ ngày 26/11, VPBank giảm lãi suất tiết kiệm từ 0,1–0,5 điểm % tại một số kỳ hạn. Tuy nhiên, ngân hàng vẫn duy trì mức lãi suất cao nhất 7,1%/năm đối với tiền gửi trực tuyến kỳ hạn 15–18 tháng.",
-      "link": "https://cafef.vn/tu-hom-nay-26-11-ngan-hang-tu-nhan-lon-nhat-he-thong-dieu-chinh-lai-suat-tiet-kiem-188261125223209256.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Thu, 26 Nov 2026 01:00:00 +0700",
-      "timestamp": 1795629600.0
-    },
-    {
-      "title": "Từng mất gần triệu USD chỉ trong 1 tháng, CEO chứng khoán tiết lộ điều tự hào nhất sau 20 năm",
-      "description": "Từ một người trẻ bước vào thị trường chứng khoán với khát vọng làm giàu đến vị trí Tổng Giám đốc ABS, anh Nguyễn Quang Đạt đã trải qua nhiều bước ngoặt, với những bài học đắt giá về đầu tư và quản trị rủi ro.",
-      "link": "https://cafef.vn/tung-mat-gan-trieu-usd-chi-trong-1-thang-ceo-chung-khoan-tiet-lo-dieu-tu-hao-nhat-sau-20-nam-188261125230316369.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Thu, 26 Nov 2026 00:05:00 +0700",
-      "timestamp": 1795626300.0
-    },
-    {
-      "title": "ETF vàng toàn cầu có tuần bán mạnh nhất kể từ tháng 6, điều gì đang xảy ra?",
-      "description": "Áp lực từ kỳ vọng chính sách tiền tệ cứng rắn hơn của Fed, đồng USD và nhu cầu thanh khoản đang khiến các quỹ ETF vàng đảo chiều sau nhiều tháng hút vốn.",
-      "link": "https://cafef.vn/etf-vang-toan-cau-co-tuan-ban-manh-nhat-ke-tu-thang-6-dieu-gi-dang-xay-ra-188261125221802966.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Thu, 26 Nov 2026 00:05:00 +0700",
-      "timestamp": 1795626300.0
-    },
-    {
-      "title": "Gần 400.000 tỷ đồng trái phiếu chờ thanh toán năm 2027, doanh nghiệp nào dẫn đầu?",
-      "description": "Nghĩa vụ thanh toán gốc và lãi trái phiếu doanh nghiệp trong năm 2027 dự kiến tăng gần 29% so với năm 2026, trong đó bất động sản và ngân hàng chiếm hơn 77% tổng giá trị phải trả.",
-      "link": "https://cafef.vn/gan-400000-ty-dong-trai-phieu-cho-thanh-toan-nam-2027-doanh-nghiep-nao-dan-dau-188261125113219716.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Thu, 26 Nov 2026 00:04:00 +0700",
-      "timestamp": 1795626240.0
-    },
-    {
-      "title": "Một cổ phiếu HoSE bất ngờ \"rơi thẳng đứng\", bốc hơi gần nửa thị giá chưa đầy một tháng",
-      "description": "Thanh khoản cũng sụt giảm mạnh, từ hàng triệu cổ phiếu mỗi phiên xuống chỉ còn vài chục nghìn đơn vị trong những phiên gần đây, cho thấy áp lực bán lớn nhưng gần như không có lực cầu hấp thụ.",
-      "link": "https://cafef.vn/mot-co-phieu-hose-bat-ngo-roi-thang-dung-boc-hoi-gan-nua-thi-gia-chua-day-mot-thang-188261125212706652.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Thu, 26 Nov 2026 00:02:00 +0700",
-      "timestamp": 1795626120.0
-    },
-    {
-      "title": "Thấy gì từ việc loạt \"ngôi sao\" một thời PNJ, FPT, DGC lao dốc 60-85% từ đỉnh?",
-      "description": "Theo Tổng Giám đốc FIDT, bước sang năm 2027, nhà đầu tư cần phân tích lại mô hình kinh doanh của doanh nghiệp trước khi định giá cổ phiếu.",
-      "link": "https://cafef.vn/thay-gi-tu-viec-loat-ngoi-sao-mot-thoi-pnj-fpt-dgc-lao-doc-60-85-tu-dinh-188261125110420162.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Thu, 26 Nov 2026 00:02:00 +0700",
-      "timestamp": 1795626120.0
-    },
-    {
-      "title": "Agribank rao bán khoản nợ hơn 84,9 tỷ đồng, không còn tài sản bảo đảm",
-      "description": "Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank) Chi nhánh Tây Hồ vừa thông báo tìm tổ chức đấu giá để bán khoản nợ của Công ty Cổ phần Febecom.",
-      "link": "https://cafef.vn/ngan-hang-rao-ban-khoan-no-hon-849-ty-dong-cua-mot-cong-ty-khong-con-tai-san-bao-dam-188261125214733682.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Wed, 25 Nov 2026 22:41:00 +0700",
-      "timestamp": 1795621260.0
-    },
-    {
-      "title": "Khối ngoại bất ngờ bán ròng 5.200 tỷ đồng, cổ phiếu nào bị xả nhiều nhất?",
-      "description": "Dòng tiền ngoại tiếp tục phân hóa mạnh, với hoạt động bán ròng tập trung tại VIC, tạo thêm sức ép lên diễn biến thị trường.",
-      "link": "https://vneconomy.vn/khoi-ngoai-bat-ngo-ban-rong-5200-ty-dong-co-phieu-nao-bi-xa-nhieu-nhat.htm",
-      "source": "VnEconomy - Chứng khoán",
-      "published": "Wed, 25 Nov 2026 14:51:06 +0000",
-      "timestamp": 1795618266.0
     }
   ]
 }
