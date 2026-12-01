@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "title": "Loạt cổ phiếu F&B về định giá dưới trung bình lịch sử, CTCK chỉ tên một \"ông lớn\" dự báo tăng trưởng hai chữ số, lợi suất cổ tức trên 10%",
+      "description": "Theo Maybank, sự phân hóa định giá giữa các doanh nghiệp ngày càng phản ánh khác biệt về chất lượng tăng trưởng, khả năng dự báo lợi nhuận và mức độ chống chịu trước áp lực chi phí.",
+      "link": "https://cafef.vn/loat-co-phieu-fb-ve-dinh-gia-duoi-trung-binh-lich-su-ctck-chi-ten-mot-ong-lon-du-bao-tang-truong-hai-chu-so-loi-suat-co-tuc-tren-10-188261201111642272.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Wed, 02 Dec 2026 00:05:00 +0700",
+      "timestamp": 1796144700.0
+    },
+    {
+      "title": "Một chỉ báo từng xuất hiện tại 4 đáy lớn của chứng khoán trong 10 năm qua đang trở lại",
+      "description": "Sau nhịp điều chỉnh sâu, thị trường đang xuất hiện một tín hiệu định giá đáng chú ý.",
+      "link": "https://cafef.vn/mot-chi-bao-tung-xuat-hien-tai-4-day-lon-cua-chung-khoan-trong-10-nam-qua-dang-tro-lai-188261201113728743.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Wed, 02 Dec 2026 00:04:00 +0700",
+      "timestamp": 1796144640.0
+    },
+    {
+      "title": "Khối ngoại \"xả\" 133.000 tỷ đồng cổ phiếu Việt Nam từ đầu năm, một phép tính hé lộ nguyên nhân",
+      "description": "Theo Mirae Asset, dù giá nhiều cổ phiếu đã chiết khấu mạnh, mức sinh lời kỳ vọng của thị trường chứng khoán Việt Nam khi quy đổi sang USD vẫn chưa đủ hấp dẫn đối với nhà đầu tư nước ngoài.",
+      "link": "https://cafef.vn/khoi-ngoai-xa-133000-ty-dong-co-phieu-viet-nam-tu-dau-nam-mot-phep-tinh-he-lo-nguyen-nhan-188261201142437472.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Wed, 02 Dec 2026 00:03:00 +0700",
+      "timestamp": 1796144580.0
+    },
+    {
+      "title": "CEO SGI Capital Lê Chí Phúc: Thị trường chứng khoán Việt Nam đang gợi nhớ giai đoạn cách đây 15 năm",
+      "description": "\"Định giá đã trở về vùng thấp tương đương những thời điểm khủng hoảng trong quá khứ, song chưa cho thấy sự phục hồi nhanh chóng như các giai đoạn trước\", chuyên gia chia sẻ.",
+      "link": "https://cafef.vn/ceo-sgi-capital-le-chi-phuc-thi-truong-chung-khoan-viet-nam-dang-goi-nho-giai-doan-cach-day-15-nam-188261128182442517.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Wed, 02 Dec 2026 00:01:00 +0700",
+      "timestamp": 1796144460.0
+    },
+    {
+      "title": "Hòa Phát lập công ty 100 tỷ đồng, con trai tỷ phú Trần Đình Long được giao quản lý vốn",
+      "description": "Hòa Phát (HOSE: HPG) vừa thành lập thêm một công ty con có vốn điều lệ 100 tỷ đồng trong lĩnh vực nguyên vật liệu. Đáng chú ý, người được giao quản lý phần vốn góp gần như toàn bộ của tập đoàn tại doanh nghiệp mới là ông Trần Vũ Minh, con trai Chủ tịch Trần Đình Long.",
+      "link": "http://vietstock.vn/2026/12/hoa-phat-lap-cong-ty-100-ty-dong-con-trai-ty-phu-tran-dinh-long-duoc-giao-quan-ly-von-737-1519821.htm",
+      "source": "Vietstock - Doanh nghiệp",
+      "published": "Tue, 01 Dec 2026 23:07:29 +0700",
+      "timestamp": 1796141249.0
+    },
+    {
+      "title": "VN-Index hồi phục mạnh, kỳ vọng chinh phục vùng 1700 điểm",
+      "description": "VnEconomy giới thiệu nhận định và khuyến nghị đầu tư của một số công ty chứng khoán về diễn biến thị trường ngày 2/12/2026.",
+      "link": "https://vneconomy.vn/vn-index-hoi-phuc-manh-ky-vong-chinh-phuc-vung-1700-diem.htm",
+      "source": "VnEconomy - Chứng khoán",
+      "published": "Tue, 01 Dec 2026 16:03:44 +0000",
+      "timestamp": 1796141024.0
+    },
+    {
+      "title": "Tổng tài sản của một ngân hàng Big4 bất ngờ giảm hơn 10.000 tỷ đồng – Lần đầu tiên thu hẹp quy mô sau 5 năm",
+      "description": "Sau 19 quý tăng trưởng liên tiếp, tổng tài sản của ngân hàng này bất ngờ sụt giảm trong quý III/2026. Tuy nhiên, dư nợ cho vay và tiền gửi khách hàng vẫn tăng thêm hàng chục nghìn tỷ đồng, trong khi lợi nhuận 9 tháng tăng gần 34% so với cùng kỳ.",
+      "link": "https://cafef.vn/tong-tai-san-cua-mot-ngan-hang-big4-bat-ngo-giam-hon-10000-ty-dong-lan-dau-tien-thu-hep-quy-mo-sau-5-nam-188261201234139013.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Tue, 01 Dec 2026 22:35:00 +0700",
+      "timestamp": 1796139300.0
+    },
+    {
       "title": "SCB đồng loạt thanh lý tài sản tại 4 chi nhánh, tiếp tục thu hẹp hoạt động",
       "description": "TPO - Sau khi đưa lãi suất tiết kiệm nhiều kỳ hạn về 0%/năm, Ngân hàng TMCP Sài Gòn (SCB) tiếp tục thông báo thanh lý toàn bộ tài sản, công cụ lao động và vật liệu tại 4 chi nhánh. Động thái diễn ra trong bối cảnh mạng lưới ngân hàng này chỉ còn 8 điểm giao dịch trên cả nước.",
       "link": "https://cafef.vn/scb-dong-loat-thanh-ly-tai-san-tai-4-chi-nhanh-tiep-tuc-thu-hep-hoat-dong-188261201214935219.chn",
@@ -2343,62 +2399,6 @@
       "source": "CafeF - Chứng khoán",
       "published": "Sat, 28 Nov 2026 00:05:00 +0700",
       "timestamp": 1795799100.0
-    },
-    {
-      "title": "Chủ tịch VNDIRECT Phạm Minh Hương tiết lộ danh mục tích sản gói gọn trong 2 cổ phiếu và lý do \"chưa bao giờ sợ thiếu tiền\"",
-      "description": "Theo Chủ tịch VNDIRECT, việc tiếp cận góc nhìn của các chuyên gia có thể giúp bổ sung hiểu biết, song quyết định cuối cùng vẫn phải thuộc về mỗi người.",
-      "link": "https://cafef.vn/chu-tich-vndirect-pham-minh-huong-tiet-lo-danh-muc-tich-san-goi-gon-trong-2-co-phieu-va-ly-do-chua-bao-gio-so-thieu-tien-188261127175814653.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Sat, 28 Nov 2026 00:04:00 +0700",
-      "timestamp": 1795799040.0
-    },
-    {
-      "title": "Có 1,5 tỷ đồng nên đầu tư gì khi nghỉ hưu?",
-      "description": "Theo chuyên gia, người về hưu cần ưu tiên ổn định nên dành nhiều tiền để gửi tiết kiệm, còn lại đầu tư vào quỹ mở trái phiếu và cổ phiếu.",
-      "link": "https://vnexpress.net/co-1-5-ty-dong-nen-dau-tu-gi-khi-nghi-huu-5149450.html",
-      "source": "VnExpress - Kinh doanh",
-      "published": "Sat, 28 Nov 2026 00:02:00 +0700",
-      "timestamp": 1795798920.0
-    },
-    {
-      "title": "Một cổ phiếu \"bốc đầu\" lên đỉnh lịch sử sau thông tin trả cổ tức tiền mặt khủng 254%",
-      "description": "Đà tăng của cổ phiếu diễn ra trong bối cảnh DN vừa công bố nghị quyết ĐHĐCĐ bất thường năm 2026, thông qua phương án tăng vốn điều lệ và điều chỉnh phương án phân phối lợi nhuận năm 2025.",
-      "link": "https://cafef.vn/mot-co-phieu-boc-dau-len-dinh-lich-su-sau-thong-tin-tra-co-tuc-tien-mat-khung-254-188261127154111305.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Sat, 28 Nov 2026 00:02:00 +0700",
-      "timestamp": 1795798920.0
-    },
-    {
-      "title": "Bắt Nguyễn Anh Đức chuyên dạy khởi nghiệp online về hành vi trốn thuế 1,2 tỷ",
-      "description": "Công an TP Hải Phòng vừa khởi tố bị can, bắt tạm giam Nguyễn Anh Đức (SN 1993) - Giám đốc Công ty CP Đào tạo phát triển doanh nghiệp Master Life về tội “Trốn thuế”. Anh Đức là người thường xuyên đăng tải những clip chia sẻ về các thành công của học viên sau khi học các khóa do Đức tổ chức giảng dạy để quảng bá, thu hút lượng lớn người quan tâm theo dõi.",
-      "link": "https://cafef.vn/bat-nguyen-anh-duc-chuyen-day-khoi-nghiep-online-ve-hanh-vi-tron-thue-12-ty-188261127231451625.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Fri, 27 Nov 2026 23:31:00 +0700",
-      "timestamp": 1795797060.0
-    },
-    {
-      "title": "Bắt Nguyễn Thị Tố Tâm SN 1974 để điều tra số tiền 4 tỷ đồng",
-      "description": "Cơ quan Công an đề nghị những ai phát sinh lợi nhuận trong việc giao dịch tiền với Nguyễn Thị Tố Tâm, những ai bị Tâm lừa đảo, liên hệ với cơ quan điều tra.",
-      "link": "https://cafef.vn/bat-nguyen-thi-to-tam-sn-1974-de-dieu-tra-so-tien-4-ty-dong-188261127075957003.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Fri, 27 Nov 2026 22:59:00 +0700",
-      "timestamp": 1795795140.0
-    },
-    {
-      "title": "Giá vàng nhẫn trơn, vàng miếng chiều tối 27/11 tại Bảo Tín Minh Châu, SJC, PNJ, DOJI và Bảo Tín Mạnh Hải bật tăng mạnh",
-      "description": "Chốt phiên 27/11, giá bán vàng miếng SJC tại cả 5 thương hiệu đồng loạt tăng 1,5 triệu đồng/lượng, lên mức 136 triệu đồng/lượng. Trong khi đó, giá mua vàng nhẫn tại SJC tăng tới 2,5 triệu đồng/lượng, lên mức 130,8 triệu đồng/lượng.",
-      "link": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-toi-27-11-tai-bao-tin-minh-chau-sjc-pnj-doji-va-bao-tin-manh-hai-bat-tang-manh-188261127074924289.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Fri, 27 Nov 2026 21:16:00 +0700",
-      "timestamp": 1795788960.0
-    },
-    {
-      "title": "Dấu ấn BIDV trên hành trình 30 năm của ngành chứng khoán Việt Nam",
-      "description": "Ngày 27/11/2026, tại Lễ kỷ niệm 30 năm ngày truyền thống ngành chứng khoán Việt Nam, Ngân hàng TMCP Đầu tư và Phát triển Việt Nam (BIDV) được Ủy ban Chứng khoán Nhà nước (UBCKNN) trao tặng Giấy khen ghi nhận đã có nhiều thành tích, đóng góp cho sự phát triển của thị trường chứng khoán Việt Nam.",
-      "link": "https://cafef.vn/dau-an-bidv-tren-hanh-trinh-30-nam-cua-nganh-chung-khoan-viet-nam-188261127205210343.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Fri, 27 Nov 2026 20:51:24 +0700",
-      "timestamp": 1795787484.0
     }
   ]
 }
