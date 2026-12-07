@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "title": "Cuộc họp Fed thử thách đà phục hồi của giá vàng trong tuần này",
+      "description": "Giá vàng đã phục hồi hai tuần liên tiếp, ngày càng thoát xa khỏi mức đáy của 15 tháng thiết lập trong tháng trước, nhưng giới phân tích cho rằng kết quả cuộc họp tuần này của Cục Dự trữ Liên bang Mỹ (Fed) có thể đặt ra trở ngại cho sự phục hồi đó...",
+      "link": "https://vneconomy.vn/cuoc-hop-fed-thu-thach-da-phuc-hoi-cua-gia-vang-trong-tuan-nay.htm",
+      "source": "VnEconomy - Chứng khoán",
+      "published": "Mon, 07 Dec 2026 00:34:26 +0000",
+      "timestamp": 1796603666.0
+    },
+    {
+      "title": "Hàng trăm nghìn giao dịch trong đường dây rửa tiền hơn 50.000 tỷ đồng",
+      "description": "Thuê, mua tài khoản ngân hàng của người Việt để luân chuyển tiền phạm tội, đường dây rửa tiền xuyên quốc gia đã thực hiện giao dịch hơn 50.000 tỷ đồng.",
+      "link": "https://cafef.vn/hang-tram-nghin-giao-dich-trong-duong-day-rua-tien-hon-50000-ty-dong-188261207071712065.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Mon, 07 Dec 2026 07:05:00 +0700",
+      "timestamp": 1796601900.0
+    },
+    {
+      "title": "Giá vàng miếng, vàng nhẫn 9999 sáng ngày 7/12 tại SJC, Bảo Tín Mạnh Hải, DOJI, PNJ,...",
+      "description": "Sáng 7/12, giá vàng trong nước nhìn chung đi ngang sau phiên tăng mạnh cuối tuần trước.",
+      "link": "https://cafef.vn/gia-vang-mieng-vang-nhan-9999-sang-ngay-7-12-tai-sjc-bao-tin-manh-hai-doji-pnj-188261207063007283.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Mon, 07 Dec 2026 06:29:00 +0700",
+      "timestamp": 1796599740.0
+    },
+    {
+      "title": "07/12: Đọc gì trước giờ giao dịch chứng khoán?",
+      "description": "Cùng điểm lại những tin tức tài chính - kinh tế trong nước và quốc tế đáng chú ý trong những ngày cuối tuần trước giờ giao dịch hôm nay.",
+      "link": "http://vietstock.vn/2026/12/0712-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1521181.htm",
+      "source": "Vietstock - Chứng khoán",
+      "published": "Mon, 07 Dec 2026 06:02:00 +0700",
+      "timestamp": 1796598120.0
+    },
+    {
+      "title": "Vì sao chứng khoán chưa bùng nổ dù lãi suất tiết kiệm dần hạ nhiệt?",
+      "description": "Lãi suất tiết kiệm đang hạ nhiệt nhưng tốc độ chậm và chưa đồng đều, khiến chứng khoán chỉ hưng phấn vài phiên rồi trở lại trạng thái ảm đạm.",
+      "link": "https://vnexpress.net/vi-sao-chung-khoan-chua-bung-no-du-lai-suat-tiet-kiem-dan-ha-nhiet-5153059.html",
+      "source": "VnExpress - Kinh doanh",
+      "published": "Mon, 07 Dec 2026 04:00:00 +0700",
+      "timestamp": 1796590800.0
+    },
+    {
+      "title": "Chuyên gia nghiêng về kịch bản giá vàng đi lên tuần này",
+      "description": "Một số chuyên gia nhận định vàng có dấu hiệu tạo đáy, song cũng có ý kiến cho rằng đà phục hồi vẫn mong manh trước cuộc họp của Fed.",
+      "link": "https://vnexpress.net/chuyen-gia-nghieng-ve-kich-ban-gia-vang-di-len-tuan-nay-5152923.html",
+      "source": "VnExpress - Kinh doanh",
+      "published": "Mon, 07 Dec 2026 03:26:27 +0700",
+      "timestamp": 1796588787.0
+    },
+    {
+      "title": "Có nên bắt đáy cổ phiếu đã giảm 50%?",
+      "description": "Cổ phiếu giảm sâu là cơ hội, nhưng cũng có thể tiếp tục lao dốc nếu doanh nghiệp gặp vấn đề, vậy bạn cần kiểm tra điều gì trước khi xuống tiền?",
+      "link": "https://vnexpress.net/co-nen-bat-day-co-phieu-da-giam-50-5152403.html",
+      "source": "VnExpress - Kinh doanh",
+      "published": "Mon, 07 Dec 2026 02:53:24 +0700",
+      "timestamp": 1796586804.0
+    },
+    {
       "title": "\"Soi\" Google Maps, Pyn Elite Fund phát hiện điều thú vị về Bách Hóa Xanh",
       "description": "Quỹ ngoại PYN Elite lựa chọn Thế Giới Di Động (MWG) là cổ phiếu tiêu điểm tháng 11, đồng thời đưa ra những dự phóng đáng chú ý về triển vọng kinh doanh, định giá và tỷ suất cổ tức của doanh nghiệp này.",
       "link": "https://cafef.vn/soi-google-maps-pyn-elite-fund-phat-hien-dieu-thu-vi-ve-bach-hoa-xanh-188261205084212907.chn",
@@ -777,17 +833,17 @@
       "timestamp": 1796385519.0
     },
     {
-      "title": "VNDIRECT muốn lập công ty con vốn tối thiểu 800 tỷ đồng tại VIFC",
-      "description": "VNDIRECT dự kiến trình cổ đông phương án thành lập công ty con để tham gia Trung tâm tài chính quốc tế Việt Nam (VIFC), với vốn điều lệ tối thiểu 800 tỷ đồng. Trước đó, nhiều ngân hàng và công ty chứng khoán cũng đã thông qua kế hoạch thành lập pháp nhân tại trung tâm này.",
-      "link": "http://vietstock.vn/2026/12/vndirect-muon-lap-cong-ty-con-von-toi-thieu-800-ty-dong-tai-vifc-737-1520882.htm",
+      "title": "VietCredit có kế hoạch tăng vốn lên gần 1,800 tỷ qua phát hành cổ phiếu thưởng và ESOP",
+      "description": "Công ty Tài chính Tổng hợp Cổ phần Tín Việt (VietCredit, UPCoM: TIN) vừa thông báo triển khai 2 phương án tăng vốn điều lệ gồm: Phát hành cổ phiếu để tăng vốn cổ phần từ nguồn vốn chủ sở hữu (cổ phiếu thưởng) và phát hành cổ phiếu theo phương án ESOP.",
+      "link": "http://vietstock.vn/2026/12/vietcredit-co-ke-hoach-tang-von-len-gan-1800-ty-qua-phat-hanh-co-phieu-thuong-va-esop-764-1520945.htm",
       "source": "Vietstock - Doanh nghiệp",
       "published": "Fri, 04 Dec 2026 18:32:00 +0700",
       "timestamp": 1796383920.0
     },
     {
-      "title": "VietCredit có kế hoạch tăng vốn lên gần 1,800 tỷ qua phát hành cổ phiếu thưởng và ESOP",
-      "description": "Công ty Tài chính Tổng hợp Cổ phần Tín Việt (VietCredit, UPCoM: TIN) vừa thông báo triển khai 2 phương án tăng vốn điều lệ gồm: Phát hành cổ phiếu để tăng vốn cổ phần từ nguồn vốn chủ sở hữu (cổ phiếu thưởng) và phát hành cổ phiếu theo phương án ESOP.",
-      "link": "http://vietstock.vn/2026/12/vietcredit-co-ke-hoach-tang-von-len-gan-1800-ty-qua-phat-hanh-co-phieu-thuong-va-esop-764-1520945.htm",
+      "title": "VNDIRECT muốn lập công ty con vốn tối thiểu 800 tỷ đồng tại VIFC",
+      "description": "VNDIRECT dự kiến trình cổ đông phương án thành lập công ty con để tham gia Trung tâm tài chính quốc tế Việt Nam (VIFC), với vốn điều lệ tối thiểu 800 tỷ đồng. Trước đó, nhiều ngân hàng và công ty chứng khoán cũng đã thông qua kế hoạch thành lập pháp nhân tại trung tâm này.",
+      "link": "http://vietstock.vn/2026/12/vndirect-muon-lap-cong-ty-con-von-toi-thieu-800-ty-dong-tai-vifc-737-1520882.htm",
       "source": "Vietstock - Doanh nghiệp",
       "published": "Fri, 04 Dec 2026 18:32:00 +0700",
       "timestamp": 1796383920.0
@@ -2343,62 +2399,6 @@
       "source": "CafeF - Chứng khoán",
       "published": "Wed, 02 Dec 2026 17:20:00 +0700",
       "timestamp": 1796206800.0
-    },
-    {
-      "title": "TPBank bất ngờ vươn lên dẫn đầu trong cuộc đua App ngân hàng được yêu thích nhất FChoice 2026",
-      "description": "Cuộc đua tại hạng mục App ngân hàng được yêu thích nhất trong khuôn khổ FChoice Awards 2026 đang xuất hiện diễn biến bất ngờ khi TPBank vươn lên dẫn đầu, vượt qua MB và bỏ xa Techcombank.",
-      "link": "https://cafef.vn/tpbank-bat-ngo-vuon-len-dan-dau-trong-cuoc-dua-app-ngan-hang-duoc-yeu-thich-nhat-fchoice-2026-188261202170414469.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Wed, 02 Dec 2026 17:18:00 +0700",
-      "timestamp": 1796206680.0
-    },
-    {
-      "title": "Công ty nghìn tỷ của Shark Liên vừa bị Thanh tra Chứng khoán xử phạt",
-      "description": "Doanh nghiệp nước sạch gắn liền với tên tuổi Shark Liên hiện có vốn điều lệ 2.310 tỷ đồng. Dù lợi nhuận năm 2025 tăng mạnh, công ty vẫn còn khoản lỗ lũy kế gần 950 tỷ đồng.",
-      "link": "https://cafef.vn/cong-ty-nghin-ty-cua-shark-lien-vua-bi-thanh-tra-chung-khoan-xu-phat-188261202171431761.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Wed, 02 Dec 2026 17:17:00 +0700",
-      "timestamp": 1796206620.0
-    },
-    {
-      "title": "Nhà đầu tư trong nước ra tay mạnh nhất khi M&A, thương vụ 'xuống tiền' của ông Phạm Nhật Vượng xếp thứ ba",
-      "description": "Thị trường M&A Việt Nam 10 tháng đầu năm 2026 chỉ ghi nhận 158 thương vụ, nhưng giá trị bình quân mỗi thương vụ được công bố đã lên 63,5 triệu USD, tăng khoảng 79% so với cùng kỳ. Theo KPMG Việt Nam, vốn đang dồn vào ít thương vụ hơn, và lần này nhà đầu tư trong nước đang là bên ra tay mạnh nhất.",
-      "link": "https://cafef.vn/nha-dau-tu-trong-nuoc-ra-tay-manh-nhat-khi-ma-thuong-vu-xuong-tien-cua-ong-pham-nhat-vuong-xep-thu-ba-188261202170340271.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Wed, 02 Dec 2026 17:17:00 +0700",
-      "timestamp": 1796206620.0
-    },
-    {
-      "title": "Một cổ phiếu ngân hàng bất ngờ phá đỉnh hơn 3 năm",
-      "description": "Đà tăng mạnh của thị giá cũng giúp vốn hóa tăng lên mức hơn 5.300 tỷ đồng.",
-      "link": "https://cafef.vn/mot-co-phieu-ngan-hang-bat-ngo-pha-dinh-hon-3-nam-188261202155225432.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Wed, 02 Dec 2026 17:04:00 +0700",
-      "timestamp": 1796205840.0
-    },
-    {
-      "title": "Tổng Giám đốc PNJ thừa nhận: 'Chúng tôi đã sai trong cách xử lý thu đổi sau khủng hoảng'",
-      "description": "Tổng Giám đốc Phan Quốc Công thừa nhận PNJ đã liên tục thay đổi chính sách thu đổi mà chưa đánh giá đầy đủ nghĩa vụ tài chính và nguồn lực thực tế là sai lầm.",
-      "link": "https://cafef.vn/tong-giam-doc-pnj-thua-nhan-chung-toi-da-sai-trong-cach-xu-ly-thu-doi-sau-khung-hoang-188261202152720438.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Wed, 02 Dec 2026 16:53:00 +0700",
-      "timestamp": 1796205180.0
-    },
-    {
-      "title": "Nhịp đập Thị trường 02/12: Nhóm cổ phiếu tài chính gây sức ép lên chỉ số",
-      "description": "Kết thúc phiên giao dịch, VN-Index giảm 6.33 điểm (-0.38%), xuống mức 1,669.74 điểm; HNX-Index giảm 1.95 điểm (-0.86%), xuống mức 225.36 điểm. Độ rộng toàn thị trường với sắc đỏ lấn lướt hơn khi bên bán có 366 mã giảm và bên mua có 274 mã tăng. Tương tự, sắc đỏ áp đảo trong rổ VN30 với 21 mã giảm, 7 mã tăng và 2 mã tham chiếu.",
-      "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0212-nhom-co-phieu-tai-chinh-gay-suc-ep-len-chi-so-1636-1519894.htm",
-      "source": "Vietstock - Cổ phiếu",
-      "published": "Wed, 02 Dec 2026 16:37:00 +0700",
-      "timestamp": 1796204220.0
-    },
-    {
-      "title": "34 năm chung hành trình, BVBank triển khai loạt ưu đãi và quà tặng hấp dẫn",
-      "description": "Hướng đến kỷ niệm 34 năm thành lập và chào đón Tết Nguyên đán Đinh Mùi 2027, Ngân hàng TMCP Bản Việt (BVBank) chính thức triển khai chương trình khuyến mại \"Chung hành trình, thêm thịnh vượng\" với loạt quà tặng và cơ hội trúng thưởng hấp dẫn.",
-      "link": "https://cafef.vn/34-nam-chung-hanh-trinh-bvbank-trien-khai-loat-uu-dai-va-qua-tang-hap-dan-188261202162838809.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Wed, 02 Dec 2026 16:30:00 +0700",
-      "timestamp": 1796203800.0
     }
   ]
 }
