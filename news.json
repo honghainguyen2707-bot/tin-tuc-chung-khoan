@@ -1,6 +1,478 @@
 {
   "items": [
     {
+      "title": "DNSE lần đầu được vinh danh tại giải thưởng quốc tế về trải nghiệm khách hàng CXP 2026",
+      "description": "Chứng khoán DNSE lần đầu tiên được vinh danh tại CXP Most Trusted Brand Awards 2026, giải thưởng uy tín hàng đầu khu vực châu Á - Thái Bình Dương về trải nghiệm khách hàng. Lễ trao giải diễn ra tối 9/12/2026, tại TP. Hồ Chí Minh.",
+      "link": "https://vneconomy.vn/dnse-lan-dau-duoc-vinh-danh-tai-giai-thuong-quoc-te-ve-trai-nghiem-khach-hang-cxp-2026.htm",
+      "source": "VnEconomy - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 07:36:03 +0000",
+      "timestamp": 1796888163.0
+    },
+    {
+      "title": "Sàn chứng khoán Tokyo tính kéo dài thời gian giao dịch",
+      "description": "Trước động thái kéo dài giờ giao dịch chứng khoán tại Mỹ và nhiều thị trường châu Á, Sàn giao dịch chứng khoán Tokyo (TSE) dự kiến xúc tiến thảo luận trong năm tới về việc mở thêm các phiên ngoài giờ...",
+      "link": "https://vneconomy.vn/san-chung-khoan-tokyo-tinh-keo-dai-thoi-gian-giao-dich.htm",
+      "source": "VnEconomy - Kinh tế thế giới",
+      "published": "Thu, 10 Dec 2026 07:21:12 +0000",
+      "timestamp": 1796887272.0
+    },
+    {
+      "title": "Nhịp đập Thị trường 10/12: Biên độ ngày càng thu hẹp, VN-Index 3 lần kiểm chứng ngưỡng 1,664 điểm",
+      "description": "Diễn biến giằng co tiếp tục xuất hiện trong phần còn lại của phiên sáng, với biên độ ngày càng thu hẹp. Tính trong phiên sáng, VN-Index đã có 3 lần lùi về 1,664 điểm rồi bật lên.",
+      "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1012-bien-do-ngay-cang-thu-hep-vn-index-3-lan-kiem-chung-nguong-1664-diem-1636-1522560.htm",
+      "source": "Vietstock - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 14:07:00 +0700",
+      "timestamp": 1796886420.0
+    },
+    {
+      "title": "Bất ngờ một cổ phiếu “tím lịm” sau 14 phiên giảm sàn liên tiếp",
+      "description": "Chỉ trong vòng ba tuần, cổ phiếu này đã đánh mất hơn 63% thị giá trước khi bất ngờ đảo chiều tăng kịch trần .",
+      "link": "https://cafef.vn/bat-ngo-mot-co-phieu-tim-lim-sau-14-phien-giam-san-lien-tiep-188261210140216943.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 14:02:00 +0700",
+      "timestamp": 1796886120.0
+    },
+    {
+      "title": "VinEnergo, Xuân Thiện, Xuân Cầu Holdings cùng đẩy mạnh đầu tư vào một lĩnh vực giàu tiềm năng",
+      "description": "Theo thống kê của MBS, 30 dự án điện mặt trời nổi bật ghi nhận những chuyển biến tích cực về pháp lý trong giai đoạn 2025-2026 có tổng công suất lên tới 5.375 MW, với tổng mức đầu tư hơn 110.000 tỷ đồng.",
+      "link": "https://cafef.vn/vinenergo-xuan-thien-xuan-cau-holdings-cung-day-manh-dau-tu-vao-mot-linh-vuc-giau-tiem-nang-188261210140029644.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 14:01:00 +0700",
+      "timestamp": 1796886060.0
+    },
+    {
+      "title": "Gần bốn thập kỷ Agribank đồng hành cùng phát triển đất nước",
+      "description": "Trong 38 năm, Agribank tập trung nguồn vốn phát triển \"tam nông\", thúc đẩy tín dụng xanh và chuyển đổi số, góp phần thay đổi diện mạo nông thôn, thu hẹp khoảng cách tiếp cận dịch vụ tài chính.",
+      "link": "https://vnexpress.net/gan-bon-thap-ky-agribank-dong-hanh-cung-phat-trien-dat-nuoc-5154597.html",
+      "source": "VnExpress - Kinh doanh",
+      "published": "Thu, 10 Dec 2026 14:00:00 +0700",
+      "timestamp": 1796886000.0
+    },
+    {
+      "title": "Ngân hàng xanh của năm 2026: Dẫn dắt dòng vốn, kiến tạo tương lai",
+      "description": "Không chỉ đưa hàng chục nghìn tỷ đồng vào các lĩnh vực phát triển bền vững, những ngân hàng tiên phong đang từng bước thay đổi phương thức quản trị, ứng dụng công nghệ và xây dựng hệ sinh thái tài chính phục vụ quá trình chuyển đổi xanh của nền kinh tế.",
+      "link": "https://cafef.vn/ngan-hang-xanh-cua-nam-2026-dan-dat-dong-von-kien-tao-tuong-lai-188261210134634102.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Thu, 10 Dec 2026 13:42:00 +0700",
+      "timestamp": 1796884920.0
+    },
+    {
+      "title": "Giá vàng SJC, vàng nhẫn 9999 chiều ngày 10/12",
+      "description": "Giá vàng thế giới bật tăng mạnh sau khi Cục Dự trữ Liên bang Mỹ (Fed) quyết định điều chỉnh lãi suất.",
+      "link": "https://cafef.vn/gia-vang-sang-10-12-the-gioi-bat-tang-manh-vang-sjc-vang-nhan-9999-lieu-co-tang-theo-188261210070738289.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Thu, 10 Dec 2026 13:30:00 +0700",
+      "timestamp": 1796884200.0
+    },
+    {
+      "title": "Báo cáo phát triển bền vững của doanh nghiệp Việt: Nhìn thẳng bức tranh “hai tốc độ” trước làn sóng chuẩn mực khu vực",
+      "description": "Trong vòng ba năm qua, các nền kinh tế tại châu Á – Thái Bình Dương áp dụng bắt buộc hoặc tự nguyện bộ chuẩn mực của Hội đồng Chuẩn mực Báo cáo Phát triển bền vững Quốc tế ISSB (IFRS S1, S2) đã chiếm gần 60 nghìn tỷ USD, tương đương khoảng 47% GDP toàn cầu; riêng khối ASEAN vượt mốc 80% GDP toàn khối.",
+      "link": "https://cafef.vn/bao-cao-phat-trien-ben-vung-cua-doanh-nghiep-viet-nhin-thang-buc-tranh-hai-toc-do-truoc-lan-song-chuan-muc-khu-vuc-188261210132435254.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 13:24:00 +0700",
+      "timestamp": 1796883840.0
+    },
+    {
+      "title": "Rục rịch huy động hơn 700 tỷ, một doanh nghiệp bị phạt nặng vì dùng sai mục đích 480 tỷ vốn phát hành trước đó, phải hoàn tiền kèm lãi cho nhà đầu tư",
+      "description": "Doanh nghiệp này đã sử dụng 260 tỷ đồng huy động từ phát hành cổ phiếu riêng lẻ để cho một bên liên quan vay thay vì trả nợ ngân hàng như phương án đã công bố.",
+      "link": "https://cafef.vn/ruc-rich-huy-dong-hon-700-ty-mot-doanh-nghiep-bi-phat-nang-vi-dung-sai-muc-dich-480-ty-von-phat-hanh-truoc-do-phai-hoan-tien-kem-lai-cho-nha-dau-tu-188261210132053939.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 13:20:00 +0700",
+      "timestamp": 1796883600.0
+    },
+    {
+      "title": "Hoa Sen Group xin ý kiến cổ đông mua lại tối đa 100 triệu cổ phiếu HSG",
+      "description": "Hoa Sen Group cho biết đây là biện pháp để chủ động bảo vệ lợi ích của cổ đông và nhà đầu tư, cũng như uy tín và giá trị của cổ phiếu HSG.",
+      "link": "https://cafef.vn/hoa-sen-group-xin-y-kien-co-dong-mua-lai-toi-da-100-trieu-co-phieu-hsg-188261210131508008.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 13:14:00 +0700",
+      "timestamp": 1796883240.0
+    },
+    {
+      "title": "Tổng Giám đốc HOSE: Nhà đầu tư tổ chức tìm kiếm bằng chứng định lượng",
+      "description": "Ngay trong phiên giao dịch đầu tiên tập trung về HOSE ngày 28/12/2026, chỉ số VN-Index sẽ phản ánh ngay lập tức các cổ phiếu chuyển từ HNX sang (trong khi các rổ chỉ số thành phần khác chưa tính ngay), đồng thời thị trường vận hành cơ chế phân bảng mới với khoảng 151–155 cổ phiếu vào Bảng Chính (Prime Board).",
+      "link": "https://cafef.vn/tong-giam-doc-hose-nha-dau-tu-to-chuc-tim-kiem-bang-chung-dinh-luong-188261210130708083.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 13:07:00 +0700",
+      "timestamp": 1796882820.0
+    },
+    {
+      "title": "Phân tích kỹ thuật phiên chiều 10/12: Tâm lý thận trọng bao trùm",
+      "description": "VN-Index giằng co đồng thời xuất hiện mẫu hình nến thân nhỏ kèm theo khối lượng giao dịch thấp. HNX-Index giằng co đồng thời xuất hiện mẫu hình nến gần giống Long-Legged Doji và tiếp tục kiểm tra lại ngưỡng Fibonacci Projection 100%.",
+      "link": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-1012-tam-ly-than-trong-bao-trum-585-1522612.htm",
+      "source": "Vietstock - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 13:04:24 +0700",
+      "timestamp": 1796882664.0
+    },
+    {
+      "title": "Góc khuất nợ vay và chất lượng lợi nhuận trên báo cáo tài chính nhóm bất động sản",
+      "description": "Bất động sản được xem là nhóm khó đánh giá khi phân tích bằng báo cáo tài chính (BCTC), xuất phát từ hoạt động kinh doanh với nhiều đơn vị thành viên để tham gia vào quá trình mua quỹ đất, phát triển dự án hay bán hàng. Điều này dẫn đến các khoản nợ và tài sản không được phản ánh đầy đủ nếu chỉ nhìn trên BCTC hợp nhất.",
+      "link": "http://vietstock.vn/2026/12/goc-khuat-no-vay-va-chat-luong-loi-nhuan-tren-bao-cao-tai-chinh-nhom-bat-dong-san-737-1520792.htm",
+      "source": "Vietstock - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 13:02:00 +0700",
+      "timestamp": 1796882520.0
+    },
+    {
+      "title": "Giá vàng bạc 10/12 biến động mạnh: Cập nhật mới nhất tại Phú Quý, DOJI, SJC, BTMC, BTMH",
+      "description": "Cập nhật giá vàng bạc 10/12 mới nhất tại Phú Quý, DOJI, SJC, BTMC, BTMH phân hóa mạnh.",
+      "link": "https://cafef.vn/gia-vang-bac-10-12-bien-dong-manh-cap-nhat-moi-nhat-tai-phu-quy-doji-sjc-btmc-btmh-188261210130100839.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 13:00:00 +0700",
+      "timestamp": 1796882400.0
+    },
+    {
+      "title": "Giao dịch hợp đồng tương lai chỉ số VN30 sôi động trong tháng 11",
+      "description": "Theo số liệu của Sở Giao dịch Chứng khoán Hà Nội (HNX), thị trường giao dịch chứng khoán phái sinh tháng 11/2026 giao dịch sôi động trở lại.",
+      "link": "http://vietstock.vn/2026/12/giao-dich-hop-dong-tuong-lai-chi-so-vn30-soi-dong-trong-thang-11-4186-1522613.htm",
+      "source": "Vietstock - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 12:51:46 +0700",
+      "timestamp": 1796881906.0
+    },
+    {
+      "title": "BIDV chào bán 8,000 tỷ đồng trái phiếu đợt 1, mở màn kế hoạch huy động 20,000 tỷ",
+      "description": "Ngày 08/12, Ngân hàng TMCP Đầu tư và Phát triển Việt Nam (BIDV, HOSE: BID) nhận được Giấy chứng nhận đăng ký chào bán trái phiếu ra công chúng của UBCKNN. Đồng thời, chào bán trái phiếu đợt 1 với 2 mã trái phiếu: BIDC12628 và BIDC12629.",
+      "link": "http://vietstock.vn/2026/12/bidv-chao-ban-8000-ty-dong-trai-phieu-dot-1-mo-man-ke-hoach-huy-dong-20000-ty-3118-1522593.htm",
+      "source": "Vietstock - Doanh nghiệp",
+      "published": "Thu, 10 Dec 2026 12:49:59 +0700",
+      "timestamp": 1796881799.0
+    },
+    {
+      "title": "Ngân hàng thứ ba giảm lãi suất trong hai tuần",
+      "description": "Sau gần nửa năm duy trì lãi suất niêm yết 7% một năm, VIB lần đầu hạ 0,5 điểm phần trăm tiền gửi trực tuyến với kỳ hạn từ 6 tháng trở lên.",
+      "link": "https://vnexpress.net/ngan-hang-thu-ba-giam-lai-suat-trong-hai-tuan-5154565.html",
+      "source": "VnExpress - Kinh doanh",
+      "published": "Thu, 10 Dec 2026 12:40:03 +0700",
+      "timestamp": 1796881203.0
+    },
+    {
+      "title": "Tập đoàn Bảo Việt hơn một thập kỷ được vinh danh Top 10 Doanh nghiệp bền vững nhất Việt Nam",
+      "description": "Ngày 09/12/2026, Lễ công bố các doanh nghiệp bền vững Việt Nam năm 2026 đã diễn ra tại Hà Nội, quy tụ đại diện lãnh đạo các bộ, ban, ngành, tổ chức và đông đảo cộng đồng doanh nghiệp. Tại sự kiện, Tập đoàn Bảo Việt (HOSE: BVH) tiếp tục được vinh danh trong Top 10 Doanh nghiệp bền vững Việt Nam lĩnh vực thương mại - dịch vụ.",
+      "link": "http://vietstock.vn/2026/12/tap-doan-bao-viet-hon-mot-thap-ky-duoc-vinh-danh-top-10-doanh-nghiep-ben-vung-nhat-viet-nam-737-1522609.htm",
+      "source": "Vietstock - Doanh nghiệp",
+      "published": "Thu, 10 Dec 2026 12:34:34 +0700",
+      "timestamp": 1796880874.0
+    },
+    {
+      "title": "GVR sắp họp ĐHĐCĐ bất thường sửa đổi ngành nghề và bầu HĐQT nhiệm kỳ 2027 - 2032",
+      "description": "Tập đoàn Công nghiệp Cao su Việt Nam - CTCP (HOSE: GVR) dự kiến tổ chức ĐHĐCĐ bất thường năm 2026, với hai nội dung trọng tâm là điều chỉnh danh mục ngành nghề kinh doanh và bầu mới toàn bộ HĐQT, Ban kiểm soát nhiệm kỳ 2027 - 2032.",
+      "link": "http://vietstock.vn/2026/12/gvr-sap-hop-dhdcd-bat-thuong-sua-doi-nganh-nghe-va-bau-hdqt-nhiem-ky-2027-2032-737-1522600.htm",
+      "source": "Vietstock - Doanh nghiệp",
+      "published": "Thu, 10 Dec 2026 12:32:13 +0700",
+      "timestamp": 1796880733.0
+    },
+    {
+      "title": "Một cổ phiếu ngân hàng từ trần rớt xuống sàn rồi bật ngược tăng 10% sáng 10/12",
+      "description": "Nếu giữ được sắc xanh đến cuối ngày, đây sẽ là phiên tăng thứ 12 liên tiếp của cổ phiếu này.",
+      "link": "https://cafef.vn/mot-co-phieu-ngan-hang-tu-tran-rot-xuong-san-roi-bat-nguoc-tang-10-sang-10-12-188261210121749604.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Thu, 10 Dec 2026 12:31:00 +0700",
+      "timestamp": 1796880660.0
+    },
+    {
+      "title": "Nhựa An Phát Xanh bị phạt và truy thu thuế hơn 2.8 tỷ đồng",
+      "description": "CTCP Nhựa An Phát Xanh (HOSE: AAA) nhận quyết định xử phạt vi phạm hành chính về thuế qua kiểm tra thuế từ Cục Thuế, với tổng số tiền phạt, truy thu và tiền chậm nộp hơn 2.8 tỷ đồng.",
+      "link": "http://vietstock.vn/2026/12/nhua-an-phat-xanh-bi-phat-va-truy-thu-thue-hon-28-ty-dong-737-1522514.htm",
+      "source": "Vietstock - Doanh nghiệp",
+      "published": "Thu, 10 Dec 2026 12:20:31 +0700",
+      "timestamp": 1796880031.0
+    },
+    {
+      "title": "Nhóm CII mua thêm hơn 1.34 triệu cổ phiếu PC1, nâng sở hữu lên 15.39%",
+      "description": "Sở hữu của nhóm CII tại PC1 tăng lên 15.39% sau đợt mua hơn 1.34 triệu cp ngày 08/12, sau khi lãnh đạo CII công khai mục tiêu nắm giữ 20.1% vốn tại ĐHĐCĐ bất thường của CII ngày 07/12.",
+      "link": "http://vietstock.vn/2026/12/nhom-cii-mua-them-hon-134-trieu-co-phieu-pc1-nang-so-huu-len-1539-739-1522561.htm",
+      "source": "Vietstock - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 12:18:11 +0700",
+      "timestamp": 1796879891.0
+    },
+    {
+      "title": "VC7 kiện toàn bộ máy, thay loạt lãnh đạo cấp cao",
+      "description": "CTCP Tập đoàn BGI (HNX: VC7) vừa có loạt thay đổi vị trí nhân sự cấp cao, hiệu lực từ ngày 08/12. Đồng thời, Công ty điều chỉnh cơ cấu tổ chức thông qua việc thành lập mới và giải thể một số ban, phòng trực thuộc.",
+      "link": "http://vietstock.vn/2026/12/vc7-kien-toan-bo-may-thay-loat-lanh-dao-cap-cao-214-1522582.htm",
+      "source": "Vietstock - Doanh nghiệp",
+      "published": "Thu, 10 Dec 2026 12:08:56 +0700",
+      "timestamp": 1796879336.0
+    },
+    {
+      "title": "Sắc đỏ quay lại, thanh khoản cực thấp, cổ phiếu vừa và nhỏ có lợi thế",
+      "description": "Sự hưng phấn hôm qua đã không còn, thị trường sáng nay nhuộm đỏ các bảng điện khi dòng tiền mua chững lại. Giá trị khớp lệnh sàn HoSE chỉ đạt xấp xỉ 2.932 tỷ đồng chưa bao gồm thỏa thuận, mức thấp kỷ lục kể từ thời điểm “kẹt lệnh” năm 2021.",
+      "link": "https://vneconomy.vn/sac-do-quay-lai-thanh-khoan-cuc-thap-co-phieu-vua-va-nho-co-loi-the.htm",
+      "source": "VnEconomy - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 05:02:30 +0000",
+      "timestamp": 1796878950.0
+    },
+    {
+      "title": "Fed tăng lãi suất, Việt Nam chịu tác động gì?",
+      "description": "Cục Dự trữ Liên bang Mỹ (Fed) đã tăng lãi suất thêm 0,25 điểm phần trăm, Việt Nam có chịu tác động từ chính sách này?",
+      "link": "https://cafef.vn/fed-tang-lai-suat-viet-nam-chiu-tac-dong-gi-188261210111755723.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Thu, 10 Dec 2026 11:59:00 +0700",
+      "timestamp": 1796878740.0
+    },
+    {
+      "title": "Hai bảng cổ phiếu mới tại HOSE kỳ vọng thúc đẩy cải thiện cơ cấu cổ đông, tăng free-float",
+      "description": "Chiều ngày 09/12/2026, Sở Giao dịch Chứng khoán Việt Nam (VNX) tổ chức Hội thảo phổ biến về sắp xếp, tổ chức lại thị trường giao dịch cổ phiếu niêm yết và chuyển giao cổ phiếu niêm yết theo Thông tư 139 ngày 30/12/2025 của Bộ Tài chính.",
+      "link": "http://vietstock.vn/2026/12/hai-bang-co-phieu-moi-tai-hose-ky-vong-thuc-day-cai-thien-co-cau-co-dong-tang-free-float-143-1522566.htm",
+      "source": "Vietstock - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 11:30:13 +0700",
+      "timestamp": 1796877013.0
+    },
+    {
+      "title": "Cổ đông Nhật nhận hơn 500 tỷ đồng cổ tức từ Nhựa Tiền Phong sau 9 năm",
+      "description": "Sau khi trở thành cổ đông lớn năm 2017, Sekisui Chemical nhận tổng cộng 543 tỷ đồng cổ tức tiền mặt từ Nhựa Tiền Phong, tính cả đợt sắp tới.",
+      "link": "https://vnexpress.net/co-dong-nhat-nhan-hon-500-ty-dong-co-tuc-tu-nhua-tien-phong-sau-9-nam-5154507.html",
+      "source": "VnExpress - Kinh doanh",
+      "published": "Thu, 10 Dec 2026 11:17:13 +0700",
+      "timestamp": 1796876233.0
+    },
+    {
+      "title": "Lãi suất cao khiến doanh số bán nhà ở Mỹ thấp nhất hơn 16 năm",
+      "description": "Một chỉ số được theo dõi sát sao về sức khỏe thị trường nhà ở tại Mỹ đã giảm xuống mức thấp nhất kể từ năm 2010...",
+      "link": "https://vneconomy.vn/lai-suat-cao-khien-doanh-so-ban-nha-o-my-thap-nhat-hon-16-nam.htm",
+      "source": "VnEconomy - Kinh tế thế giới",
+      "published": "Thu, 10 Dec 2026 04:11:59 +0000",
+      "timestamp": 1796875919.0
+    },
+    {
+      "title": "Chính thức công bố tiền gửi dân cư, chính quyền địa phương, tổ chức tài chính, phi tài chính,... tại hệ thống ngân hàng",
+      "description": "NHNN vừa công bố số liệu tiền gửi tháng 9/2026 với phân loại mới, thay vì chỉ chia thành 2 nhóm tổ chức kinh tế và dân cư như trước đây.",
+      "link": "https://cafef.vn/chinh-thuc-cong-bo-tien-gui-dan-cu-chinh-quyen-dia-phuong-to-chuc-tai-chinh-phi-tai-chinh-tai-he-thong-ngan-hang-188261210105832758.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Thu, 10 Dec 2026 10:58:00 +0700",
+      "timestamp": 1796875080.0
+    },
+    {
+      "title": "Giá vàng hôm nay 10/12: Quay đầu tăng sau 3 ngày giảm liên tiếp",
+      "description": "Với 2 lần điều chỉnh trong chiều qua, giá vàng sáng nay ghi nhận mức tăng từ 500.000 đồng đến 1,4 triệu đồng mỗi lượng.",
+      "link": "https://cafef.vn/gia-vang-hom-nay-10-12-quay-dau-tang-sau-3-ngay-giam-lien-tiep-188261210104804585.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 10:48:00 +0700",
+      "timestamp": 1796874480.0
+    },
+    {
+      "title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
+      "description": "Theo Viện kiểm sát, bị cáo Tống Thị Kim Liên là người có chức vụ, quyền hạn trong doanh nghiệp tư nhân nhưng đã nhận hơn 31 tỷ đồng để tạo dòng tiền \"khống\" cho Egroup theo yêu cầu của Shark Thủy. Hành vi này đủ yếu tố cấu thành tội “Nhận hối lộ”.",
+      "link": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 10:10:00 +0700",
+      "timestamp": 1796872200.0
+    },
+    {
+      "title": "Chứng khoán Thành Công chốt thời gian chào bán 57,8 triệu cổ phiếu cho cổ đông",
+      "description": "Ngày 22/12 tới, Chứng khoán Thành Công sẽ chốt danh sách cổ đông chào bán 57,8 triệu cổ phiếu cho cổ đông hiện hữu.",
+      "link": "https://cafef.vn/chung-khoan-thanh-cong-chot-thoi-gian-chao-ban-578-trieu-co-phieu-cho-co-dong-188261210093601652.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 10:00:00 +0700",
+      "timestamp": 1796871600.0
+    },
+    {
+      "title": "Ngày 10/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
+      "description": "Các cổ phiếu nóng được phân tích trong báo cáo của Phòng Tư vấn Vietstock gồm: BVH, DPM, FPT, GAS, OCB, PLX, STB, SHB, VNM, VPB.",
+      "link": "http://vietstock.vn/2026/12/ngay-10122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1522386.htm",
+      "source": "Vietstock - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 10:00:00 +0700",
+      "timestamp": 1796871600.0
+    },
+    {
+      "title": "TTL liên tiếp biến động cổ đông, công ty mẹ cũng muốn thoái bớt vốn",
+      "description": "Tổng Công ty Thăng Long - CTCP (HNX: TTL) công bố công ty mẹ là Công ty TNHH Đầu tư và Xây dựng TNG muốn thoái bớt vốn khi đăng ký bán 1.9 triệu cp.",
+      "link": "http://vietstock.vn/2026/12/ttl-lien-tiep-bien-dong-co-dong-cong-ty-me-cung-muon-thoai-bot-von-739-1522418.htm",
+      "source": "Vietstock - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 10:00:00 +0700",
+      "timestamp": 1796871600.0
+    },
+    {
+      "title": "Giá vàng 9999 Bảo Tín Minh Châu hôm nay 10/12/2026 bao nhiêu 1 chỉ?",
+      "description": "Giá vàng hôm nay 10/12/2026, cập nhật mới nhất giá vàng 9999 tại Bảo Tín Minh Châu cùng nhiều thương hiệu lớn trên thị trường.",
+      "link": "https://cafef.vn/gia-vang-9999-bao-tin-minh-chau-hom-nay-10-12-2026-bao-nhieu-1-chi-188261210095913192.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 09:59:00 +0700",
+      "timestamp": 1796871540.0
+    },
+    {
+      "title": "Xử phạt một doanh nghiệp trong ngành nhựa",
+      "description": "Nhựa Việt Thành bị xử phạt vi phạm hành chính trong lĩnh vực chứng khoán và thị trường chứng khoán.",
+      "link": "https://cafef.vn/xu-phat-mot-doanh-nghiep-trong-nganh-nhua-188261210093519765.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 09:59:00 +0700",
+      "timestamp": 1796871540.0
+    },
+    {
+      "title": "Sáng 10/12: Tỷ giá USD tại các ngân hàng thương mại tiếp tục hạ nhiệt",
+      "description": "Ngày 10/12, NHNN niêm yết tỷ giá trung tâm ở mức 25.692 đồng. Theo khảo sát của thoibaonganhang.vn sáng nay, giá mua-bán USD tại tất cả các ngân hàng thương mại được điều chỉnh giảm với biên độ phổ biến từ 50-100 đồng so với phiên trước.",
+      "link": "https://cafef.vn/sang-10-12-ty-gia-usd-tai-cac-ngan-hang-thuong-mai-tiep-tuc-ha-nhiet-188261210093008114.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Thu, 10 Dec 2026 09:55:00 +0700",
+      "timestamp": 1796871300.0
+    },
+    {
+      "title": "Hạ viện Mỹ thông qua dự luật cấm quan chức mua cổ phiếu",
+      "description": "Quan chức Mỹ có thể bị cấm mua cổ phiếu, nhằm xoa dịu lo ngại của cử tri về nguy cơ giao dịch nội gián.",
+      "link": "https://vnexpress.net/ha-vien-my-thong-qua-du-luat-cam-quan-chuc-mua-co-phieu-5154482.html",
+      "source": "VnExpress - Kinh doanh",
+      "published": "Thu, 10 Dec 2026 09:50:11 +0700",
+      "timestamp": 1796871011.0
+    },
+    {
+      "title": "Sông Đà hạ 30% kế hoạch lợi nhuận trước thuế 2026, chốt ngày tạm ứng cổ tức tiền 10%",
+      "description": "HĐQT Tổng Công ty Sông Đà - CTCP (UPCoM: SJG) điều chỉnh giảm chỉ tiêu lợi nhuận năm 2026, đồng thời chuẩn bị chốt danh sách cổ đông để tạm ứng cổ tức tiền mặt tỷ lệ 10%.",
+      "link": "http://vietstock.vn/2026/12/song-da-ha-30-ke-hoach-loi-nhuan-truoc-thue-2026-chot-ngay-tam-ung-co-tuc-tien-10-738-1522398.htm",
+      "source": "Vietstock - Doanh nghiệp",
+      "published": "Thu, 10 Dec 2026 09:49:05 +0700",
+      "timestamp": 1796870945.0
+    },
+    {
+      "title": "Bloomberg: Singapore lên kế hoạch ra mắt thị trường dự đoán đầu tiên tại châu Á",
+      "description": "Sở Giao dịch Singapore (SGX) đang chuẩn bị tham gia thị trường dự đoán, hướng tới trở thành sàn giao dịch đầu tiên tại châu Á được cấp phép cung cấp các hợp đồng phái sinh cho phép nhà đầu tư dự đoán “có” hoặc “không” về một sự kiện...",
+      "link": "https://vneconomy.vn/bloomberg-singapore-len-ke-hoach-ra-mat-thi-truong-du-doan-dau-tien-tai-chau-a.htm",
+      "source": "VnEconomy - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 02:40:01 +0000",
+      "timestamp": 1796870401.0
+    },
+    {
+      "title": "TPBank chi hơn 1,200 tỷ mua lại trái phiếu trước hạn trong tháng 12",
+      "description": "Ngày 08/12, Ngân hàng TMCP Tiên Phong (TPBank, HOSE: TPB) thông qua phương án mua lại trước hạn lô trái phiếu mã TPB12601 trị giá 200 tỷ đồng, đồng thời công bố kết quả tất toán sớm 2 lô trái phiếu khác với tổng giá trị hơn 1,000 tỷ đồng.",
+      "link": "http://vietstock.vn/2026/12/tpbank-chi-hon-1200-ty-mua-lai-trai-phieu-truoc-han-trong-thang-12-3118-1522363.htm",
+      "source": "Vietstock - Doanh nghiệp",
+      "published": "Thu, 10 Dec 2026 09:39:34 +0700",
+      "timestamp": 1796870374.0
+    },
+    {
+      "title": "Chất lượng huy động vốn: Khi doanh nghiệp chào bán cổ phiếu để cơ cấu nợ",
+      "description": "Thông thường, doanh nghiệp phát hành thêm cổ phiếu là để gom vốn mở rộng sản xuất hoặc đầu tư dự án mới. Tuy nhiên, trong giai đoạn 2025-2026, không ít đợt chào bán chỉ để lấy tiền trả nợ đến hạn. Cách làm này đặt nhà đầu tư trước thực tế: phải chịu trả thêm tiền để giải cứu chủ nợ.",
+      "link": "http://vietstock.vn/2026/12/chat-luong-huy-dong-von-khi-doanh-nghiep-chao-ban-co-phieu-de-co-cau-no-764-1519232.htm",
+      "source": "Vietstock - Doanh nghiệp",
+      "published": "Thu, 10 Dec 2026 09:16:39 +0700",
+      "timestamp": 1796868999.0
+    },
+    {
+      "title": "Ford hợp tác VIB, VPBank triển khai chương trình vay mua ôtô",
+      "description": "Ford Finance triển khai gói vay đầu tiên cho doanh nghiệp nhỏ và vừa, với lãi suất cố định 6,9% một năm trong năm đầu.",
+      "link": "https://vnexpress.net/ford-hop-tac-vib-vpbank-trien-khai-chuong-trinh-vay-mua-oto-5154442.html",
+      "source": "VnExpress - Kinh doanh",
+      "published": "Thu, 10 Dec 2026 09:00:00 +0700",
+      "timestamp": 1796868000.0
+    },
+    {
+      "title": "Tháng 11, HNX huy động 23.974 tỷ đồng qua đấu thầu trái phiếu",
+      "description": "Sở Giao dịch chứng khoán Hà Nội (HNX) cho biết tháng 11/2026, HNX đã tổ chức 16 đợt đấu thầu trái phiếu Chính phủ do Kho bạc Nhà nước phát hành, huy động được 23.974 tỷ đồng, đạt 80% kế hoạch phát hành tháng 11.",
+      "link": "https://vneconomy.vn/thang-11-hnx-huy-dong-23974-ty-dong-qua-dau-thau-trai-phieu.htm",
+      "source": "VnEconomy - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 01:54:08 +0000",
+      "timestamp": 1796867648.0
+    },
+    {
+      "title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+      "description": "Diễn biến của chứng khoán Việt Nam sau thông tin Fed tăng lãi suất là điều nhà đầu tư quan tâm lúc này.",
+      "link": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 08:52:00 +0700",
+      "timestamp": 1796867520.0
+    },
+    {
+      "title": "Thị trường M&A năm 2027: Kỳ vọng đón dòng vốn ngoại mới",
+      "description": "Dù chưa thực sự sôi động về số lượng thương vụ, thị trường mua bán, sáp nhập doanh nghiệp (M&A) năm 2026 ghi nhận những chuyển biến rõ nét về chiều sâu và chất lượng giao dịch. Những cải cách về môi trường đầu tư cùng hiệu ứng nâng hạng thị trường chứng khoán được kỳ vọng sẽ tạo động lực thu hút dòng vốn quốc tế trong năm 2027.",
+      "link": "https://vneconomy.vn/thi-truong-ma-nam-2027-ky-vong-don-dong-von-ngoai-moi.htm",
+      "source": "VnEconomy - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 01:42:52 +0000",
+      "timestamp": 1796866972.0
+    },
+    {
+      "title": "Chứng khoán Mỹ biến động mạnh vì sự cứng rắn của Fed, giá dầu đi xuống do lượng tồn trữ tăng",
+      "description": "Phiên giao dịch ngày thứ Tư (9/12), thị trường chứng khoán Mỹ giằng co mạnh trước khi kết thúc phiên trong trạng thái gần như đi ngang, sau khi Cục Dự trữ Liên bang Mỹ (Fed) tăng lãi suất và dự báo có thêm ít nhất hai đợt tăng nữa trong năm 2027...",
+      "link": "https://vneconomy.vn/chung-khoan-my-bien-dong-manh-vi-su-cung-ran-cua-fed-gia-dau-di-xuong-do-luong-ton-tru-tang.htm",
+      "source": "VnEconomy - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 01:19:45 +0000",
+      "timestamp": 1796865585.0
+    },
+    {
+      "title": "Top cổ phiếu đáng chú ý đầu phiên 10/12",
+      "description": "Danh sách các mã cổ phiếu tăng và giảm mạnh nhất những phiên gần đây theo số liệu thống kê của Vietstock.",
+      "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1012-830-1522502.htm",
+      "source": "Vietstock - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 08:00:00 +0700",
+      "timestamp": 1796864400.0
+    },
+    {
+      "title": "Hơn 370.000 tỷ đồng tiền mặt lưu thông trong nền kinh tế Việt Nam đã đi đâu?",
+      "description": "Lượng tiền mặt lưu thông đã giảm gần 373.000 tỷ đồng chỉ trong vòng 7 tháng. Cùng thời gian này, lãi suất huy động duy trì ở mức cao, tiền gửi của người dân tăng mạnh nhưng tỷ trọng tiền gửi không kỳ hạn tại nhiều ngân hàng lại sụt giảm.",
+      "link": "https://cafef.vn/hon-370000-ty-dong-tien-mat-luu-thong-trong-nen-kinh-te-viet-nam-da-di-dau-188261210080109332.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Thu, 10 Dec 2026 07:58:00 +0700",
+      "timestamp": 1796864280.0
+    },
+    {
+      "title": "Giá vàng bật tăng mạnh sau cuộc họp báo của Chủ tịch Fed, SPDR Gold Trust mua thận trọng",
+      "description": "Giá vàng thế giới tăng mạnh lên mức cao nhất 3 tuần trong phiên giao dịch ngày thứ Tư (9/12), bất chấp việc Cục Dự trữ Liên bang Mỹ (Fed) tăng lãi suất và phát tín hiệu tiếp tục thắt chặt chính sách tiền tệ trong năm 2027...",
+      "link": "https://vneconomy.vn/gia-vang-bat-tang-manh-sau-cuoc-hop-bao-cua-chu-tich-fed-spdr-gold-trust-mua-than-trong.htm",
+      "source": "VnEconomy - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 00:41:15 +0000",
+      "timestamp": 1796863275.0
+    },
+    {
+      "title": "OCB ba năm liên tiếp được vinh danh tại CSI, khẳng định chiều sâu chiến lược phát triển bền vững",
+      "description": "Tiếp tục được vinh danh trong Top 100 Doanh nghiệp bền vững Việt Nam (CSI) 2026, ngân hàng Phương Đông (OCB) đánh dấu năm thứ ba liên tiếp góp mặt trong bảng xếp hạng.",
+      "link": "https://cafef.vn/ocb-ba-nam-lien-tiep-duoc-vinh-danh-tai-csi-khang-dinh-chieu-sau-chien-luoc-phat-trien-ben-vung-188261210001358496.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Thu, 10 Dec 2026 07:30:00 +0700",
+      "timestamp": 1796862600.0
+    },
+    {
+      "title": "Dòng thẻ nào của ACB giúp hội viên Bông Sen Vàng tích dặm, nâng hạng từ chi tiêu?",
+      "description": "Mùa mua sắm và du lịch cuối năm mở ra thêm cơ hội tích lũy dặm bay. Với thẻ tín dụng Lotusmiles Pay, khách hàng có thể kết hợp hành trình bay và chi tiêu thường nhật để tích lũy dặm thưởng, dặm xét hạng, hướng đến những quyền lợi cao hơn trong chương trình Hội viên Bông Sen Vàng.",
+      "link": "https://cafef.vn/dong-the-nao-cua-acb-giup-hoi-vien-bong-sen-vang-tich-dam-nang-hang-tu-chi-tieu-188261209145417624.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Thu, 10 Dec 2026 07:30:00 +0700",
+      "timestamp": 1796862600.0
+    },
+    {
+      "title": "Fed nâng lãi suất, phát tín hiệu có thêm ít nhất hai lần tăng trong năm 2027",
+      "description": "Những động thái và tín hiệu này cho thấy Fed không hưởng ứng lời kêu gọi cắt giảm lãi suất mà Tổng thống Donald Trump đưa ra trước cuộc họp...",
+      "link": "https://vneconomy.vn/fed-nang-lai-suat-phat-tin-hieu-co-them-it-nhat-hai-lan-tang-trong-nam-2027.htm",
+      "source": "VnEconomy - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 00:27:40 +0000",
+      "timestamp": 1796862460.0
+    },
+    {
+      "title": "PV Drilling (PVD) sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới",
+      "description": "Sau khi đưa hai giàn khoan PVD VIII và PVD IX vào hoạt động, PV Drilling (PVD) dự kiến vận hành giàn PVD X từ quý II/2027. Động thái mở rộng đội giàn cùng nhu cầu khoan dầu khí gia tăng được kỳ vọng giúp lợi nhuận doanh nghiệp tăng trưởng mạnh trong hai năm tới.",
+      "link": "https://cafef.vn/pv-drilling-pvd-sap-don-them-gian-khoan-moi-loi-nhuan-du-bao-tang-toc-trong-hai-nam-toi-188261209213309784.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 06:36:00 +0700",
+      "timestamp": 1796859360.0
+    },
+    {
+      "title": "Chờ vốn dài hạn cho tăng trưởng hai con số: Ngân hàng đang vướng ở đâu?",
+      "description": "Khi nền kinh tế bước vào chu kỳ tăng trưởng cao giai đoạn 2026–2030, những công thức huy động và cho vay quen thuộc của các ngân hàng đang đứng trước một bài kiểm tra chưa từng có. Ngoài bài toán lệch pha kỳ hạn, siết chuẩn vốn đến việc mở rộng cánh cửa hút vốn ngoại, các nhà băng còn phải tái định vị vai trò của mình.",
+      "link": "https://cafef.vn/cho-von-dai-han-cho-tang-truong-hai-con-so-ngan-hang-dang-vuong-o-dau-188261209165038523.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Thu, 10 Dec 2026 06:32:00 +0700",
+      "timestamp": 1796859120.0
+    },
+    {
+      "title": "10/12: Đọc gì trước giờ giao dịch chứng khoán?",
+      "description": "Cùng điểm lại những tin tức tài chính - kinh tế trong nước và quốc tế đáng chú ý trong 24h qua trước giờ giao dịch hôm nay.",
+      "link": "http://vietstock.vn/2026/12/1012-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1522501.htm",
+      "source": "Vietstock - Chứng khoán",
+      "published": "Thu, 10 Dec 2026 06:00:00 +0700",
+      "timestamp": 1796857200.0
+    },
+    {
+      "title": "Fed tăng lãi suất",
+      "description": "Cục Dự trữ Liên bang Mỹ (Fed) vừa nâng lãi suất thêm 25 điểm cơ bản lần thứ 2 trong năm nay, theo đúng dự báo của thị trường.",
+      "link": "https://vnexpress.net/fed-tang-lai-suat-5154410.html",
+      "source": "VnExpress - Kinh doanh",
+      "published": "Thu, 10 Dec 2026 02:06:20 +0700",
+      "timestamp": 1796843180.0
+    },
+    {
+      "title": "Một ngân hàng đang thắng thế liên tiếp 3 cuộc đua nhưng chưa thể vui mừng: Đối thủ tăng 94% ở 1 hạng mục",
+      "description": "Bảng bình chọn FChoice Awards 2026 cập nhật tới hiện tại cho thấy VPBank đang chiếm ưu thế ở cả ba hạng mục được gọi tên, nhưng TPBank vẫn chứng tỏ sự đáng gờm của mình.",
+      "link": "https://cafef.vn/mot-ngan-hang-dang-thang-the-lien-tiep-3-cuoc-dua-nhung-chua-the-vui-mung-doi-thu-tang-94-o-1-hang-muc-188261209202844305.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Thu, 10 Dec 2026 00:08:00 +0700",
+      "timestamp": 1796836080.0
+    },
+    {
       "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
       "description": "Nhiều cái tên đáng chú ý xuất hiện trong danh sách IPO và niêm yết tiềm năng được SHS tổng hợp cho những năm tới.",
       "link": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
@@ -385,6 +857,14 @@
       "timestamp": 1796801760.0
     },
     {
+      "title": "400 nhà bán lẻ nêu hướng ứng dụng AI nhằm 'cách mạng' vận hành",
+      "description": "Gần 400 chuyên gia, doanh nghiệp tại Retail AI Day 2026 nêu kinh nghiệm tích hợp AI trong vận hành để \"cách mạng\" bộ máy, hạn chế lãng phí và tối đa biên lợi nhuận, chiều 9/12.",
+      "link": "https://vnexpress.net/chuyen-gia-ban-huong-cai-thien-bien-loi-nhuan-ban-le-bang-ai-5153745-tong-thuat.html",
+      "source": "VnExpress - Kinh doanh",
+      "published": "Wed, 09 Dec 2026 14:30:00 +0700",
+      "timestamp": 1796801400.0
+    },
+    {
       "title": "Chân dung ngân hàng có cổ phiếu tăng vọt 85% chỉ trong 2 tuần: Đóng cửa loạt phòng giao dịch, muốn chuyển hội sở về Đồng Nai",
       "description": "Đáng chú ý, cổ phiếu này đã có nhiều phiên đi ngược thị trường chung trong thời gian gần đây.",
       "link": "https://cafef.vn/chan-dung-ngan-hang-co-co-phieu-tang-vot-85-chi-trong-2-tuan-dong-cua-loat-phong-giao-dich-muon-chuyen-hoi-so-ve-dong-nai-188261209142408006.chn",
@@ -551,6 +1031,14 @@
       "source": "CafeF - Chứng khoán",
       "published": "Wed, 09 Dec 2026 11:51:00 +0700",
       "timestamp": 1796791860.0
+    },
+    {
+      "title": "World Bank: Kinh tế Việt Nam 'đang trên đà tăng trưởng cao nhất ba thập kỷ'",
+      "description": "Nhờ xuất khẩu mạnh, đầu tư công tăng tốc, World Bank và ADB đồng loạt nâng dự báo tăng trưởng kinh tế Việt Nam 2026 lên 9-9,2%.",
+      "link": "https://vnexpress.net/world-bank-kinh-te-viet-nam-dang-tren-da-tang-truong-cao-nhat-ba-thap-ky-5154091.html",
+      "source": "VnExpress - Kinh doanh",
+      "published": "Wed, 09 Dec 2026 11:44:15 +0700",
+      "timestamp": 1796791455.0
     },
     {
       "title": "World Bank, ADB đồng loạt nâng dự báo tăng trưởng Việt Nam",
@@ -841,18 +1329,18 @@
       "timestamp": 1796749560.0
     },
     {
-      "title": "Đối tác ngoại muốn mua với giá sốc, một cổ phiếu HoSE phá đỉnh lịch sử",
-      "description": "Chỉ sau hai phiên giao dịch, thị giá cổ phiếu này đã tăng gần 9%, đưa vốn hóa doanh nghiệp lên hơn 5.500 tỷ đồng.",
-      "link": "https://cafef.vn/doi-tac-ngoai-muon-mua-voi-gia-soc-mot-co-phieu-hose-pha-dinh-lich-su-188261208222205167.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Wed, 09 Dec 2026 00:05:00 +0700",
-      "timestamp": 1796749500.0
-    },
-    {
       "title": "Ngại gặp bạn bè, giấu bạn đời vì thua lỗ chứng khoán",
       "description": "Cổ phiếu giảm giá mạnh trong năm nay khiến nhiều người ngại bàn chuyện chứng khoán với bạn bè, thậm chí giấu bạn đời về danh mục đầu tư.",
       "link": "https://vnexpress.net/ngai-gap-ban-be-giau-ban-doi-vi-thua-lo-chung-khoan-5153914.html",
       "source": "VnExpress - Kinh doanh",
+      "published": "Wed, 09 Dec 2026 00:05:00 +0700",
+      "timestamp": 1796749500.0
+    },
+    {
+      "title": "Đối tác ngoại muốn mua với giá sốc, một cổ phiếu HoSE phá đỉnh lịch sử",
+      "description": "Chỉ sau hai phiên giao dịch, thị giá cổ phiếu này đã tăng gần 9%, đưa vốn hóa doanh nghiệp lên hơn 5.500 tỷ đồng.",
+      "link": "https://cafef.vn/doi-tac-ngoai-muon-mua-voi-gia-soc-mot-co-phieu-hose-pha-dinh-lich-su-188261208222205167.chn",
+      "source": "CafeF - Chứng khoán",
       "published": "Wed, 09 Dec 2026 00:05:00 +0700",
       "timestamp": 1796749500.0
     },
@@ -996,7 +1484,7 @@
       "title": "Vietstock Daily 09/12/2026: Áp lực bán lấn át",
       "description": "VN-Index tiếp tục điều chỉnh và đã giảm 4/5 phiên giao dịch gần nhất cho thấy tâm lý không mấy lạc quan của nhà đầu tư. Chỉ báo MACD suy yếu trong khi Stochastic Oscillator đảo chiều và cắt xuống đường signal khiến triển vọng ngắn hạn chuyển biến tiêu cực.",
       "link": "http://vietstock.vn/2026/12/vietstock-daily-09122026-ap-luc-ban-lan-at-1636-1521925.htm",
-      "source": "Vietstock - Chứng khoán",
+      "source": "Vietstock - Cổ phiếu",
       "published": "Tue, 08 Dec 2026 18:18:22 +0700",
       "timestamp": 1796728702.0
     },
@@ -1068,7 +1556,7 @@
       "title": "Nhịp đập Thị trường 08/12: VN-Index về gần mức 1,640",
       "description": "Không có bất ngờ nào diễn ra trong phiên chiều. Thị trường duy trì sắc đỏ tới cuối phiên, VN-Index chịu mức giảm gần 15 điểm, rơi về còn 1,642.96 điểm. HNX-Index giảm 3 điểm, còn hơn 223.4 điểm.",
       "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0812-vn-index-ve-gan-muc-1640-1636-1521709.htm",
-      "source": "Vietstock - Chứng khoán",
+      "source": "Vietstock - Cổ phiếu",
       "published": "Tue, 08 Dec 2026 16:52:00 +0700",
       "timestamp": 1796723520.0
     },
@@ -1252,7 +1740,7 @@
       "title": "Phân tích kỹ thuật phiên chiều 08/12: Rủi ro gia tăng",
       "description": "VN-Index giằng co đồng thời xuất hiện mẫu hình nến thân nhỏ có bóng trên dài. Tương tự, HNX-Index giằng co đồng thời xuất hiện mẫu hình nến gần giống Gravestone Doji và đang kiểm tra lại ngưỡng Fibonacci Projection 100%.",
       "link": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-0812-rui-ro-gia-tang-585-1521753.htm",
-      "source": "Vietstock - Chứng khoán",
+      "source": "Vietstock - Cổ phiếu",
       "published": "Tue, 08 Dec 2026 13:06:28 +0700",
       "timestamp": 1796709988.0
     },
@@ -1401,17 +1889,17 @@
       "timestamp": 1796699640.0
     },
     {
-      "title": "PHS đồng hành cùng Tung Kuang: Bước tiến mới cho doanh nghiệp FDI",
-      "description": "Ngày 03/12/2026, hơn 39.6 triệu cổ phiếu của Công ty cổ phần Tung Kuang (HNX:TKU) do cổ đông sáng lập nước ngoài nắm giữ được niêm yết bổ sung trên HNX. Sau hai thập kỷ kể từ lần đầu lên sàn, nâng tổng số cổ phiếu niêm yết của TKU đạt khoảng 46.9 triệu, tương ứng 100% vốn điều lệ. Với vai trò là đơn vị tư vấn niêm yết, Công ty Cổ phần Chứng khoán Phú Hưng (PHS) tự hào đồng hành cùng TKU trong quá trình hoàn tất thủ tục niêm yết bổ sung này.",
-      "link": "http://vietstock.vn/2026/12/phs-dong-hanh-cung-tung-kuang-buoc-tien-moi-cho-doanh-nghiep-fdi-741-1521671.htm",
-      "source": "Vietstock - Chứng khoán",
+      "title": "Ngày 08/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
+      "description": "Các cổ phiếu nóng được phân tích trong báo cáo của Phòng Tư vấn Vietstock gồm: BSR, DPM, FPT, GAS, OCB, PLX, STB, SHB, VNM, VPB.",
+      "link": "http://vietstock.vn/2026/12/ngay-08122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1521461.htm",
+      "source": "Vietstock - Cổ phiếu",
       "published": "Tue, 08 Dec 2026 10:00:00 +0700",
       "timestamp": 1796698800.0
     },
     {
-      "title": "Ngày 08/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
-      "description": "Các cổ phiếu nóng được phân tích trong báo cáo của Phòng Tư vấn Vietstock gồm: BSR, DPM, FPT, GAS, OCB, PLX, STB, SHB, VNM, VPB.",
-      "link": "http://vietstock.vn/2026/12/ngay-08122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1521461.htm",
+      "title": "PHS đồng hành cùng Tung Kuang: Bước tiến mới cho doanh nghiệp FDI",
+      "description": "Ngày 03/12/2026, hơn 39.6 triệu cổ phiếu của Công ty cổ phần Tung Kuang (HNX:TKU) do cổ đông sáng lập nước ngoài nắm giữ được niêm yết bổ sung trên HNX. Sau hai thập kỷ kể từ lần đầu lên sàn, nâng tổng số cổ phiếu niêm yết của TKU đạt khoảng 46.9 triệu, tương ứng 100% vốn điều lệ. Với vai trò là đơn vị tư vấn niêm yết, Công ty Cổ phần Chứng khoán Phú Hưng (PHS) tự hào đồng hành cùng TKU trong quá trình hoàn tất thủ tục niêm yết bổ sung này.",
+      "link": "http://vietstock.vn/2026/12/phs-dong-hanh-cung-tung-kuang-buoc-tien-moi-cho-doanh-nghiep-fdi-741-1521671.htm",
       "source": "Vietstock - Chứng khoán",
       "published": "Tue, 08 Dec 2026 10:00:00 +0700",
       "timestamp": 1796698800.0
@@ -1444,7 +1932,7 @@
       "title": "Chứng khoán tháng 12: Định giá về vùng đáy, cơ hội đón sóng 2027?",
       "description": "Thị trường chứng khoán đang xuất hiện những tín hiệu tích cực khi định giá lùi về vùng thấp trong lịch sử, áp lực thanh khoản dần hạ nhiệt và dòng tiền có dấu hiệu quay trở lại. Theo các chuyên gia, đây có thể là giai đoạn thích hợp để tích lũy cổ phiếu chất lượng, hướng đến chu kỳ phục hồi trong năm 2027.",
       "link": "http://vietstock.vn/2026/12/chung-khoan-thang-12-dinh-gia-ve-vung-day-co-hoi-don-song-2027-145-1521278.htm",
-      "source": "Vietstock - Chứng khoán",
+      "source": "Vietstock - Cổ phiếu",
       "published": "Tue, 08 Dec 2026 09:02:00 +0700",
       "timestamp": 1796695320.0
     },
@@ -1529,18 +2017,10 @@
       "timestamp": 1796691660.0
     },
     {
-      "title": "VCBNeo nâng cao năng lực quản trị, tạo nền tảng tăng trưởng bền vững",
-      "description": "Kiện toàn hệ thống quản trị rủi ro, chuẩn hóa quy trình tín dụng và đẩy mạnh ứng dụng công nghệ, VCBNeo đang từng bước nâng cao năng lực tự chủ trong quản trị, điều hành. Những cải tiến trong quy trình phê duyệt tín dụng đã giúp ngân hàng rút ngắn thời gian luân chuyển hồ sơ, góp phần nâng cao hiệu quả vận hành.",
-      "link": "https://cafef.vn/vcbneo-nang-cao-nang-luc-quan-tri-tao-nen-tang-tang-truong-ben-vung-188261207171552701.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Tue, 08 Dec 2026 08:00:00 +0700",
-      "timestamp": 1796691600.0
-    },
-    {
       "title": "Top cổ phiếu đáng chú ý đầu phiên 08/12",
       "description": "Danh sách các mã cổ phiếu tăng và giảm mạnh nhất những phiên gần đây theo số liệu thống kê của Vietstock.",
       "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-0812-830-1521502.htm",
-      "source": "Vietstock - Chứng khoán",
+      "source": "Vietstock - Cổ phiếu",
       "published": "Tue, 08 Dec 2026 08:00:00 +0700",
       "timestamp": 1796691600.0
     },
@@ -1549,6 +2029,14 @@
       "description": "VCBNeo tập trung kiện toàn hệ thống quản trị rủi ro, chuẩn hóa quy trình tín dụng và ứng dụng công nghệ nhằm rút ngắn thời gian xử lý hồ sơ, nâng cao hiệu quả vận hành.",
       "link": "https://vnexpress.net/vcbneo-ung-dung-cong-nghe-nang-cao-nang-luc-quan-tri-5153368.html",
       "source": "VnExpress - Kinh doanh",
+      "published": "Tue, 08 Dec 2026 08:00:00 +0700",
+      "timestamp": 1796691600.0
+    },
+    {
+      "title": "VCBNeo nâng cao năng lực quản trị, tạo nền tảng tăng trưởng bền vững",
+      "description": "Kiện toàn hệ thống quản trị rủi ro, chuẩn hóa quy trình tín dụng và đẩy mạnh ứng dụng công nghệ, VCBNeo đang từng bước nâng cao năng lực tự chủ trong quản trị, điều hành. Những cải tiến trong quy trình phê duyệt tín dụng đã giúp ngân hàng rút ngắn thời gian luân chuyển hồ sơ, góp phần nâng cao hiệu quả vận hành.",
+      "link": "https://cafef.vn/vcbneo-nang-cao-nang-luc-quan-tri-tao-nen-tang-tang-truong-ben-vung-188261207171552701.chn",
+      "source": "CafeF - Ngân hàng",
       "published": "Tue, 08 Dec 2026 08:00:00 +0700",
       "timestamp": 1796691600.0
     },
@@ -1617,6 +2105,14 @@
       "timestamp": 1796689800.0
     },
     {
+      "title": "08/12: Đọc gì trước giờ giao dịch chứng khoán?",
+      "description": "Cùng điểm lại những tin tức tài chính - kinh tế trong nước và quốc tế đáng chú ý trong 24h qua trước giờ giao dịch hôm nay.",
+      "link": "http://vietstock.vn/2026/12/0812-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1521640.htm",
+      "source": "Vietstock - Cổ phiếu",
+      "published": "Tue, 08 Dec 2026 06:00:00 +0700",
+      "timestamp": 1796684400.0
+    },
+    {
       "title": "Ngày 8/12, gửi dưới 300 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
       "description": "Lãi suất tiết kiệm kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB dao động từ 3,6% đến 4,65%/năm. Với khoản tiền gửi 200 triệu đồng, khách hàng có thể nhận được từ 1,8 triệu đến 2,325 triệu đồng tiền lãi khi đáo hạn.",
       "link": "https://cafef.vn/ngay-8-12-gui-duoi-300-trieu-dong-ky-han-3-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261207223049063.chn",
@@ -1629,14 +2125,6 @@
       "description": "Ngày 07/12/2026, TPS thực hiện khoản đầu tư gần 300 tỷ đồng vào Nafoods và ký kết hợp tác tại nhà máy Nafoods tại Long An. Tại buổi lễ, TPBank, TPS và Nafoods ký biên bản ghi nhớ về tài trợ vốn và dịch vụ ngân hàng.",
       "link": "http://vietstock.vn/2026/12/chung-khoan-tien-phong-dau-tu-gan-300-ty-dong-vao-nafoods-739-1521638.htm",
       "source": "Vietstock - Chứng khoán",
-      "published": "Tue, 08 Dec 2026 06:00:00 +0700",
-      "timestamp": 1796684400.0
-    },
-    {
-      "title": "08/12: Đọc gì trước giờ giao dịch chứng khoán?",
-      "description": "Cùng điểm lại những tin tức tài chính - kinh tế trong nước và quốc tế đáng chú ý trong 24h qua trước giờ giao dịch hôm nay.",
-      "link": "http://vietstock.vn/2026/12/0812-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1521640.htm",
-      "source": "Vietstock - Cổ phiếu",
       "published": "Tue, 08 Dec 2026 06:00:00 +0700",
       "timestamp": 1796684400.0
     },
@@ -1911,494 +2399,6 @@
       "source": "CafeF - Chứng khoán",
       "published": "Mon, 07 Dec 2026 16:51:00 +0700",
       "timestamp": 1796637060.0
-    },
-    {
-      "title": "Nhịp đập Thị trường 07/12: Khối ngoại tiếp tục mua ròng, thị trường tiếp tục phân hóa mạnh",
-      "description": "Kết thúc phiên giao dịch, VN-Index giảm 1.75 điểm (-0.11%), xuống mức 1,657.8 điểm; HNX-Index tăng 0.84 điểm (+0.37%), lên mức 226.51 điểm. Độ rộng toàn thị trường với sắc xanh đỏ đan xen với bên bán có 377 mã giảm và bên mua có 328 mã tăng. Tương tự, sắc xanh đỏ khá cân bằng trong rổ VN30 với 16 mã giảm, 11 mã tăng và 3 mã tham chiếu.",
-      "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0712-khoi-ngoai-tiep-tuc-mua-rong-thi-truong-tiep-tuc-phan-hoa-manh-1636-1521247.htm",
-      "source": "Vietstock - Cổ phiếu",
-      "published": "Mon, 07 Dec 2026 16:42:00 +0700",
-      "timestamp": 1796636520.0
-    },
-    {
-      "title": "Lizen chuẩn bị góp vốn đầu tư cao tốc TPHCM - Mộc Bài",
-      "description": "CTCP Lizen (HOSE: LCG) vừa công bố Nghị quyết thông qua chủ trương tham gia góp 45% vốn điều lệ vào doanh nghiệp dự án để triển khai cao tốc TPHCM - Mộc Bài. Song song, Công ty cũng chủ trương chuyển nhượng toàn bộ cổ phần tại CTCP Điện mặt trời Chư Ngọc.",
-      "link": "http://vietstock.vn/2026/12/lizen-chuan-bi-gop-von-dau-tu-cao-toc-tphcm-moc-bai-737-1521378.htm",
-      "source": "Vietstock - Doanh nghiệp",
-      "published": "Mon, 07 Dec 2026 16:23:15 +0700",
-      "timestamp": 1796635395.0
-    },
-    {
-      "title": "Ngoài DIG, thêm hai cổ phiếu nguy cơ bị VanEck ETF loại khỏi danh mục",
-      "description": "Trong khi FTSE giữ nguyên thành phần rổ FTSE Vietnam Index, bộ chỉ số FTSE Vietnam All-Share FOL-adjusted Index bổ sung LPS và loại ba cổ phiếu HT1, MBB, TCB. Ở chiều khác, dự báo VanEck Vietnam ETF sẽ không thêm cổ phiếu mới nhưng có thể loại DIG, HSG và FTS khỏi danh mục...",
-      "link": "https://vneconomy.vn/ngoai-dig-them-hai-co-phieu-nguy-co-bi-vaneck-etf-loai-khoi-danh-muc.htm",
-      "source": "VnEconomy - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 08:48:04 +0000",
-      "timestamp": 1796633284.0
-    },
-    {
-      "title": "Khối ngoại chi trăm tỷ đồng mua ròng phiên đầu tuần, mạnh tay gom một cổ phiếu \"quốc dân\"",
-      "description": "Ở chiều ngược lại, chứng chỉ quỹ FUEVFVND chịu áp lực bán ròng mạnh nhất với giá trị 64 tỷ đồng.",
-      "link": "https://cafef.vn/khoi-ngoai-chi-tram-ty-dong-mua-rong-phien-dau-tuan-manh-tay-gom-mot-co-phieu-quoc-dan-188261207153218402.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 15:45:00 +0700",
-      "timestamp": 1796633100.0
-    },
-    {
-      "title": "Nhiệt điện Hải Phòng bổ nhiệm tân Chủ tịch và Tổng Giám đốc",
-      "description": "Sau hơn 3 tháng khuyết vị trí lãnh đạo do cố Chủ tịch Tạ Công Hoan từ trần (27/08/2026), CTCP Nhiệt điện Hải Phòng (UPCoM: HND) đã tổ chức ĐHĐCĐ bất thường 2026 để kiện toàn bộ máy lãnh đạo vào ngày 04/12/2026.",
-      "link": "http://vietstock.vn/2026/12/nhiet-dien-hai-phong-bo-nhiem-tan-chu-tich-va-tong-giam-doc-214-1521342.htm",
-      "source": "Vietstock - Doanh nghiệp",
-      "published": "Mon, 07 Dec 2026 15:43:06 +0700",
-      "timestamp": 1796632986.0
-    },
-    {
-      "title": "CEO một tập đoàn công nghệ về làm Phó Tổng Giám đốc ngân hàng",
-      "description": "Trước khi về làm Phó Tổng Giám đốc Ngân hàng PGBank, vị này từng làm Tổng Giám đốc G-Group.",
-      "link": "https://cafef.vn/ceo-mot-tap-doan-cong-nghe-ve-lam-pho-tong-giam-doc-ngan-hang-188261207153827871.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 15:39:00 +0700",
-      "timestamp": 1796632740.0
-    },
-    {
-      "title": "Thanh khoản vẫn “mất hút”",
-      "description": "Tổng giá trị khớp lệnh sàn HoSE phiên đầu tuần chỉ đạt chưa tới 8.016 tỷ đồng, mức thấp kỷ lục kể từ phiên ngày 10/4/2025 (khớp 4.659 tỷ đồng) nhưng hôm đó là ngày thị trường đảo chiều “trắng bên bán” sau cú sốc thuế đối ứng. Hôm nay cả bên mua lẫn bên bán đều chán nản, khối lượng dư nhiều nhưng không tìm thấy giá đối ứng.",
-      "link": "https://vneconomy.vn/thanh-khoan-van-mat-hut.htm",
-      "source": "VnEconomy - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 08:32:38 +0000",
-      "timestamp": 1796632358.0
-    },
-    {
-      "title": "Loạt thương vụ mua bán cổ phiếu đáng chú ý của lãnh đạo tuần đầu tháng 12",
-      "description": "Tuần 30/11-4/12 ghi nhận loạt giao dịch cổ phiếu đáng chú ý của lãnh đạo và người thân. Con trai Chủ tịch CMX mua gần 5.5 triệu cp, Thành viên HĐQT DXG mua thêm 8.6 triệu cp, trong khi Chủ tịch TIG tiếp tục bị bán giải chấp 2.7 triệu cp. Ở chiều đăng ký, cổ đông lớn Tuấn Lộc muốn thoái toàn bộ 20 triệu cp HPI sau một thập kỷ.",
-      "link": "http://vietstock.vn/2026/12/loat-thuong-vu-mua-ban-co-phieu-dang-chu-y-cua-lanh-dao-tuan-dau-thang-12-739-1521325.htm",
-      "source": "Vietstock - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 15:02:00 +0700",
-      "timestamp": 1796630520.0
-    },
-    {
-      "title": "Lãi suất tiết kiệm khó giảm sâu",
-      "description": "Mặt bằng lãi suất huy động đã hạ sau nhiều chỉ đạo quyết liệt của Ngân hàng Nhà nước (NHNN), song theo các chuyên gia, nhu cầu cân đối vốn dịp cuối năm khiến dư địa giảm thêm khá hạn chế. Nhiều ngân hàng đang tiếp tục thu hút tiền gửi bằng ưu đãi trên kênh trực tuyến, trong khi tiết kiệm vẫn là lựa chọn của những người ưu tiên bảo toàn vốn và muốn chủ động kế hoạch tài chính.",
-      "link": "https://cafef.vn/lai-suat-tiet-kiem-kho-giam-sau-188261207135746825.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Mon, 07 Dec 2026 14:59:00 +0700",
-      "timestamp": 1796630340.0
-    },
-    {
-      "title": "Tổng Giám đốc một tập đoàn công nghệ về làm Phó Tổng Giám đốc ngân hàng",
-      "description": "Trước khi về ngân hàng, ông Đức giữ chức Tổng Giám đốc CTCP Tập đoàn công nghệ G-Group.",
-      "link": "https://cafef.vn/tong-giam-doc-mot-tap-doan-cong-nghe-ve-lam-pho-tong-giam-doc-ngan-hang-18826120714483917.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Mon, 07 Dec 2026 14:48:00 +0700",
-      "timestamp": 1796629680.0
-    },
-    {
-      "title": "Từ tài xế Vinasun bán bưởi đến môi giới Cen Land bán lịch Tết: Khi doanh nghiệp Việt kích hoạt chế độ 'sinh tồn'",
-      "description": "Từ tài xế taxi bán bưởi, bán sữa... đến nhân viên môi giới bất động sản kinh doanh lịch Tết, nhiều doanh nghiệp từng tận dụng chính đội ngũ lao động và mạng lưới khách hàng sẵn có để mở rộng nguồn thu ngoài hoạt động cốt lõi.",
-      "link": "https://cafef.vn/tu-tai-xe-vinasun-ban-buoi-den-moi-gioi-cen-land-ban-lich-tet-khi-doanh-nghiep-viet-kich-hoat-che-do-sinh-ton-18826120714322749.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 14:34:00 +0700",
-      "timestamp": 1796628840.0
-    },
-    {
-      "title": "Lộ diện siêu dự án Trump Tower sắp xuất hiện bên Hồ Tây, “vượt mặt” cả tòa nhà cao nhất Hà Nội",
-      "description": "Tổ hợp tháp hỗn hợp 86 tầng nổi, 6 tầng hầm, chiều cao khoảng 360m.",
-      "link": "https://cafef.vn/lo-dien-sieu-du-an-trump-tower-sap-xuat-hien-ben-ho-tay-vuot-mat-ca-toa-nha-cao-nhat-ha-noi-18826120714203877.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 14:33:00 +0700",
-      "timestamp": 1796628780.0
-    },
-    {
-      "title": "Cổ phiếu ngân hàng nhỏ nhất sàn TP HCM tăng gấp rưỡi trong nửa tháng",
-      "description": "Lội ngược dòng thị trường, cổ phiếu KienlongBank - nhà băng từng có vốn hóa nhỏ nhất sàn TP HCM - tăng hơn 60% sau 9 phiên đi lên liên tiếp.",
-      "link": "https://vnexpress.net/co-phieu-ngan-hang-nho-nhat-san-tp-hcm-tang-gap-ruoi-trong-nua-thang-5153241.html",
-      "source": "VnExpress - Kinh doanh",
-      "published": "Mon, 07 Dec 2026 14:20:59 +0700",
-      "timestamp": 1796628059.0
-    },
-    {
-      "title": "Một công ty vàng không còn hoạt động tại địa chỉ đăng ký kinh doanh",
-      "description": "Thuế Cơ sở 2 tỉnh Đắk Lắk vừa có thông báo về việc người nộp thuế không hoạt động tại địa chỉ đăng ký kinh doanh. Đây là một đơn vị kinh doanh vàng, bạc, đá quý.",
-      "link": "https://cafef.vn/mot-cong-ty-vang-khong-con-hoat-dong-tai-dia-chi-dang-ky-kinh-doanh-188261207141938468.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 14:20:00 +0700",
-      "timestamp": 1796628000.0
-    },
-    {
-      "title": "Sáng 7/12: Tỷ giá tại các ngân hàng thương mại giảm mạnh",
-      "description": "Ngày 7/12, NHNN niêm yết tỷ giá trung tâm ở mức 25.695 đồng. Theo khảo sát của thoibaonganhang.vn sáng nay, giá mua-bán USD tại tất cả các ngân hàng thương mại được điều chỉnh giảm với biên độ phổ biến từ 100-300 đồng so với phiên trước,",
-      "link": "https://cafef.vn/sang-7-12-ty-gia-tai-cac-ngan-hang-thuong-mai-giam-manh-188261207140458389.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Mon, 07 Dec 2026 14:06:00 +0700",
-      "timestamp": 1796627160.0
-    },
-    {
-      "title": "Quảng cáo sữa tăng cân gây nhầm lẫn, VitaDairy Việt Nam bị phạt 200 triệu đồng",
-      "description": "Ủy ban Cạnh tranh Quốc gia (VCC) vừa xử phạt CTCP Sữa VitaDairy Việt Nam (VitaDairy) 200 triệu đồng do đưa thông tin gây nhầm lẫn về sản phẩm sữa tăng cân ColosGain, đồng thời buộc doanh nghiệp cải chính công khai trên website chính thức.",
-      "link": "http://vietstock.vn/2026/12/quang-cao-sua-tang-can-gay-nham-lan-vitadairy-viet-nam-bi-phat-200-trieu-dong-737-1521301.htm",
-      "source": "Vietstock - Doanh nghiệp",
-      "published": "Mon, 07 Dec 2026 14:02:00 +0700",
-      "timestamp": 1796626920.0
-    },
-    {
-      "title": "Nhà đầu tư được lợi gì khi phố Wall giao dịch cả đêm?",
-      "description": "Chứng khoán Mỹ giao dịch 23/5 (23 giờ, 5 ngày), tức xuyên đêm, giúp nhà đầu tư cá nhân phản ứng nhanh hơn với các diễn biến trên toàn cầu.",
-      "link": "https://vnexpress.net/nha-dau-tu-duoc-loi-gi-khi-pho-wall-giao-dich-ca-dem-5153256.html",
-      "source": "VnExpress - Kinh doanh",
-      "published": "Mon, 07 Dec 2026 13:55:12 +0700",
-      "timestamp": 1796626512.0
-    },
-    {
-      "title": "Giá vàng miếng, vàng nhẫn 9999 chiều ngày 7/12 tại SJC, Bảo Tín Mạnh Hải, DOJI, PNJ,...",
-      "description": "Chiều 7/12, giá vàng trong nước đồng loạt có sự điều chỉnh tại nhiều thương hiệu so với đầu ngày.",
-      "link": "https://cafef.vn/gia-vang-mieng-vang-nhan-9999-sang-ngay-7-12-tai-sjc-bao-tin-manh-hai-doji-pnj-188261207063007283.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Mon, 07 Dec 2026 13:41:00 +0700",
-      "timestamp": 1796625660.0
-    },
-    {
-      "title": "Dự báo lãi suất huy động có thể đi ngang hoặc điều chỉnh giảm nhẹ trong tháng cuối năm",
-      "description": "MBS dự báo lãi suất huy động có thể đi ngang hoặc điều chỉnh giảm nhẹ trong tháng cuối năm.",
-      "link": "https://vneconomy.vn/du-bao-lai-suat-huy-dong-co-the-di-ngang-hoac-dieu-chinh-giam-nhe-trong-thang-cuoi-nam.htm",
-      "source": "VnEconomy - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 06:37:29 +0000",
-      "timestamp": 1796625449.0
-    },
-    {
-      "title": "Fed được dự báo tăng lãi suất trong tuần này và thêm hai lần trong năm 2027",
-      "description": "Giới chuyên gia nhận định sự sụt giảm bất ngờ của số lượng việc làm tại Mỹ trong tháng 11 sẽ không thể ngăn Cục Dự trữ Liên bang Mỹ (Fed) tăng lãi suất trong cuộc họp tuần này...",
-      "link": "https://vneconomy.vn/fed-duoc-du-bao-tang-lai-suat-trong-tuan-nay-va-them-hai-lan-trong-nam-2027.htm",
-      "source": "VnEconomy - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 06:35:59 +0000",
-      "timestamp": 1796625359.0
-    },
-    {
-      "title": "Châu Á đồng loạt tung biện pháp hỗ trợ chứng khoán sau đợt bán tháo cổ phiếu AI",
-      "description": "Sau đợt bán tháo cổ phiếu trí tuệ nhân tạo (AI) khiến một số chỉ số chứng khoán châu Á rơi vào vùng điều chỉnh, Hàn Quốc, Đài Loan và Trung Quốc lần lượt triển khai các biện pháp hỗ trợ thị trường…",
-      "link": "https://vneconomy.vn/chau-a-dong-loat-tung-bien-phap-ho-tro-chung-khoan-sau-dot-ban-thao-co-phieu-ai.htm",
-      "source": "VnEconomy - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 06:35:50 +0000",
-      "timestamp": 1796625350.0
-    },
-    {
-      "title": "CTCP Chứng khoán Rồng Việt 7 lần liên tiếp nhận giải thưởng “Nhà tư vấn M&A tiêu biểu”",
-      "description": "Ngày 02/12/2026 tại Diễn đàn M&A Việt Nam 2026, CTCP Chứng khoán Rồng Việt (mã chứng khoán: VDS) được vinh danh là “Nhà tư vấn tài chính M&A tiêu biểu giai đoạn 2025 – 2026”. Đây là lần thứ 7 liên tiếp Rồng Việt nhận giải thưởng này, khẳng định vị thế của Công ty trong lĩnh vực tư vấn mua bán, sáp nhập doanh nghiệp tại Việt Nam.",
-      "link": "https://cafef.vn/ctcp-chung-khoan-rong-viet-7-lan-lien-tiep-nhan-giai-thuong-nha-tu-van-ma-tieu-bieu-188261207122839971.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 13:30:00 +0700",
-      "timestamp": 1796625000.0
-    },
-    {
-      "title": "Phân tích kỹ thuật phiên chiều 07/12: Diễn biến phân hóa",
-      "description": "VN-Index giằng co đồng thời xuất hiện mẫu hình nến thân nhỏ kèm theo khối lượng sụt giảm cho thấy tâm lý thận trọng của nhà đầu tư. HNX-Index tiếp tục tăng kèm theo khối lượng có sự cải thiện và đang kiểm tra lại ngưỡng Fibonacci Projection 100%.",
-      "link": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-0712-dien-bien-phan-hoa-585-1521299.htm",
-      "source": "Vietstock - Cổ phiếu",
-      "published": "Mon, 07 Dec 2026 13:04:15 +0700",
-      "timestamp": 1796623455.0
-    },
-    {
-      "title": "Dẫn vốn cho tăng trưởng hai con số năm 2027: Bắt đầu từ niềm tin của nhà đầu tư",
-      "description": "Muốn huy động được vốn dài hạn, thị trường phải cho nhà đầu tư thấy vốn sẽ đi đâu, rủi ro được định giá ra sao và quyền lợi của họ được bảo vệ thế nào. Đó là nền tảng để chứng khoán cùng hệ thống ngân hàng và đầu tư công tài trợ cho mục tiêu tăng trưởng từ 10% trở lên trong năm 2027.",
-      "link": "http://vietstock.vn/2026/12/dan-von-cho-tang-truong-hai-con-so-nam-2027-bat-dau-tu-niem-tin-cua-nha-dau-tu-145-1518587.htm",
-      "source": "Vietstock - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 13:02:00 +0700",
-      "timestamp": 1796623320.0
-    },
-    {
-      "title": "Nhân viên môi giới bất động sản được giao KPI bán... lịch Tết, Cen Land đang làm ăn ra sao?",
-      "description": "Nhân viên môi giới được giao chỉ tiêu bán lịch Tết, trong khi Cen Land vừa khép lại quý III/2026 với khoản lãi chưa đầy 200 triệu đồng, nợ vay tăng mạnh, dòng tiền kinh doanh âm.",
-      "link": "https://cafef.vn/nhan-vien-moi-gioi-bat-dong-san-duoc-giao-kpi-ban-lich-tet-cen-land-dang-lam-an-ra-sao-188261207122909344.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 13:00:00 +0700",
-      "timestamp": 1796623200.0
-    },
-    {
-      "title": "Ngày 7/12, gửi dưới 200 triệu đồng kỳ hạn 12 tháng tại Sacombank, SHB, HDBank, MB, VPBank, Techcombank và ACB nhận được bao nhiêu tiền lãi?",
-      "description": "Lãi suất tiết kiệm kỳ hạn 12 tháng tại Sacombank, SHB, HDBank, MB, VPBank, Techcombank và ACB dao động từ 4,8% đến 6,8%/năm. Với khoản tiền gửi 100 triệu đồng, khách hàng có thể nhận được từ 4,8 triệu đến 6,8 triệu đồng tiền lãi khi đáo hạn, tùy ngân hàng và hình thức gửi tiết kiệm.",
-      "link": "https://cafef.vn/ngay-7-12-gui-duoi-200-trieu-dong-ky-han-12-thang-tai-sacombank-shb-hdbank-mb-vpbank-techcombank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261207115439843.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Mon, 07 Dec 2026 12:52:00 +0700",
-      "timestamp": 1796622720.0
-    },
-    {
-      "title": "Ông Đặng Lê Nguyên Vũ: \"Thông minh khi dùng tiền\" là trích 10-15% của doanh thu dự kiến dành cho marketing thay vì chiết khấu bình thường",
-      "description": "Ông Đặng Lê Nguyên Vũ cho rằng doanh nghiệp muốn xây dựng thương hiệu bền vững cần thay đổi tư duy sử dụng ngân sách, đầu tư cho marketing thay vì phụ thuộc vào chiết khấu, khuyến mãi để kích cầu.",
-      "link": "https://cafef.vn/ong-dang-le-nguyen-vu-thong-minh-khi-dung-tien-la-trich-10-15-cua-doanh-thu-du-kien-danh-cho-marketing-thay-vi-chiet-khau-binh-thuong-188261207110833604.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 12:40:00 +0700",
-      "timestamp": 1796622000.0
-    },
-    {
-      "title": "Chủ tịch IDJ làm Tổng Giám đốc APS",
-      "description": "Bà Nguyễn Thị Ngọc Hà được bổ nhiệm làm Tổng Giám đốc CTCP Chứng khoán Châu Á Thái Bình Dương (HNX: APS), thay ông Nguyễn Đức Quân. Trước đó 9 ngày, bà Hà cũng tiếp quản ghế Chủ tịch CTCP Đầu tư IDJ (HNX: IDJ) từ ông Quân.",
-      "link": "http://vietstock.vn/2026/12/chu-tich-idj-lam-tong-giam-doc-aps-214-1521288.htm",
-      "source": "Vietstock - Doanh nghiệp",
-      "published": "Mon, 07 Dec 2026 12:30:00 +0700",
-      "timestamp": 1796621400.0
-    },
-    {
-      "title": "Điện Máy Xanh vượt kế hoạch doanh thu năm 2026",
-      "description": "Với mùa mua sắm cao điểm cuối năm gắn với dịp Giáng sinh và Tết Dương lịch, Điện Máy Xanh hướng tới mục tiêu tăng trưởng doanh thu cả năm 2026 đạt 30% so với năm trước.",
-      "link": "https://cafef.vn/dien-may-xanh-vuot-ke-hoach-doanh-thu-nam-2026-188261207110738964.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 12:26:00 +0700",
-      "timestamp": 1796621160.0
-    },
-    {
-      "title": "Giá USD giảm mạnh",
-      "description": "Giá USD ngân hàng phiên thứ hai liên tiếp giảm mạnh xuống vùng 26.150 đồng sau khi tăng vọt vào tuần trước.",
-      "link": "https://vnexpress.net/gia-usd-giam-manh-5153199.html",
-      "source": "VnExpress - Kinh doanh",
-      "published": "Mon, 07 Dec 2026 12:04:31 +0700",
-      "timestamp": 1796619871.0
-    },
-    {
-      "title": "Nhà kinh tế trưởng của Chứng khoán ACB: Vốn ngoại trên sàn đã hụt hơn 30 tỷ USD sau 4 năm",
-      "description": "Trong 4 năm qua, thị trường chứng khoán Việt Nam ghi nhận mức sụt giảm hơn 30 tỷ USD liên quan tới vốn ngoại, theo thống kê của ACBS. Cùng lúc, tổng giá trị M&A công bố trong 10 tháng đầu năm 2026 chỉ còn 2,16 tỷ USD, bằng khoảng 1/5 tổng giá trị của cả năm 2021.",
-      "link": "https://cafef.vn/nha-kinh-te-truong-cua-chung-khoan-acb-von-ngoai-tren-san-da-hut-hon-30-ty-usd-sau-4-nam-188261207115332011.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Mon, 07 Dec 2026 11:53:00 +0700",
-      "timestamp": 1796619180.0
-    },
-    {
-      "title": "KBC, TCH và HPG có gì hấp dẫn?",
-      "description": "Các công ty chứng khoán (CTCK) khuyến nghị mua KBC nhờ tăng tốc bàn giao đất khu công nghiệp quý 3, mua TCH nhờ bước vào chu kỳ bàn giao dự án mới và mua HPG nhờ sản lượng HRC bứt phá khi Dung Quất 2 vận hành.",
-      "link": "http://vietstock.vn/2026/12/kbc-tch-va-hpg-co-gi-hap-dan-145-1521194.htm",
-      "source": "Vietstock - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 11:43:38 +0700",
-      "timestamp": 1796618618.0
-    },
-    {
-      "title": "Giá vàng bạc 7/12 bất ngờ: Cập nhật Phú Quý, Bảo Tín Mạnh Hải, SJC, BTMC",
-      "description": "Sau một tuần đầy biến động, giá vàng hôm nay 7/12 khá bất ngờ.",
-      "link": "https://cafef.vn/gia-vang-bac-7-12-bat-ngo-cap-nhat-phu-quy-bao-tin-manh-hai-sjc-btmc-188261207110014331.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 11:41:00 +0700",
-      "timestamp": 1796618460.0
-    },
-    {
-      "title": "Bạc Phú Quý, Sacombank-SBJ duy trì đà tăng, DOJI ngược chiều giảm nhẹ",
-      "description": "Thị trường bạc trong nước sáng ngày 7/12 ghi nhận diễn biến phân hóa. Trong khi giá bạc DOJI quay đầu giảm, bạc Phú Quý và Sacombank-SBJ vẫn duy trì đà tăng.",
-      "link": "https://cafef.vn/bac-phu-quy-sacombank-sbj-duy-tri-da-tang-doji-nguoc-chieu-giam-nhe-188261207101958664.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 11:37:00 +0700",
-      "timestamp": 1796618220.0
-    },
-    {
-      "title": "Công ty liên quan của Chủ tịch Đỗ Duy Thái đã chuyển nhượng 12 triệu cổ phiếu POM",
-      "description": "Thép Việt đã chuyển quyền sở hữu 12 triệu cổ phiếu POM sang tài khoản của cơ quan thi hành án dân sự để xử lý tài sản thi hành án theo thông báo của cơ quan thi hành án dân sự TP.HCM.",
-      "link": "https://cafef.vn/cong-ty-lien-quan-cua-chu-tich-do-duy-thai-da-chuyen-nhuong-12-trieu-co-phieu-pom-188261207102052186.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 11:36:00 +0700",
-      "timestamp": 1796618160.0
-    },
-    {
-      "title": "Gần 281.5 ngàn tài khoản chứng khoán được mở mới trong tháng 11",
-      "description": "Theo số liệu của Tổng Công ty Lưu ký và Bù trừ Chứng khoán Việt Nam (VSDC), thị trường vừa ghi nhận gần 281.5 ngàn tài khoản chứng khoán tăng thêm trong tháng 11/2026, cao nhất trong 8 tháng qua, giữa bối cảnh thanh khoản tiếp tục đi xuống.",
-      "link": "http://vietstock.vn/2026/12/gan-2815-ngan-tai-khoan-chung-khoan-duoc-mo-moi-trong-thang-11-830-1521263.htm",
-      "source": "Vietstock - Cổ phiếu",
-      "published": "Mon, 07 Dec 2026 11:35:44 +0700",
-      "timestamp": 1796618144.0
-    },
-    {
-      "title": "ĐHĐCĐ Thiên Long: Đối tác Nhật Bản chào mua công khai với giá trên 75 ngàn đồng/cp, cao hơn thị trường 40%",
-      "description": "Sáng ngày 07/12, ĐHĐCĐ bất thường của CTCP Tập đoàn Thiên Long (HOSE: TLG) đã được tổ chức. Đáng chú ý, trước thời điểm Đại hội diễn ra, nhà sản xuất văn phòng phẩm đã công bố thông tin bất thường về đợt chào mua công khai của Synergy Investing Asia Pte. Ltd. (công ty con của Tập đoàn Kokuyo, Nhật Bản).",
-      "link": "http://vietstock.vn/2026/12/dhdcd-thien-long-doi-tac-nhat-ban-chao-mua-cong-khai-voi-gia-tren-75-ngan-dongcp-cao-hon-thi-truong-40-737-1521261.htm",
-      "source": "Vietstock - Doanh nghiệp",
-      "published": "Mon, 07 Dec 2026 11:24:59 +0700",
-      "timestamp": 1796617499.0
-    },
-    {
-      "title": "Ngân hàng Việt hút vốn ngoại: Cơ hội và những điều đáng tiếc",
-      "description": "Dòng vốn ngoại chưa thực sự quay trở lại thị trường cổ phiếu, nhưng các định chế tài chính quốc tế đang liên tục cấp những khoản vay hàng trăm triệu đến hàng tỷ USD cho ngân hàng Việt Nam. Bên cạnh đó là sự xác nhận của Mizuho trong thương vụ tăng vốn của ông lớn VCB.",
-      "link": "http://vietstock.vn/2026/12/ngan-hang-viet-hut-von-ngoai-co-hoi-va-nhung-dieu-dang-tiec-757-1521191.htm",
-      "source": "Vietstock - Cổ phiếu",
-      "published": "Mon, 07 Dec 2026 11:02:00 +0700",
-      "timestamp": 1796616120.0
-    },
-    {
-      "title": "Cựu Tổng Giám đốc PVL khởi kiện Công ty và đây là kết luận của tòa án",
-      "description": "CTCP Địa ốc Dầu khí (UPCoM: PVL) vừa công bố thông tin về việc nhận được Bản án lao động phúc thẩm số 42/2026/LĐ-PT của Tòa án nhân dân (TAND) TP. Hà Nội vào ngày 04/12/2026, liên quan đến quyết định chấm dứt hợp đồng lao động đối với ông Phùng Viết Quyến - cựu Tổng Giám đốc Công ty.",
-      "link": "http://vietstock.vn/2026/12/cuu-tong-giam-doc-pvl-khoi-kien-cong-ty-va-day-la-ket-luan-cua-toa-an-737-1521236.htm",
-      "source": "Vietstock - Doanh nghiệp",
-      "published": "Mon, 07 Dec 2026 11:00:07 +0700",
-      "timestamp": 1796616007.0
-    },
-    {
-      "title": "Giá vàng trong nước đi ngang",
-      "description": "Sáng nay (7/12), giá vàng miếng SJC và vàng nhẫn trong nước đi ngang so với phiên giao dịch trước. Vàng miếng niêm yết ở mức 138 triệu đồng/lượng bán ra. Giá vàng thế giới nhích nhẹ.",
-      "link": "https://cafef.vn/gia-vang-trong-nuoc-di-ngang-188261207101656603.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 10:59:00 +0700",
-      "timestamp": 1796615940.0
-    },
-    {
-      "title": "Giáo sư giàu nhất Việt Nam mất hơn 2.500 tỷ đồng sau một năm",
-      "description": "Đà giảm kéo dài của cổ phiếu khiến khối tài sản chứng khoán gắn với người được mệnh danh là \"Giáo sư giàu nhất Việt Nam\" liên tục thu hẹp.",
-      "link": "https://cafef.vn/giao-su-giau-nhat-viet-nam-mat-hon-2500-ty-dong-sau-mot-nam-188261207104755118.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 10:51:00 +0700",
-      "timestamp": 1796615460.0
-    },
-    {
-      "title": "Tin cực vui với thị trường chứng khoán tháng cuối năm",
-      "description": "Sau ba tháng điều chỉnh liên tiếp, MBS cho rằng thị trường chứng khoán đang hội tụ những điều kiện thuận lợi để bước vào nhịp phục hồi kỹ thuật.",
-      "link": "https://cafef.vn/tin-cuc-vui-voi-thi-truong-chung-khoan-thang-cuoi-nam-18826120710372005.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 10:40:00 +0700",
-      "timestamp": 1796614800.0
-    },
-    {
-      "title": "Chứng khoán LPS chào bán 1.800 tỷ đồng trái phiếu",
-      "description": "Chứng khoán LPS chào bán trái phiếu mã LPSC12601 ra công chúng nhằm huy động tối đa 1.800 tỷ đồng.",
-      "link": "https://cafef.vn/chung-khoan-lps-chao-ban-1800-ty-dong-trai-phieu-188261207102151143.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 10:38:00 +0700",
-      "timestamp": 1796614680.0
-    },
-    {
-      "title": "3 cổ phiếu ngân hàng tăng kịch trần, một mã tăng 10% sáng 7/12",
-      "description": "Một số cổ phiếu ngân hàng nhỏ nổi sóng trong thời gian gần đây, trong đó có một mã đã tăng liên tục 9 phiên.",
-      "link": "https://cafef.vn/3-co-phieu-ngan-hang-tang-kich-tran-mot-ma-tang-10-sang-7-12-188261207103454406.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Mon, 07 Dec 2026 10:35:00 +0700",
-      "timestamp": 1796614500.0
-    },
-    {
-      "title": "Ước tính VanEck Vietnam ETF sắp loại một cổ phiếu bất động sản khỏi danh mục",
-      "description": "Ước tính VHM là cổ phiếu được VanEck Vietnam ETF mua vào mạnh nhất, trong khi VIC nằm trong nhóm bị bán ra đáng kể. Cổ phiếu DIG cũng dự kiến bị loại khỏi danh mục.",
-      "link": "https://vneconomy.vn/uoc-tinh-vaneck-vietnam-etf-sap-loai-mot-co-phieu-bat-dong-san-khoi-danh-muc.htm",
-      "source": "VnEconomy - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 03:34:08 +0000",
-      "timestamp": 1796614448.0
-    },
-    {
-      "title": "Lịch chốt quyền trả cổ tức trong tuần từ ngày 7/12-11/12, tỷ lệ cao nhất 30%",
-      "description": "Vĩnh Hoàn, FPT Telecom, Amy Grupo, Phân lân Văn Điển... là những cái tên đáng chú ý chốt quyền trả cổ tức trong tuần này, trong đó tỷ lệ cao nhất đạt 30%.",
-      "link": "https://cafef.vn/lich-chot-quyen-tra-co-tuc-trong-tuan-tu-ngay-7-12-11-12-ty-le-cao-nhat-30-188261207102256796.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 10:34:00 +0700",
-      "timestamp": 1796614440.0
-    },
-    {
-      "title": "Giá vàng trong nước đi ngang, SJC bán ra 138 triệu đồng/lượng",
-      "description": "Sáng 7-12, giá vàng miếng SJC giữ nguyên ở cả hai chiều mua vào và bán ra so với ngày 5-12, duy trì mức bán 138 triệu đồng/lượng.",
-      "link": "https://cafef.vn/gia-vang-trong-nuoc-di-ngang-sjc-ban-ra-138-trieu-dong-luong-18826120710184952.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 10:34:00 +0700",
-      "timestamp": 1796614440.0
-    },
-    {
-      "title": "Nghiên cứu của IMF: Xu hướng giảm phát tại Trung Quốc ngày càng rõ",
-      "description": "Theo nghiên cứu mới của Quỹ Tiền tệ Quốc tế (IMF), lạm phát xu hướng - thước đo xu hướng tăng giá cơ bản - tại Trung Quốc đã chuyển sang âm, thêm dấu hiệu cho thấy tiêu dùng suy yếu và tình trạng dư thừa công suất đang gây sức ép lên nền kinh tế lớn thứ hai thế giới...",
-      "link": "https://vneconomy.vn/nghien-cuu-cua-imf-xu-huong-giam-phat-tai-trung-quoc-ngay-cang-ro.htm",
-      "source": "VnEconomy - Kinh tế thế giới",
-      "published": "Mon, 07 Dec 2026 03:33:14 +0000",
-      "timestamp": 1796614394.0
-    },
-    {
-      "title": "OECD nâng dự báo tăng trưởng kinh tế toàn cầu năm 2026 lên 3,2%",
-      "description": "OECD cho biết nền kinh tế toàn cầu đã \"vượt qua mong đợi\" khi giữ vững nhịp tăng trưởng bất chấp cú sốc năng lượng do cuộc chiến Mỹ - Iran gây ra...",
-      "link": "https://vneconomy.vn/oecd-nang-du-bao-tang-truong-kinh-te-toan-cau-nam-2026-len-32.htm",
-      "source": "VnEconomy - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 03:32:59 +0000",
-      "timestamp": 1796614379.0
-    },
-    {
-      "title": "Tỷ giá USD tại các ngân hàng đồng loạt giảm, có nơi hạ 260 đồng/USD",
-      "description": "Sáng 7-12, tỷ giá USD tại nhiều ngân hàng thương mại giảm 220-260 đồng/USD ở cả hai chiều mua vào và bán ra so với ngày 4-12.",
-      "link": "https://cafef.vn/ty-gia-usd-tai-cac-ngan-hang-dong-loat-giam-co-noi-ha-260-dong-usd-188261207094623281.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Mon, 07 Dec 2026 10:23:00 +0700",
-      "timestamp": 1796613780.0
-    },
-    {
-      "title": "Lãi suất liên ngân hàng hạ nhiệt",
-      "description": "Trong tuần giao dịch từ 30/11 - 4/12/2026, lãi suất liên ngân hàng giảm ở phần lớn các kỳ hạn ngắn. Trên thị trường mở, Ngân hàng Nhà nước (NHNN) chuyển sang hút ròng hơn 11.000 tỷ đồng, sau khi bơm ròng hơn 120.000 tỷ đồng trong tuần cuối tháng 11.",
-      "link": "https://cafef.vn/lai-suat-lien-ngan-hang-ha-nhiet-188261207094520382.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Mon, 07 Dec 2026 10:13:00 +0700",
-      "timestamp": 1796613180.0
-    },
-    {
-      "title": "Đây là thời điểm cho dòng tiền thông minh đi trước một bước để giải ngân đón sóng?",
-      "description": "Đây chính là thời điểm dòng tiền thông minh có thể chủ động đi trước một bước để giải ngân, đón đầu nhịp phục hồi cuối năm.",
-      "link": "https://vneconomy.vn/day-la-thoi-diem-cho-dong-tien-thong-minh-di-truoc-mot-buoc-de-giai-ngan-don-song.htm",
-      "source": "VnEconomy - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 03:10:57 +0000",
-      "timestamp": 1796613057.0
-    },
-    {
-      "title": "Tuần 07-11/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
-      "description": "Các cổ phiếu nóng được phân tích trong báo cáo của Phòng Tư vấn Vietstock gồm: BSR, DPM, FPT, GAS, OCB, PLX, STB, SHB, VNM, VPB.",
-      "link": "http://vietstock.vn/2026/12/tuan-07-11122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1521100.htm",
-      "source": "Vietstock - Cổ phiếu",
-      "published": "Mon, 07 Dec 2026 10:00:00 +0700",
-      "timestamp": 1796612400.0
-    },
-    {
-      "title": "Giá vàng hôm nay 7/12: Đi ngang ở mức đỉnh tuần",
-      "description": "Sau khi tăng vọt lên mức cao nhất tuần vào cuối tuần trước, giá vàng hôm nay tiếp tục đi ngang.",
-      "link": "https://cafef.vn/gia-vang-hom-nay-7-12-di-ngang-o-muc-dinh-tuan-188261207095739585.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 09:58:00 +0700",
-      "timestamp": 1796612280.0
-    },
-    {
-      "title": "Thủy điện Sông Ba Hạ chốt tạm ứng cổ tức hơn 124 tỷ ngay dịp đầu năm mới",
-      "description": "CTCP Thủy điện Sông Ba Hạ (UPCoM: SBH) thông báo chốt quyền tạm ứng cổ tức năm 2026 bằng tiền. Ngày đăng ký cuối cùng là 04/01/2027, tương ứng ngày giao dịch không hưởng quyền là 31/12/2026.",
-      "link": "http://vietstock.vn/2026/12/thuy-dien-song-ba-ha-chot-tam-ung-co-tuc-hon-124-ty-ngay-dip-dau-nam-moi-738-1521197.htm",
-      "source": "Vietstock - Doanh nghiệp",
-      "published": "Mon, 07 Dec 2026 09:55:08 +0700",
-      "timestamp": 1796612108.0
-    },
-    {
-      "title": "Chứng khoán Mỹ bắt đầu chế độ giao dịch cả ngày, châu Á có thể chịu tác động thế nào?",
-      "description": "Từ ngày 6/12 theo giờ New York, các sàn giao dịch chứng khoán lớn của Mỹ sẽ mở cửa giao dịch cả ngày, theo đó phiên giao dịch ban đêm của Phố Wall trùng với giờ làm việc tại châu Á...",
-      "link": "https://vneconomy.vn/chung-khoan-my-bat-dau-che-do-giao-dich-ca-ngay-chau-a-co-the-chiu-tac-dong-the-nao.htm",
-      "source": "VnEconomy - Chứng khoán",
-      "published": "Mon, 07 Dec 2026 02:52:26 +0000",
-      "timestamp": 1796611946.0
-    },
-    {
-      "title": "QP Holdings tính hợp tác phát triển dự án căn hộ 3 ngàn tỷ ở phường Bình Dương",
-      "description": "Theo nghị quyết ĐHĐCĐ bất thường 2026, cổ đông CTCP QP Holdings (HNX: HKT) thông qua chủ trương ký kết hợp đồng hợp tác phát triển dự án Lô D7 thuộc Khu liên hợp Công nghiệp - Dịch vụ - Đô thị Bình Dương với tổng giá trị tối đa 3,000 tỷ đồng.",
-      "link": "http://vietstock.vn/2026/12/qp-holdings-tinh-hop-tacphat-trien-du-an-can-ho-3-ngan-ty-o-phuong-binh-duong-4222-1521134.htm",
-      "source": "Vietstock - Doanh nghiệp",
-      "published": "Mon, 07 Dec 2026 09:44:43 +0700",
-      "timestamp": 1796611483.0
-    },
-    {
-      "title": "SIVICO sắp tạm ứng cổ tức tỷ lệ 10%",
-      "description": "CTCP SIVICO (UPCoM: SIV) chốt quyền tạm ứng cổ tức năm 2026 bằng tiền, với ngày giao dịch không hưởng quyền là 27/12.",
-      "link": "http://vietstock.vn/2026/12/sivico-sap-tam-ung-co-tuc-ty-le-10-738-1521076.htm",
-      "source": "Vietstock - Doanh nghiệp",
-      "published": "Mon, 07 Dec 2026 09:10:00 +0700",
-      "timestamp": 1796609400.0
-    },
-    {
-      "title": "Bà Christine Lagarde chính thức được chọn làm Chủ tịch Diễn đàn Kinh tế Thế giới",
-      "description": "Diễn đàn Kinh tế Thế giới (WEF) đã chọn bà Christine Lagarde, người sắp rời cương vị Chủ tịch Ngân hàng Trung ương châu Âu (ECB) - làm Chủ tịch tiếp theo...",
-      "link": "https://vneconomy.vn/ba-christine-lagarde-chinh-thuc-duoc-chon-lam-chu-tich-dien-dan-kinh-te-the-gioi.htm",
-      "source": "VnEconomy - Kinh tế thế giới",
-      "published": "Mon, 07 Dec 2026 01:39:04 +0000",
-      "timestamp": 1796607544.0
-    },
-    {
-      "title": "VIB đẩy mạnh tài trợ nhập khẩu, được ngân hàng Áo vinh danh",
-      "description": "Trên nền tảng công nghệ hiện đại, đội ngũ chuyên gia giàu kinh nghiệm và mạng lưới hợp tác quốc tế có lịch sử phát triển lâu dài, Ngân hàng Quốc Tế (VIB) đang đẩy mạnh tài trợ nhập khẩu với doanh số L/C trả chậm, thanh toán ngay (UPAS LC) trong 9 tháng đầu năm 2026 đạt gấp 9 lần mức thực hiện của cả năm 2025.",
-      "link": "https://cafef.vn/vib-day-manh-tai-tro-nhap-khau-duoc-ngan-hang-ao-vinh-danh-188261207080514432.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Mon, 07 Dec 2026 08:05:00 +0700",
-      "timestamp": 1796605500.0
-    },
-    {
-      "title": "Top cổ phiếu đáng chú ý đầu phiên 07/12",
-      "description": "Danh sách các mã cổ phiếu tăng và giảm mạnh nhất những phiên gần đây theo số liệu thống kê của Vietstock.",
-      "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-0712-830-1521184.htm",
-      "source": "Vietstock - Cổ phiếu",
-      "published": "Mon, 07 Dec 2026 08:00:00 +0700",
-      "timestamp": 1796605200.0
     }
   ]
 }
