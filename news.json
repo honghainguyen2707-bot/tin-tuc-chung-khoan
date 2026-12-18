@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "title": "Xếp hạng giải ngân đầu tư công của địa phương, bộ ngành",
+      "description": "Khối bộ, ngành mới thực hiện 76% vốn đầu tư công tính đến ngày 10/12, thấp hơn nhiều mức 94% của địa phương, và đang giữ hai phần năm lượng vốn chưa giải ngân của cả nước.",
+      "link": "https://vnexpress.net/xep-hang-giai-ngan-dau-tu-cong-cua-dia-phuong-bo-nganh-5157608.html",
+      "source": "VnExpress - Kinh doanh",
+      "published": "Sat, 19 Dec 2026 06:00:00 +0700",
+      "timestamp": 1797634800.0
+    },
+    {
+      "title": "Nợ xấu của các công ty tài chính tăng 14,9% trong nửa đầu năm 2026",
+      "description": "Dữ liệu tổng hợp từ 16 công ty tài chính trên thị trường của FiinRatings cho thấy chỉ trong nửa đầu năm 2026, dư nợ xấu tăng 14,9%, vượt tốc độ tăng trưởng cho vay (9,6%), trong khi bộ đệm thanh khoản của ngành có dấu hiệu thu hẹp.",
+      "link": "https://cafef.vn/no-xau-cua-cac-cong-ty-tai-chinh-tang-149-trong-nua-dau-nam-2026-188261218224845775.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Sat, 19 Dec 2026 05:04:00 +0700",
+      "timestamp": 1797631440.0
+    },
+    {
       "title": "Á hậu Dương Trương Thiên Lý nắm bao nhiêu cổ phần tại Nam A Bank?",
       "description": "Á hậu Dương Trương Thiên Lý đang đứng tên hơn 63 triệu cổ phiếu Ngân hàng Nam Á, tương đương nắm 2,94% vốn nhà băng.",
       "link": "https://vnexpress.net/a-hau-duong-truong-thien-ly-nam-bao-nhieu-co-phan-tai-nam-a-bank-5157783.html",
@@ -2383,22 +2399,6 @@
       "source": "CafeF - Chứng khoán",
       "published": "Tue, 15 Dec 2026 14:26:00 +0700",
       "timestamp": 1797319560.0
-    },
-    {
-      "title": "Người Mỹ sắp nghỉ hưu ngày càng nắm nhiều cổ phiếu",
-      "description": "Hơn 60% danh mục hưu trí của người Mỹ 60-64 tuổi đang nằm ở cổ phiếu, khiến nhiều người phải tính lại rủi ro khi thị trường chao đảo...",
-      "link": "https://vneconomy.vn/nguoi-my-sap-nghi-huu-ngay-cang-nam-nhieu-co-phieu.htm",
-      "source": "VnEconomy - Kinh tế thế giới",
-      "published": "Tue, 15 Dec 2026 07:23:54 +0000",
-      "timestamp": 1797319434.0
-    },
-    {
-      "title": "Giới chức Fed tiếp tục bày tỏ lo ngại về lạm phát",
-      "description": "Sau khi Cục Dự trữ Liên bang Mỹ (Fed) tăng lãi suất trong tuần vừa rồi, các quan chức của ngân hàng trung ương này tiếp tục bày tỏ lo ngại về lạm phát và cho rằng việc tăng lãi suất thêm là cần thiết để đưa lạm phát về mục tiêu...",
-      "link": "https://vneconomy.vn/gioi-chuc-fed-tiep-tuc-bay-to-lo-ngai-ve-lam-phat.htm",
-      "source": "VnEconomy - Chứng khoán",
-      "published": "Tue, 15 Dec 2026 07:20:11 +0000",
-      "timestamp": 1797319211.0
     }
   ]
 }
