@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "title": "Loạt cổ phiếu ngân hàng nhỏ tăng mạnh",
+      "description": "Tuần qua, có 2 cổ phiếu ngân hàng tăng hơn 20%. Trong đó, KLB của Kienlongbank đã có 18 phiên tăng liên tiếp với mức tăng gần 125%.",
+      "link": "https://cafef.vn/loat-co-phieu-ngan-hang-nho-tang-manh-188261219202910157.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Sun, 20 Dec 2026 00:28:00 +0700",
+      "timestamp": 1797701280.0
+    },
+    {
+      "title": "5 lưu ý khi canh mua cổ phiếu giữa lúc thị trường rung lắc",
+      "description": "Thị trường biến động mở ra cơ hội mua cổ phiếu giá thấp, nhưng cũng tiềm ẩn rủi ro bắt đáy sớm, cần lưu ý gì trước khi xuống tiền?",
+      "link": "https://vnexpress.net/5-luu-y-khi-canh-mua-co-phieu-giua-luc-thi-truong-rung-lac-5157826.html",
+      "source": "VnExpress - Kinh doanh",
+      "published": "Sun, 20 Dec 2026 00:13:43 +0700",
+      "timestamp": 1797700423.0
+    },
+    {
+      "title": "Chứng khoán Việt Nam đang \"rẻ\" đến mức nào?",
+      "description": "Maybank dự báo lãi suất sẽ duy trì ở mức cao trong nửa đầu năm 2027 trước khi hạ nhiệt dần về cuối năm.",
+      "link": "https://cafef.vn/chung-khoan-viet-nam-dang-re-den-muc-nao-188261219224241234.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Sun, 20 Dec 2026 00:06:00 +0700",
+      "timestamp": 1797699960.0
+    },
+    {
+      "title": "Quỹ vàng lớn nhất thế giới bất ngờ mạnh tay gom 14 tấn vàng trong một ngày, lớn nhất 15 tháng",
+      "description": "Trong lúc giá vàng thế giới trải qua tuần giảm thứ hai liên tiếp, SPDR Gold Trust bất ngờ có động thái mua vào mạnh nhất kể từ tháng 9/2025, với lượng vàng trị giá gần 1,7 tỷ USD.",
+      "link": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-bat-ngo-manh-tay-gom-14-tan-vang-trong-mot-ngay-lon-nhat-15-thang-188261219231659999.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Sun, 20 Dec 2026 00:03:00 +0700",
+      "timestamp": 1797699780.0
+    },
+    {
+      "title": "Đối thủ một thời của Hòa Phát công bố thông tin quan trọng liên quan đến thủ tục phá sản",
+      "description": "Thép Pomina cho biết các nhà máy đã đi vào hoạt động và khôi phục dòng tiền. Tuy nhiên, doanh nghiệp vừa công bố thông tin về việc tòa án thụ lý đơn yêu cầu áp dụng thủ tục phá sản của một chủ nợ.",
+      "link": "https://cafef.vn/doi-thu-mot-thoi-cua-hoa-phat-cong-bo-thong-tin-quan-trong-lien-quan-den-thu-tuc-pha-san-188261219224113126.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Sun, 20 Dec 2026 00:03:00 +0700",
+      "timestamp": 1797699780.0
+    },
+    {
+      "title": "Chủ tịch VNDirect Phạm Minh Hương: Hầu như những người bám bảng giá và nhìn bảng giá là những người mất tiền nhiều nhất",
+      "description": "Theo bà Phạm Minh Hương, những người thực sự kiếm được tiền trên thị trường chứng khoán lại thường ít nhìn bảng giá hơn, bởi việc liên tục theo dõi biến động giá dễ khiến nhà đầu tư bị chi phối bởi cảm xúc.",
+      "link": "https://cafef.vn/chu-tich-vndirect-pham-minh-huong-hau-nhu-nhung-nguoi-bam-bang-gia-va-nhin-bang-gia-la-nhung-nguoi-mat-tien-nhieu-nhat-188261219223439726.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Sun, 20 Dec 2026 00:02:00 +0700",
+      "timestamp": 1797699720.0
+    },
+    {
+      "title": "Lịch chốt quyền cổ tức tuần 21-25/12: Cổ tức tiền mặt cao nhất hơn 241%",
+      "description": "Tuần tới có 17 doanh nghiệp chốt quyền trả cổ tức bằng tiền mặt, với tỷ lệ cao nhất hơn 241% và thấp nhất là 3,5%.",
+      "link": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-21-25-12-co-tuc-tien-mat-cao-nhat-hon-241-188261219222749461.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Sun, 20 Dec 2026 00:01:00 +0700",
+      "timestamp": 1797699660.0
+    },
+    {
       "title": "Nghịch lý 81 tỷ USD phải thu của Nvidia: Khi Big Tech phải mua chip AI 'trả góp' 1 năm vì...thiếu điện",
       "description": "Nvidia vừa gây xôn xao giới tài chính khi cho phép Amazon trả chậm tiền mua chip AI tới 364 ngày và Meta nợ 90 ngày, đẩy khoản phải thu phình to lên 81 tỷ USD giữa lúc Big Tech chật vật chờ hạ tầng điện.",
       "link": "https://cafef.vn/nghich-ly-81-ty-usd-phai-thu-cua-nvidia-khi-big-tech-phai-mua-chip-ai-tra-gop-1-nam-vithieu-dien-188261219221016531.chn",
@@ -17,17 +73,17 @@
       "timestamp": 1797688920.0
     },
     {
-      "title": "DCL dứt chuỗi giảm sàn",
-      "description": "Chuỗi khóa sàn liên tục 21 phiên của cổ phiếu DCL (CTCP Dược phẩm Cửu Long) bất ngờ chấm dứt tại phiên thứ 22, với hơn 18.4 triệu cp được giao dịch trong phiên 18/12.",
-      "link": "http://vietstock.vn/2026/12/dcl-dut-chuoi-giam-san-830-1525601.htm",
+      "title": "Tuần 14-18/12: Cổ phiếu trụ tác động trái chiều lên VN-Index, HNX-Index ngược dòng nhờ ba cái tên",
+      "description": "VN-Index chịu tác động trái chiều từ nhóm cổ phiếu Vingroup và ngân hàng trong tuần qua, nhưng theo xu hướng chung giảm điểm, qua đó đi lùi gần 17 điểm. Ngược lại, HNX-Index tăng gần 13 điểm nhờ đóng góp nổi bật của NVB, THD, BAB.",
+      "link": "http://vietstock.vn/2026/12/tuan-14-1812-co-phieu-tru-tac-dong-trai-chieu-len-vn-index-hnx-index-nguoc-dong-nho-ba-cai-ten-830-1525595.htm",
       "source": "Vietstock - Chứng khoán",
       "published": "Sat, 19 Dec 2026 20:30:00 +0700",
       "timestamp": 1797687000.0
     },
     {
-      "title": "Tuần 14-18/12: Cổ phiếu trụ tác động trái chiều lên VN-Index, HNX-Index ngược dòng nhờ ba cái tên",
-      "description": "VN-Index chịu tác động trái chiều từ nhóm cổ phiếu Vingroup và ngân hàng trong tuần qua, nhưng theo xu hướng chung giảm điểm, qua đó đi lùi gần 17 điểm. Ngược lại, HNX-Index tăng gần 13 điểm nhờ đóng góp nổi bật của NVB, THD, BAB.",
-      "link": "http://vietstock.vn/2026/12/tuan-14-1812-co-phieu-tru-tac-dong-trai-chieu-len-vn-index-hnx-index-nguoc-dong-nho-ba-cai-ten-830-1525595.htm",
+      "title": "DCL dứt chuỗi giảm sàn",
+      "description": "Chuỗi khóa sàn liên tục 21 phiên của cổ phiếu DCL (CTCP Dược phẩm Cửu Long) bất ngờ chấm dứt tại phiên thứ 22, với hơn 18.4 triệu cp được giao dịch trong phiên 18/12.",
+      "link": "http://vietstock.vn/2026/12/dcl-dut-chuoi-giam-san-830-1525601.htm",
       "source": "Vietstock - Chứng khoán",
       "published": "Sat, 19 Dec 2026 20:30:00 +0700",
       "timestamp": 1797687000.0
@@ -2343,62 +2399,6 @@
       "source": "CafeF - Chứng khoán",
       "published": "Tue, 15 Dec 2026 20:35:00 +0700",
       "timestamp": 1797341700.0
-    },
-    {
-      "title": "DIC Group (DIG) chưa giải ngân gần 939 tỷ đồng từ đợt phát hành cổ phiếu 1.800 tỷ đồng",
-      "description": "DIC Group (DIG) đã giải ngân hơn 860,7 tỷ đồng từ đợt phát hành 150 triệu cổ phiếu cho cổ đông hiện hữu, song vẫn còn gần 939 tỷ đồng chưa được sử dụng, chủ yếu dành cho hai dự án bất động sản.",
-      "link": "https://cafef.vn/dic-group-dig-chua-giai-ngan-gan-939-ty-dong-tu-dot-phat-hanh-co-phieu-1800-ty-dong-188261215203239129.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Tue, 15 Dec 2026 20:34:00 +0700",
-      "timestamp": 1797341640.0
-    },
-    {
-      "title": "Xử lý nợ xấu: Không chỉ là câu chuyện thu hồi nợ của ngân hàng",
-      "description": "Xử lý nợ xấu không chỉ nhằm thu hồi các khoản nợ, nâng cao chất lượng tài sản của hệ thống ngân hàng mà còn hướng tới đưa những nguồn lực đang bị đình trệ trở lại phục vụ hoạt động kinh tế. Để thực hiện mục tiêu này, cần tiếp tục hoàn thiện hành lang pháp lý, phát triển thị trường mua bán nợ, chuẩn hóa dữ liệu và nâng cao năng lực của các tổ chức xử lý nợ chuyên nghiệp.",
-      "link": "https://cafef.vn/xu-ly-no-xau-khong-chi-la-cau-chuyen-thu-hoi-no-cua-ngan-hang-188261215201424065.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Tue, 15 Dec 2026 20:14:00 +0700",
-      "timestamp": 1797340440.0
-    },
-    {
-      "title": "Thị trường chứng quyền ngày 16/12/2026: Khối ngoại gia tăng áp lực bán ròng",
-      "description": "Kết thúc phiên giao dịch ngày 15/12/2026, toàn thị trường có 120 mã tăng, 242 mã giảm và 156 mã tham chiếu. Khối ngoại tiếp tục bán ròng với tổng mức bán ròng đạt 1.44 tỷ đồng.",
-      "link": "http://vietstock.vn/2026/12/thi-truong-chung-quyen-ngay-16122026-khoi-ngoai-gia-tang-ap-luc-ban-rong-1636-1524036.htm",
-      "source": "Vietstock - Chứng khoán",
-      "published": "Tue, 15 Dec 2026 20:00:00 +0700",
-      "timestamp": 1797339600.0
-    },
-    {
-      "title": "Góc nhìn 16/12: Cơ hội gia tăng tỷ trọng đã xuất hiện?",
-      "description": "Trong bối cảnh VN-Index chưa phát tín hiệu xác nhận xu hướng tăng mới, các công ty chứng khoán khuyến nghị nhà đầu tư thận trọng, hạn chế mua đuổi và chú ý các vùng hỗ trợ quan trọng của chỉ số.",
-      "link": "http://vietstock.vn/2026/12/goc-nhin-1612-co-hoi-gia-tang-ty-trong-da-xuat-hien-145-1524191.htm",
-      "source": "Vietstock - Chứng khoán",
-      "published": "Tue, 15 Dec 2026 19:34:54 +0700",
-      "timestamp": 1797338094.0
-    },
-    {
-      "title": "Theo dấu dòng tiền cá mập 15/12: Khối ngoại mua ròng mạnh FPT",
-      "description": "Khối ngoại mua ròng nhẹ trong khi tự doanh công ty chứng khoán có phiên bán ròng.",
-      "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1512-khoi-ngoai-mua-rong-manh-fpt-830-1524192.htm",
-      "source": "Vietstock - Cổ phiếu",
-      "published": "Tue, 15 Dec 2026 19:33:38 +0700",
-      "timestamp": 1797338018.0
-    },
-    {
-      "title": "Chứng khoán phái sinh ngày 16/12/2026: Chưa hết thận trọng",
-      "description": "Các hợp đồng tương lai VN30 và VN100 hầu hết đều tăng điểm trong phiên giao dịch ngày 15/12/2026. VN30-Index tiếp tục giằng co đồng thời xuất hiện mẫu hình nến thân nhỏ và kiểm tra lại đường Middle của Bollinger Bands.",
-      "link": "http://vietstock.vn/2026/12/chung-khoan-phai-sinh-ngay-16122026-chua-het-than-trong-1636-1523989.htm",
-      "source": "Vietstock - Chứng khoán",
-      "published": "Tue, 15 Dec 2026 19:30:00 +0700",
-      "timestamp": 1797337800.0
-    },
-    {
-      "title": "PNJ thoái vốn công ty cầm đồ sau 9 tháng thành lập, liên tiếp bổ nhiệm Phó Tổng",
-      "description": "PNJ đã hoàn tất chuyển nhượng toàn bộ 65% vốn tại An Tín, một doanh nghiệp cầm đồ được thành lập hồi tháng 3/2026. Ở diễn biến khác, PNJ vừa bổ nhiệm Phó Tổng Giám đốc thứ hai trong vòng ít ngày.",
-      "link": "http://vietstock.vn/2026/12/pnj-thoai-von-cong-ty-cam-do-sau-9-thang-thanh-lap-lien-tiep-bo-nhiem-pho-tong-737-1524187.htm",
-      "source": "Vietstock - Doanh nghiệp",
-      "published": "Tue, 15 Dec 2026 19:21:44 +0700",
-      "timestamp": 1797337304.0
     }
   ]
 }
