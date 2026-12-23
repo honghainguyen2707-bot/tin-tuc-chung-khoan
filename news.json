@@ -1,6 +1,70 @@
 {
   "items": [
     {
+      "title": "KIS tổ chức cuộc thi sáng tạo nội dung tài chính trên TikTok",
+      "description": "Thông qua cuộc thi KIS Content Challenge Mùa 2, Chứng khoán KIS khuyến khích sinh viên tìm hiểu tài chính, chứng khoán và truyền tải kiến thức thông qua các video ngắn trên TikTok.",
+      "link": "https://vneconomy.vn/kis-to-chuc-cuoc-thi-sang-tao-noi-dung-tai-chinh-tren-tiktok.htm",
+      "source": "VnEconomy - Chứng khoán",
+      "published": "Wed, 23 Dec 2026 01:00:00 +0000",
+      "timestamp": 1797987600.0
+    },
+    {
+      "title": "Giá vàng giảm xuống mức thấp nhất 3 tuần do lợi suất trái phiếu kho bạc Mỹ tăng",
+      "description": "Giá vàng thế giới giảm phiên thứ ba liên tiếp trong phiên giao dịch ngày thứ Ba (22/12), xuống mức thấp nhất trong hơn 3 tuần trở lại đây, do giá dầu leo thang củng cố khả năng Cục Dự trữ Liên bang Mỹ (Fed) tiếp tục tăng lãi suất và đẩy lợi suất trái phiếu kho bạc Mỹ đi lên...",
+      "link": "https://vneconomy.vn/gia-vang-giam-xuong-muc-thap-nhat-3-tuan-do-loi-suat-trai-phieu-kho-bac-my-tang.htm",
+      "source": "VnEconomy - Chứng khoán",
+      "published": "Wed, 23 Dec 2026 00:57:44 +0000",
+      "timestamp": 1797987464.0
+    },
+    {
+      "title": "CEO một ngân hàng sắp chi hơn 12 tỷ đồng mua cổ phiếu",
+      "description": "Tổng Giám đốc ngân hàng đăng ký thực hiện quyền mua hơn 1,2 triệu cổ phiếu ABB trong đợt chào bán cho cổ đông hiện hữu, với giá thấp hơn khoảng 1/3 so với thị giá.",
+      "link": "https://cafef.vn/ceo-mot-ngan-hang-sap-chi-hon-12-ty-dong-mua-co-phieu-188261223074729475.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Wed, 23 Dec 2026 07:47:00 +0700",
+      "timestamp": 1797986820.0
+    },
+    {
+      "title": "Giá vàng miếng, vàng nhẫn trơn ngày 23/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu",
+      "description": "Trước đó, kết phiên 22/12, giá bán vàng miếng phổ biến ở mức 134,5 triệu đồng/lượng, giá bán vàng nhẫn phổ biến ở mức 133 – 134,3 triệu đồng/lượng.",
+      "link": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-23-12-tai-sjc-pnj-doji-bao-tin-minh-chau-188261223073944884.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Wed, 23 Dec 2026 07:39:00 +0700",
+      "timestamp": 1797986340.0
+    },
+    {
+      "title": "Ngân hàng hạ giá mạnh khoản nợ trăm tỷ của Vinata",
+      "description": "Khoản nợ của Công ty TNHH Tinh bột sắn Vinata được VietinBank Chi nhánh Tây Ninh giảm hơn 53,8 tỷ đồng so với lần rao bán hồi tháng 6/2025. Năm 2024, doanh nghiệp này được TAND tỉnh Tây Ninh quyết định mở thủ tục phá sản.",
+      "link": "https://cafef.vn/ngan-hang-ha-gia-manh-khoan-no-tram-ty-cua-vinata-188261223072042844.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Wed, 23 Dec 2026 07:20:00 +0700",
+      "timestamp": 1797985200.0
+    },
+    {
+      "title": "Chủ động điều tiết thanh khoản ngân hàng, bảo đảm dòng vốn tín dụng",
+      "description": "Tín dụng tăng nhanh hơn huy động, CASA suy giảm và nhu cầu thanh toán cuối năm gia tăng tạo sức ép lên thanh khoản ngân hàng. Trước tình hình này, NHNN linh hoạt sử dụng OMO và FX Swap để bổ sung thanh khoản, hạ nhiệt lãi suất liên ngân hàng và ổn định thị trường tiền tệ.",
+      "link": "https://cafef.vn/chu-dong-dieu-tiet-thanh-khoan-ngan-hang-bao-dam-dong-von-tin-dung-188261223071319681.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Wed, 23 Dec 2026 07:19:00 +0700",
+      "timestamp": 1797985140.0
+    },
+    {
+      "title": "Ông Lương Trí Thìn muốn mua 20 triệu cổ phiếu DXG",
+      "description": "Ông Lương Trí Thìn, nhà sáng lập kiêm Thành viên HĐQT Bluemarq Group, đăng ký mua 20 triệu cổ phiếu DXG, sau khi mã này về dưới mệnh giá.",
+      "link": "https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html",
+      "source": "VnExpress - Kinh doanh",
+      "published": "Wed, 23 Dec 2026 06:05:42 +0700",
+      "timestamp": 1797980742.0
+    },
+    {
+      "title": "23/12: Đọc gì trước giờ giao dịch chứng khoán?",
+      "description": "Cùng điểm lại những tin tức tài chính - kinh tế trong nước và quốc tế đáng chú ý trong 24h qua trước giờ giao dịch hôm nay.",
+      "link": "http://vietstock.vn/2026/12/2312-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1526494.htm",
+      "source": "Vietstock - Chứng khoán",
+      "published": "Wed, 23 Dec 2026 06:02:00 +0700",
+      "timestamp": 1797980520.0
+    },
+    {
       "title": "So găng VPBank, Techcombank và MB: Ngân hàng nào đứng đầu nhiều chỉ tiêu nhất?",
       "description": "MB dẫn đầu về quy mô tài sản, lợi nhuận và hiệu quả sinh lời; VPBank ghi nhận vốn chủ sở hữu lớn nhất, trong khi Techcombank tiếp tục thể hiện ưu thế về chất lượng tài sản.",
       "link": "https://cafef.vn/so-gang-vpbank-techcombank-va-mb-ngan-hang-nao-dung-dau-nhieu-chi-tieu-nhat-188261222223119029.chn",
@@ -2335,70 +2399,6 @@
       "source": "Vietstock - Chứng khoán",
       "published": "Fri, 18 Dec 2026 20:17:00 +0700",
       "timestamp": 1797599820.0
-    },
-    {
-      "title": "Chứng khoán Pinetree có Tổng Giám đốc mới từ ngày 18/12/2026",
-      "description": "Ông Lee Jun Hyuck sẽ chuyển giao vị trí Tổng Giám đốc Công ty Cổ phần Chứng khoán Pinetree cho ông Chung Woo Chang kể từ ngày 18/12/2026.",
-      "link": "https://cafef.vn/chung-khoan-pinetree-co-tong-giam-doc-moi-tu-ngay-18-12-2026-188261218190117632.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Fri, 18 Dec 2026 19:30:00 +0700",
-      "timestamp": 1797597000.0
-    },
-    {
-      "title": "Đầu tư và Năng lượng OPALS bị phạt 92.5 triệu đồng vì không công bố loạt báo cáo trái phiếu",
-      "description": "Thanh tra Chứng khoán Nhà nước quyết định xử phạt hành chính 92.5 triệu đồng đối với CTCP Đầu tư và Năng lượng OPALS do vi phạm quy định về thời hạn công bố thông tin liên quan đến trái phiếu.",
-      "link": "http://vietstock.vn/2026/12/dau-tu-va-nang-luong-opalsbi-phat-925-trieu-dong-vi-khong-cong-bo-loat-bao-cao-trai-phieu-737-1525510.htm",
-      "source": "Vietstock - Doanh nghiệp",
-      "published": "Fri, 18 Dec 2026 19:27:00 +0700",
-      "timestamp": 1797596820.0
-    },
-    {
-      "title": "Theo dấu dòng tiền cá mập 18/12: Khối ngoại cơ cấu nhóm ngân hàng, tự doanh gom mạnh STB và MCH",
-      "description": "Phiên giao dịch 18/12 ghi nhận sự đồng thuận trở lại của hai nhóm nhà đầu tư lớn khi khối ngoại quay đầu mua ròng nhẹ, còn tự doanh sàn đảo chiều gom ròng gần ngàn tỷ đồng.",
-      "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1812-khoi-ngoai-co-cau-nhom-ngan-hang-tu-doanh-gom-manh-stb-va-mch-830-1525439.htm",
-      "source": "Vietstock - Cổ phiếu",
-      "published": "Fri, 18 Dec 2026 19:03:00 +0700",
-      "timestamp": 1797595380.0
-    },
-    {
-      "title": "Chủ nhà máy lọc hóa dầu Dung Quất muốn giữ lại lợi nhuận để tái đầu tư",
-      "description": "BSR, chủ nhà máy lọc dầu Dung Quất, kiến nghị được giữ lại lợi nhuận, vay tín dụng dài hạn đặc thù để có nguồn lực đầu tư các dự án lọc hóa dầu, năng lượng quy mô lớn.",
-      "link": "https://vnexpress.net/chu-nha-may-loc-hoa-dau-dung-quat-muon-giu-lai-loi-nhuan-de-tai-dau-tu-5157716.html",
-      "source": "VnExpress - Kinh doanh",
-      "published": "Fri, 18 Dec 2026 18:47:03 +0700",
-      "timestamp": 1797594423.0
-    },
-    {
-      "title": "Chứng khoán Tuần 14-18/12/2026: Thiếu vắng điểm tựa",
-      "description": "VN-Index tiếp tục giảm điểm trong phiên cuối tuần và nối dài chuỗi điều chỉnh lên 4 phiên liên tiếp. Sự phân hóa thể hiện rõ nét khi dòng tiền vẫn tìm kiếm cơ hội tại một số cổ phiếu vừa và nhỏ nhưng nhóm vốn hóa lớn chưa thể hiện được vai trò dẫn dắt. Trong bối cảnh đó, thị trường vẫn đối mặt với nhiều thách thức để tìm lại trạng thái cân bằng.",
-      "link": "http://vietstock.vn/2026/12/chung-khoan-tuan-14-18122026-thieu-vang-diem-tua-1636-1525384.htm",
-      "source": "Vietstock - Cổ phiếu",
-      "published": "Fri, 18 Dec 2026 18:17:00 +0700",
-      "timestamp": 1797592620.0
-    },
-    {
-      "title": "Một cá nhân vừa mua thêm 9 triệu cổ phiếu BMS, trở thành cổ đông lớn tại Chứng khoán Bảo Minh",
-      "description": "Bà Đoàn Thị Đẹp vừa mua vào 9 triệu cổ phiếu BMS của Chứng khoán Bảo Minh trong phiên 14/12/2026 để nâng sở hữu từ 3,14 triệu cổ phiếu (tỷ lệ 1,46%) lên mức 12,14 triệu cổ phiếu (tỷ lệ 5,64%).",
-      "link": "https://cafef.vn/mot-ca-nhan-vua-mua-them-9-trieu-co-phieu-bms-tro-thanh-co-dong-lon-tai-chung-khoan-bao-minh-18826121815552713.chn",
-      "source": "CafeF - Chứng khoán",
-      "published": "Fri, 18 Dec 2026 17:58:00 +0700",
-      "timestamp": 1797591480.0
-    },
-    {
-      "title": "HDBank được vinh danh ở cả ba hạng mục chính tại VLCA 2026",
-      "description": "Tám năm liên tiếp được ghi nhận tại Cuộc bình chọn Doanh nghiệp niêm yết, HDBank tiếp tục ghi dấu ấn ở cả ba hạng mục về quản trị công ty, báo cáo thường niên và báo cáo phát triển bền vững…",
-      "link": "https://vneconomy.vn/hdbank-duoc-vinh-danh-o-ca-ba-hang-muc-chinh-tai-vlca-2026-1311016.htm",
-      "source": "VnEconomy - Chứng khoán",
-      "published": "Fri, 18 Dec 2026 10:41:28 +0000",
-      "timestamp": 1797590488.0
-    },
-    {
-      "title": "Hơn 5,700 tỷ đồng giao dịch thỏa thuận cổ phiếu STB chỉ sau 5 phiên",
-      "description": "Phiên 18/12, thị trường ghi nhận hơn 9 triệu cp Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK, HOSE: STB) được giao dịch thỏa thuận, giá trị hơn 588 tỷ đồng, tương đương 65,000 đồng/cp, thấp hơn 6% so với thị giá kết phiên.",
-      "link": "http://vietstock.vn/2026/12/hon-5700-ty-dong-giao-dich-thoa-thuan-co-phieu-stb-chi-sau-5-phien-830-1525316.htm",
-      "source": "Vietstock - Cổ phiếu",
-      "published": "Fri, 18 Dec 2026 17:26:26 +0700",
-      "timestamp": 1797589586.0
     }
   ]
 }
