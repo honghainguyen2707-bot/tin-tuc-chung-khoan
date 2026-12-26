@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "title": "Giá vàng miếng, vàng nhẫn trơn hôm nay ngày 27/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+      "description": "Giá bán vàng miếng phổ biến ở mức 135,5 triệu đồng/lượng, giá bán vàng nhẫn khoảng 133,4 – 135,3 triệu đồng/lượng.",
+      "link": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-hom-nay-ngay-27-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261227005633368.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Sun, 27 Dec 2026 01:25:00 +0700",
+      "timestamp": 1798309500.0
+    },
+    {
+      "title": "HoSE bổ sung 22 cổ phiếu HNX vào bảng chính từ 28/12",
+      "description": "22 cổ phiếu HNX được xếp vào bảng chính (prime board) sau khi hợp nhất với HoSE, tương đương hơn 7% số mã từng giao dịch trên sàn Hà Nội.",
+      "link": "https://vnexpress.net/hose-bo-sung-22-co-phieu-hnx-vao-bang-chinh-tu-28-12-5160559.html",
+      "source": "VnExpress - Kinh doanh",
+      "published": "Sun, 27 Dec 2026 00:05:00 +0700",
+      "timestamp": 1798304700.0
+    },
+    {
+      "title": "Một doanh nghiệp tại Việt Nam vừa thưởng 100 ô tô cho người lao động, riêng xe VinFast chiếm 85 chiếc",
+      "description": "Doanh nghiệp này cũng đang là đối tác cung cấp lốp xe cho VinFast, ghi nhận lợi nhuận hơn 4.000 tỷ đồng tại Việt Nam chỉ trong 9 tháng đầu năm 2026.",
+      "link": "https://cafef.vn/mot-doanh-nghiep-tai-viet-nam-vua-thuong-100-o-to-cho-nguoi-lao-dong-rieng-xe-vinfast-chiem-85-chiec-188261226221759249.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Sun, 27 Dec 2026 00:03:00 +0700",
+      "timestamp": 1798304580.0
+    },
+    {
+      "title": "Chuyên gia: Những dòng tiền lớn từ Singapore, Thụy Sĩ đang săn tìm một loại tài sản tại Việt Nam",
+      "description": "Theo ông Bùi Văn Huy, khẩu vị của những nhà đầu tư lớn đang có sự dịch chuyển từ việc tìm kiếm tăng trưởng sang các tài sản có khả năng tạo ra dòng tiền đều đặn. Đây cũng có thể là cơ hội để Việt Nam thu hút dòng vốn quốc tế trong 5–10 năm tới.",
+      "link": "https://cafef.vn/chuyen-gia-nhung-dong-tien-lon-tu-singapore-thuy-si-dang-san-tim-mot-loai-tai-san-tai-viet-nam-188261226221030821.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Sun, 27 Dec 2026 00:03:00 +0700",
+      "timestamp": 1798304580.0
+    },
+    {
+      "title": "Lịch chốt quyền cổ tức tuần 28-31/12: Cổ tức tiền mặt cao nhất 60%, ngân hàng sắp chi gần 3.200 tỷ đồng",
+      "description": "Trong tuần giao dịch cuối cùng của năm 2026, có 18 doanh nghiệp chốt quyền trả cổ tức bằng tiền mặt, với tỷ lệ cao nhất là 60% và thấp nhất là 3%.",
+      "link": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-28-31-12-co-tuc-tien-mat-cao-nhat-60-ngan-hang-sap-chi-gan-3200-ty-dong-188261226221647233.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Sun, 27 Dec 2026 00:02:00 +0700",
+      "timestamp": 1798304520.0
+    },
+    {
+      "title": "Chuyên gia chứng khoán: Thị trường đang trải qua giai đoạn “xấu đi trước khi tốt lên”",
+      "description": "Theo ông Nguyễn Minh Hạnh, Tổng Giám đốc Công ty Quản lý quỹ Việt Cát, dù triển vọng tăng trưởng lợi nhuận doanh nghiệp vẫn tích cực, thị trường chứng khoán Việt Nam đang đối diện với hai rủi ro lớn có thể làm chệch hướng đà phục hồi trong năm 2027.",
+      "link": "https://cafef.vn/chuyen-gia-chung-khoan-thi-truong-dang-trai-qua-giai-doan-xau-di-truoc-khi-tot-len-188261226220852394.chn",
+      "source": "CafeF - Chứng khoán",
+      "published": "Sun, 27 Dec 2026 00:02:00 +0700",
+      "timestamp": 1798304520.0
+    },
+    {
       "title": "Tuần qua, Ngân hàng Nhà nước bơm ròng hơn 36.555 tỷ đồng hỗ trợ thanh khoản",
       "description": "Trên thị trường tiền tệ tuần qua (từ ngày 21 đến 25-12), Ngân hàng Nhà nước (NHNN) bơm ròng 36.555,48 tỷ đồng qua kênh thị trường mở (OMO). Động thái diễn ra trong bối cảnh lãi suất liên ngân hàng tăng mạnh, nhu cầu thanh khoản gia tăng vào thời điểm cuối năm.",
       "link": "https://cafef.vn/tuan-qua-ngan-hang-nha-nuoc-bom-rong-hon-36555-ty-dong-ho-tro-thanh-khoan-188261221095910994.chn",
@@ -2351,54 +2399,6 @@
       "source": "CafeF - Chứng khoán",
       "published": "Wed, 23 Dec 2026 08:00:00 +0700",
       "timestamp": 1797987600.0
-    },
-    {
-      "title": "Giá vàng giảm xuống mức thấp nhất 3 tuần do lợi suất trái phiếu kho bạc Mỹ tăng",
-      "description": "Giá vàng thế giới giảm phiên thứ ba liên tiếp trong phiên giao dịch ngày thứ Ba (22/12), xuống mức thấp nhất trong hơn 3 tuần trở lại đây, do giá dầu leo thang củng cố khả năng Cục Dự trữ Liên bang Mỹ (Fed) tiếp tục tăng lãi suất và đẩy lợi suất trái phiếu kho bạc Mỹ đi lên...",
-      "link": "https://vneconomy.vn/gia-vang-giam-xuong-muc-thap-nhat-3-tuan-do-loi-suat-trai-phieu-kho-bac-my-tang.htm",
-      "source": "VnEconomy - Chứng khoán",
-      "published": "Wed, 23 Dec 2026 00:57:44 +0000",
-      "timestamp": 1797987464.0
-    },
-    {
-      "title": "CEO một ngân hàng sắp chi hơn 12 tỷ đồng mua cổ phiếu",
-      "description": "Tổng Giám đốc ngân hàng đăng ký thực hiện quyền mua hơn 1,2 triệu cổ phiếu ABB trong đợt chào bán cho cổ đông hiện hữu, với giá thấp hơn khoảng 1/3 so với thị giá.",
-      "link": "https://cafef.vn/ceo-mot-ngan-hang-sap-chi-hon-12-ty-dong-mua-co-phieu-188261223074729475.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Wed, 23 Dec 2026 07:47:00 +0700",
-      "timestamp": 1797986820.0
-    },
-    {
-      "title": "Giá vàng miếng, vàng nhẫn trơn ngày 23/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu",
-      "description": "Trước đó, kết phiên 22/12, giá bán vàng miếng phổ biến ở mức 134,5 triệu đồng/lượng, giá bán vàng nhẫn phổ biến ở mức 133 – 134,3 triệu đồng/lượng.",
-      "link": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-23-12-tai-sjc-pnj-doji-bao-tin-minh-chau-188261223073944884.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Wed, 23 Dec 2026 07:39:00 +0700",
-      "timestamp": 1797986340.0
-    },
-    {
-      "title": "Ngân hàng hạ giá mạnh khoản nợ trăm tỷ của Vinata",
-      "description": "Khoản nợ của Công ty TNHH Tinh bột sắn Vinata được VietinBank Chi nhánh Tây Ninh giảm hơn 53,8 tỷ đồng so với lần rao bán hồi tháng 6/2025. Năm 2024, doanh nghiệp này được TAND tỉnh Tây Ninh quyết định mở thủ tục phá sản.",
-      "link": "https://cafef.vn/ngan-hang-ha-gia-manh-khoan-no-tram-ty-cua-vinata-188261223072042844.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Wed, 23 Dec 2026 07:20:00 +0700",
-      "timestamp": 1797985200.0
-    },
-    {
-      "title": "Chủ động điều tiết thanh khoản ngân hàng, bảo đảm dòng vốn tín dụng",
-      "description": "Tín dụng tăng nhanh hơn huy động, CASA suy giảm và nhu cầu thanh toán cuối năm gia tăng tạo sức ép lên thanh khoản ngân hàng. Trước tình hình này, NHNN linh hoạt sử dụng OMO và FX Swap để bổ sung thanh khoản, hạ nhiệt lãi suất liên ngân hàng và ổn định thị trường tiền tệ.",
-      "link": "https://cafef.vn/chu-dong-dieu-tiet-thanh-khoan-ngan-hang-bao-dam-dong-von-tin-dung-188261223071319681.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Wed, 23 Dec 2026 07:19:00 +0700",
-      "timestamp": 1797985140.0
-    },
-    {
-      "title": "Ông Lương Trí Thìn muốn mua 20 triệu cổ phiếu DXG",
-      "description": "Ông Lương Trí Thìn, nhà sáng lập kiêm Thành viên HĐQT Bluemarq Group, đăng ký mua 20 triệu cổ phiếu DXG, sau khi mã này về dưới mệnh giá.",
-      "link": "https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html",
-      "source": "VnExpress - Kinh doanh",
-      "published": "Wed, 23 Dec 2026 06:05:42 +0700",
-      "timestamp": 1797980742.0
     }
   ]
 }
