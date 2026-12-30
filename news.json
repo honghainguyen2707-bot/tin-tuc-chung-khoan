@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "title": "Giá vàng miếng, vàng nhẫn trơn sáng ngày 31/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu,...",
+      "description": "Giá vàng trong nước sáng 31/12 được các doanh nghiệp niêm yết ở mức 129,2 – 133,2 triệu đồng/lượng.",
+      "link": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-ngay-31-12-tai-sjc-pnj-doji-bao-tin-minh-chau-188261231013733213.chn",
+      "source": "CafeF - Ngân hàng",
+      "published": "Thu, 31 Dec 2026 01:37:00 +0700",
+      "timestamp": 1798655820.0
+    },
+    {
       "title": "Điều ít biết về tài chính Vinamilk dưới thời bà Mai Kiều Liên: Sở hữu lượng tiền gửi khổng lồ, vay hàng nghìn tỷ từ Vietcombank, Agribank, VietinBank không cần tài sản bảo đảm",
       "description": "Sau hơn ba thập kỷ dưới sự điều hành của bà Mai Kiều Liên, Vinamilk sở hữu khối tài sản gần 58.000 tỷ đồng, với gần một nửa nằm dưới dạng tiền gửi ngân hàng.",
       "link": "https://cafef.vn/dieu-it-biet-ve-tai-chinh-vinamilk-duoi-thoi-ba-mai-kieu-lien-so-huu-luong-tien-gui-khong-lo-vay-hang-nghin-ty-tu-vietcombank-agribank-vietinbank-khong-can-tai-san-bao-dam-188261230223656313.chn",
@@ -23,6 +31,14 @@
       "source": "CafeF - Chứng khoán",
       "published": "Thu, 31 Dec 2026 00:03:00 +0700",
       "timestamp": 1798650180.0
+    },
+    {
+      "title": "Giới đầu tư săn tìm doanh nghiệp tăng năng suất nhờ AI",
+      "description": "Sau cơn sốt chip và trung tâm dữ liệu, giới đầu tư được dự báo sẽ săn tìm các doanh nghiệp dùng AI để thực sự giảm chi phí, tăng lợi nhuận.",
+      "link": "https://vnexpress.net/gioi-dau-tu-san-tim-doanh-nghiep-tang-nang-suat-nho-ai-5161958.html",
+      "source": "VnExpress - Kinh doanh",
+      "published": "Thu, 31 Dec 2026 00:02:00 +0700",
+      "timestamp": 1798650120.0
     },
     {
       "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
@@ -2383,22 +2399,6 @@
       "source": "CafeF - Chứng khoán",
       "published": "Sun, 27 Dec 2026 13:59:00 +0700",
       "timestamp": 1798354740.0
-    },
-    {
-      "title": "Lãi suất tiết kiệm ngày 27/12 tại VIB, ACB, BIDV, Vietinbank, Vietcombank, TPBank,...: Gửi 100 triệu trong 3 tháng lãi bao nhiêu?",
-      "description": "Lãi suất tiết kiệm online kỳ hạn 3 tháng dao động trong khoảng 2,4 - 4,75%/năm.",
-      "link": "https://cafef.vn/lai-suat-tiet-kiem-ngay-27-12-tai-vib-acb-bidv-vietinbank-vietcombank-tpbank-gui-100-trieu-trong-3-thang-lai-bao-nhieu-188261227121840224.chn",
-      "source": "CafeF - Ngân hàng",
-      "published": "Sun, 27 Dec 2026 12:56:00 +0700",
-      "timestamp": 1798350960.0
-    },
-    {
-      "title": "Xu thế dòng tiền: Phá đáy 1600 điểm, thị trường sẽ về đâu?",
-      "description": "Mức giảm 4,27% tuần qua đã khiến VN-Index phá vỡ vùng hỗ trợ tâm lý quan trọng 1600 điểm và hướng tới xác lập kỷ lục tháng giảm thứ 4 liên tiếp, chỉ sau nhịp giảm 5 tháng trong giai đoạn Covid cuối 2019 đầu 2020.",
-      "link": "https://vneconomy.vn/xu-the-dong-tien-pha-day-1600-diem-thi-truong-se-ve-dau.htm",
-      "source": "VnEconomy - Chứng khoán",
-      "published": "Sun, 27 Dec 2026 05:07:16 +0000",
-      "timestamp": 1798348036.0
     }
   ]
 }
